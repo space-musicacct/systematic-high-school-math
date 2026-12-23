@@ -1,0 +1,108 @@
+% Comment the following line to NOT allow the usage of umlauts
+\usepackage[utf8]{inputenc}
+% Uncomment the following line to allow the usage of graphics (.png, .jpg)
+%\usepackage{graphicx}
+
+
+\renewcommand{\baselinestretch}{1.2}
+
+\setcounter{tocdepth}{3}
+
+%例, 練習, 題など
+\newcommand{\name}[1]{\textbf{\underline{#1}}}
+
+\usepackage[dvips]{graphicx}
+
+\usepackage{ulem}
+
+%枠
+\usepackage{ascmac}
+
+%色
+
+\usepackage{ajmacros}
+
+%黒板太字
+\usepackage{amssymb} 				
+
+%画像
+
+
+%\textなど
+\usepackage{amsmath}
+\usepackage{amsthm}
+
+\usepackage{epic}
+\usepackage{eepic}
+
+\usepackage{emath}
+\usepackage{emathW}
+\usepackage{emathT}
+\usepackage{emathEy}
+\usepackage{emathPh}
+
+
+%連立方程式など"{"
+\usepackage{cases}
+
+	%新しい定理環境の型の設定
+		\newtheoremstyle{break}
+			{}%上の空白
+			{}%下の空白
+			{}%本文のフォント
+			{}%インデント
+			{\bfseries}%環境名のフォント
+			{}%環境名後の句読点等
+			{\newline}%環境名と本文の間にいれるもの
+			{}%Theorem head spec ( left empty= `normal' )
+	%定理環境の型の適用		
+		\theoremstyle{break}
+%定理環境の設定
+		%\newtheorem{コマンド}{環境名}
+		\newtheorem{prob}{問題}[section]
+		\newtheorem{ans}[prob]{Answer}
+%定理環境ここまで
+
+
+%番号振りの設定
+\usepackage{mathtools}
+\mathtoolsset{showonlyrefs=true}
+
+\usepackage{array}
+
+%文字を丸で囲む:\ctext
+\newcommand{\ctext}[1]{\raise0.2ex\hbox{\textcircled{\scriptsize{#1}}}} 
+
+
+
+\newcommand{\vect}[1]{\overrightarrow{#1}}
+
+
+%参考文献：\refname
+\renewcommand{\refname}{参考文献}
+
+
+
+%数式(斜体)太字:\bm
+
+
+\usepackage{mathtools}
+
+\usepackage[dvipsnames]{xcolor}
+
+
+%
+\newcommand{\daiji}[1]{\textcolor{magenta}{#1}}
+
+
+\usepackage{wrapfig}
+
+
+
+%Column
+\newcommand{\column}[1]{\noindent\hspace{-1.4em}
+\includegraphics[height=15mm]{Column.eps}
+}
+
+% ルビ
+\usepackage{pxrubrica}

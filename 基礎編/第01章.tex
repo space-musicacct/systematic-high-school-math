@@ -1,0 +1,1429 @@
+%空白  \hspace{2em}
+%1行分の横罫線　\hrulefill
+%ドットの罫線　\dotfill
+%一時的に字下げしない　\noindent
+%コラム　\column \\
+
+
+\chapter{数と式}
+\vfill
+中学校で, 1次式や2次式などの単項式・多項式の計算や, 1次方程式, 平方根などを学習し, 有理数と無理数という数があるということを学習した.
+
+この章では, このような, 中学校で学習した数や文字式をさらに深める.
+
+なお, この章の前半では, 中学校で既習である内容を多く含むため, 理解できる内容は読み飛ばしても構わない.
+\vfill
+
+
+
+\newpage 
+\section{実数}
+中学校で学習した数について復習しよう.\\ 
+\dotfill
+\subsection{有理数 (中学, 数学I)}
+\daiji{自然数} $1,\, 2,\, 3,\, \ldots$に, $0$と$-1,\, -2,\, -3,\, \ldots$を合わせて \daiji{整数} という.
+
+どんな2つの整数に対しても, 和・差・積は必ず整数となるが, 商は整数とは限らない.
+
+$m,\, n$を整数, $n\neqq 0$として, 分数$\displaystyle\bunsuu{m}{n}$の形で表される数を \daiji{有理数} という.
+
+ここで, $n=1$とすれば$\bunsuu{m}{n}=\bunsuu{m}{1}=m$ (整数)となるので, 整数は有理数に含まれる.
+
+なお, どんな2つの有理数に対しても, 和・差・積・商は必ず有理数となる.\\
+※除法において, 特に断りがなくても0で割ることは考えない. また, 以降新たに登場する数に関しても同様とする.\\
+
+\noindent
+\name{例1}
+$\bunsuu{m}{n}=m\div n$であることを利用して, 有理数の値を考察してみよう.
+\begin{enumerate}[(1)]
+\item $\bunsuu{5}{1}=5\div 1=5$
+\item $\bunsuu{1}{4}=1\div 4=0.25$
+\item $\bunsuu{1}{7}=1\div 7=0.142857142857142857\cdots$\\
+\end{enumerate}
+
+
+
+例1において, (1)は整数, (2)は小数第2位で終わる小数, (3)は小数点以下で$142857$が無限に循環し続ける小数である.
+
+
+(2)のように, 小数第何位かで終わる小数を \daiji{有限小数} という. 
+
+また, 小数点以下の数字が限りなく続く小数を \daiji{無限小数} という. 
+\newpage 
+特に, (3)のように, あるところから数字が循環し続ける無限小数を \daiji{循環小数} といい, 次のように表すことがある.
+$$0.142857142857\cdots =0.\dot{1}4285\dot{7}\hspace{2em} 0.33333\cdots =0.\dot{3}$$
+$$1.245454545\cdots=1.2\dot{4}\dot{5}$$
+
+有理数を小数で表す方法について, より詳しく考えてみよう.\\
+
+\begin{wrapfigure}[20]{r}{5cm}
+$\zyohou{1,0,,,,,,,,}% 被除式
+{7,}% 除式
+{0.,1,4,2,8,5,7,1,4,\cdots}% 商
+{,7,% 途中の計算式
+3,0,% を , で区切って
+2,8,% 並べる．
+2,0,
+1,4,
+6,0,
+5,6,
+4,0,
+3,5,
+5,0,
+4,9,
+1,0,
+,7,
+3,0,
+2,8,
+2,,
+\cdots}$
+\end{wrapfigure}
+
+
+例えば, $\bunsuu{1}{7}$を小数で表すには, 次のような割り算の筆算を行う.
+
+\begin{enumerate}[(1)]
+\item 1を7で割ると, 商は0であり, 余りは1である.
+\item 1の横に0を書いて10にする.
+\item 10を7で割ると, 商は1であり, 余りは3である.
+\item 3の横に0を書いて30にする.
+\item 30を7で割ると, 商は4であり, 余りは2である.
+\item 2の横に0を書いて20にする.
+\item 20を7で割ると, 商は2であり, 余りは6である.
+\item 6の横に0を書いて60にする.
+\item 60を7で割ると, 商は8であり, 余りは4である.
+\item 4の横に0を書いて40にする.
+\item 40を7で割ると, 商は5であり, 余りは5である.
+\item 5の横に0を書いて50にする.
+\item 50を7で割ると, 商は7であり, 余りは1である.
+\item 1の横に0を書いて10にする.
+\item (14)は(2)と同じ手順であるから, 以降は(3)～(14)の手順を繰り返す.
+\end{enumerate}
+
+
+
+\newpage
+
+前ページの手順で, (1), (3), (5), $\ldots$, (13)はいずれも7で割った商と余りを求めている. 前ページの割り算は限りなく続くが, 整数を7で割った余りは
+$$0,\, 1,\, 2,\, 3,\, 4,\, 5,\, 6$$
+の7種類しか存在しないから, 割り算の筆算を続けると必ず同じ余りが出てくる.\\
+
+一般の場合を考えてみよう. 正の整数$m$を正の整数$n$で割ることを考えると, 割り算の筆算における各段階の割り算の余りは, 
+$$0,\, 1,\, 2,\, \ldots,\, n-1$$
+の$n$種類しか存在しない. 割り算の筆算の途中で余りに0が出てきた場合, $\bunsuu{m}{n}$は整数または有限小数となる. 余りに0が出てこない場合, すなわち, 割り算の筆算を続けても割り切れない場合, 余りは$(n-1)$種類しか存在しないから, 割り算の筆算を続けると必ず同じ余りが出てくる. そこから先は, 前ページの手順と同様に, その間の計算の繰り返しとなり, $\bunsuu{m}{n}$は循環小数となる.
+
+より一般に, 次のことが成り立つ.
+\begin{shadebox}
+有理数は, 整数, 有限小数, 循環小数のいずれかで表すことができる.
+\end{shadebox}
+
+\noindent 
+\name{練習1}
+次の分数を小数で表せ. 循環小数となるときは$0.\dot{3}$や$0.\dot{2}1\dot{3}$のような表し方で書け.
+\begin{edaenumerate}<4>[(1)]
+\item $\bunsuu{3}{10}$
+\item $\bunsuu{31}{40}$
+\item $\bunsuu{1}{6}$
+\item $\bunsuu{10}{13}$\\
+\end{edaenumerate}
+
+一般に, 次のことも成り立つ.
+
+\begin{shadebox}
+整数, 有限小数, 循環小数は必ず分母と分子がともに整数である分数で表すことができ, 有理数である.
+\end{shadebox}
+
+
+
+\noindent
+\name{例2}
+循環小数$0.\dot{1}\dot{9}$を分数で表してみよう.
+
+$x=0.\dot{1}\dot{9}$とおくと\hspace{7.3em}$x=0.191919\cdots\hspace{2em}\cdots$\ajMaru{1}
+
+\ajMaru{1}の両辺に100を掛けると\hspace{2em}$100x=19.191919\cdots\hspace{1.5em}\cdots$\ajMaru{2}
+
+$\text{\ajMaru{2}}-\text{\ajMaru{1}}$より, $99x=19$なので\hspace{2em}$x=\bunsuu{19}{99}$\\
+
+\noindent
+\name{練習2}
+次の循環小数を分数で表せ.
+\begin{edaenumerate}<4>[(1)]
+\item $0.\dot{4}\dot{5}$
+\item $0.\dot{3}2\dot{5}$
+\item $1.\dot{6}\dot{1}$
+\item $3.\dot{1}\dot{4}$\\
+\end{edaenumerate}
+
+
+
+
+\newpage 
+\subsection{実数 (中学, 数学I)}
+整数, 有限小数および無限小数で表される数を合わせて \daiji{実数} という.
+
+すなわち, \dotuline{中学校で学習した数などを実数と呼びなおすのである.}
+
+実数のうち, 有理数でない数を \daiji{無理数} という.
+
+無理数は, $\bunsuu{m}{n}\ (m,\, n\text{は整数},\, n\neqq 0)$の形の分数で表すことができない数であり, \\ 循環しない無限小数で表される.
+
+例えば, $\sqrt{2}$や円周率$\pi$は無理数であることが知られている.
+$$\sqrt{2}=1.414213562373095048801688724209698078569671875376948073\cdots$$
+$$\pi =3.141592653589793238462643383279502884197169399375105820\cdots$$% 55桁
+\centerline{\includegraphics[height=70mm]{RealNumbers.eps}}
+
+なお, どんな2つの実数に対しても, 和・差・積・商は必ず実数となる.
+
+
+
+\newpage
+\subsection{絶対値 (数学I)}
+
+%図
+
+数直線上で, 点Pに実数$a$が対応しているとき, $a$を点Pの \daiji{座標} といい, 座標が$a$である点Pを $\daiji{\mathrm{P}(a)}$ で表す. 特に, 座標が0である点を \daiji{原点} といい, Oで表すことが多い.
+
+\begin{wrapfigure}[4]{r}{6cm}
+\noindent
+\unitlength=7mm
+\begin{zahyou*}
+(-4,4)(-1,1)
+\drawXaxis
+\Put{(0,0)}[s]{0}
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(-2.2,1)}[n]{$a>0$のとき}
+\Put{(2,0)}[s]{$a$}
+\tenretu{O(0,0)n;P(2,0)n}
+\HenKo\P\O{$|a|$}
+\end{zahyou*}
+
+\noindent 
+\begin{zahyou*}
+(-4,4)(0,1)
+\drawXaxis
+\Put{(0,0)}[s]{0}
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(-2.2,1)}[n]{$a<0$のとき}
+\Put{(-2,0)}[s]{$a$}
+\tenretu{O(0,0)n;P(-2,0)n}
+\HenKo\O\P{$|a|$}
+\end{zahyou*}
+\end{wrapfigure}
+
+
+数直線上で, 点P$(a)$と原点Oとの距離を$a$の \daiji{絶対値} といい, \daiji{$|a|$}と書く.
+
+なお, $0$の絶対値$|0|$は$0$であり, \daiji{$|a|\geqq 0$}である.\\ 
+
+
+
+
+
+
+
+
+\noindent
+\name{例3}
+
+\begin{wrapfigure}[2]{r}{6.8cm}
+\noindent
+\unitlength=7mm
+\begin{zahyou*}
+(-4.5,4.5)(0,0)
+\drawXaxis
+\Put{(0,0)}[s]{0}
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(3,0)}[s]{$3$}
+\Put{(-3,0)}[s]{$-3$}
+\tenretu{O(0,0)n;P(3,0)n;Q(-3,0)n}
+\HenKo\P\O{$|3|$}
+\HenKo\O\Q{$|-3|$}
+\end{zahyou*}
+\end{wrapfigure}
+
+
+$3$の絶対値は$\hspace{2em}|3|=3$
+
+$-3$の絶対値は$\hspace{1em}|-3|=3$\\
+
+絶対値の定義より, 次が成り立つ.
+\noindent
+\begin{itembox}[l]{\underline{絶対値}}
+\noindent
+$a$を実数とする.
+$$|a|=
+\left\{
+\begin{array}{ll}
+a & (a\geqq 0)\\
+-a & (a<0)
+\end{array}
+\right.
+$$
+$a\geqq 0$のとき\hspace{6.5em}$|a|=|-a|=a$
+\end{itembox}
+
+\noindent
+\name{練習3}
+次の値を絶対値の記号$|\hspace{1em}|$を使わずに表せ.
+\begin{edaenumerate}<4>[(1)]
+\item $|5|$ \item $|-2|$ \item $\left|\bunsuu{1}{3}\right|$ \item $\left|-\sqrt{3}\right|$\\
+\end{edaenumerate}
+
+中学校で学習したように, $a>0$のとき, $\sqrt{a^2}=a$が成り立つ.
+
+$a<0$のときは, $-a>0$であるから, 次のことがいえる.
+$$\sqrt{a^2}=\sqrt{(-a)^2}=-a$$
+
+一般に, \dotuline{実数$a$について}\hspace{1em}$\daiji{\sqrt{a^2}=|a|}$\hspace{1em}が成り立つ.
+
+\noindent
+\name{練習4}
+次の値を求めよ. ただし, $\pi$は円周率で, $\pi=3.1415\cdots$である.
+\begin{edaenumerate}<3>[(1)]
+\item $\sqrt{3^2}$ \item $\sqrt{(-2)^2}$ \item $\sqrt{(2-\pi)^2}$
+\end{edaenumerate}
+
+
+
+
+
+
+
+\newpage
+\noindent
+\column
+
+\vspace{-1.8em}
+\section*{0で割ることを考えない理由}
+\addcontentsline{toc}{subsection}{Column　0で割ることを考えない理由}
+ここでは, 0で割ることを考えない理由について考えてみよう. そのまえに, まず, 実数の除法の定義について考える必要がある.
+
+\dotuline{四則計算だけによって得られる結果は, ただ1つに定まってほしい.}
+
+そこで, 実数の加法, 減法, 乗法は既知であるとして, 除法を次のように定義する.
+\begin{itembox}[l]{\name{実数の除法の定義}}
+$a,\, b$を実数とする.
+
+等式$bx=a$を満たす実数$x$がただ1つに定まるとき, この$x$を求める計算方法を$a\div b$あるいは$\bunsuu{a}{b}$などと書き, $a\div b$という計算を 除法 という.
+
+また, $a\div b$を「$a$割る$b$」や「$a$を$b$で割る」などという.
+\end{itembox}
+
+この定義に基づいて, 0で割ることを考えない理由を考えてみよう. 
+
+いま, 実数$a$に対し, $0$で割ることができると仮定すると, 
+$$0x=a\cdots\text{\ajMaru{1}}$$
+を満たす実数$x$がただ1つに定まるはずである.
+
+しかし, $a\neqq 0$のとき, \dotuline{\ajMaru{1}を満たす実数$x$は存在しない.}
+
+また, $a = 0$のときは, $x=0,\, 1,\, 2.3,\ -\sqrt{2}$など, \dotuline{\ajMaru{1}を満たす実数$x$は無数にあり,} 実際, どんな実数$x$に対しても\ajMaru{1}を満たす.
+
+このように, 0で割ることを考えてしまうと, 計算結果が存在しない, あるいは, 計算結果が無数に存在する, というようなことが起きてしまう. 
+
+いずれにせよ, \dotuline{計算結果がただ1つに定まらない}というようなことが起きてしまうので, 0で割ることを考えないことにするのである.
+
+
+
+
+
+
+
+
+\newpage
+\section{多項式}
+ここでは, 中学校で学習した多項式について理解を深めよう.\\
+\dotfill
+\subsection{単項式と多項式の復習 (中学)}
+中学校で学習したように, $10,\,x,\,-2a^2,\, 3xy^2z$など, 数, 文字, およびそれらをかけてできる式を \daiji{単項式} といい, $x^2+(-3x)+1$のように, いくつかの単項式を足してできる式を \daiji{多項式} というのであった.
+
+なお, ふつう, $1x$は$x$, $(-1)x$は$-x$, $x^2+(-3x)+1$は$x^2-3x+1$と書く.
+
+\dotuline{今後, 単項式は項が1つの多項式と考えるものとする.}\\
+※多項式を \daiji{整式} ということがある.
+\subsection{多項式の整理 (数学I)}
+中学校で学習したように, 1つの多項式の中で, 文字の部分が同じ項を \daiji{同類項} というのであった. 同類項は, 次のようにして1つの項にまとめることができる.
+$$2x^2+6+3x^2=(2x^2+3x^2)+6=(2+3)x^2+6=5x^2+6$$
+
+このように, 同類項をまとめることを, 多項式を \daiji{整理する} という.
+
+多項式は, 次数の高い項から順に並べて整理することが多い. これを \daiji{降べきの順} に整理するという\footnote[1]{次数の低い項から順に整理することもある. これを \daiji{昇べきの順} に整理するという.}.
+
+\noindent
+\name{例4}
+$2x^2+3+6x-x^2+3x$を降べきの順に整理すると
+\begin{eqnarray*}
+2x^2+3+6x-x^2+3x&=&(2x^2-x^2)+(6x+3x)+3\\
+&=&(2-1)x^2+(6+3)x+3
+=x^2+9x+3
+\end{eqnarray*}
+
+よって, この多項式は2次式である.
+
+\noindent 
+\name{練習5}
+次の多項式を降べきの順に整理せよ. また, 何次式であるかをいえ.
+\begin{edaenumerate}[(1)]
+\item $x-3x^3+2x+6x^2+2x^3-2$
+\item $6x-2+5x^2+x+x^2$
+\end{edaenumerate}
+\newpage
+2種類以上の文字を含む多項式において, 特定の文字に着目して次数や係数を考えることがある. このとき, 他の文字は, 数と同じように考える.
+
+\noindent
+\name{例5}
+$3ax^2+4x+(a+1)$は, $x$について2次式である.
+
+この式を, $a$に着目して降べきの順に整理すると
+$$(3x^2+1)a+(4x+1)$$
+であるから, $a$について1次式である.
+
+\noindent
+\name{練習6}
+多項式$3x+4x^2-2xy+y^3+2-y-3x^2y^2$を次の(1)～(2)の文字に着目して降べきの順に整理せよ. また, (1)～(3)の文字に着目したとき, その文字について何次式であるかをいえ.
+\begin{edaenumerate}<3>[(1)]
+\item $x$
+\item $y$
+\item $x$と$y$\\
+\end{edaenumerate}
+
+\subsection*{補足}
+$2x^2+3x-1$はもちろん, $\bunsuu{1}{3}x^3-2x^2+\sqrt{3}x-\bunsuu{1}{5}$などのように, 項の係数が整数以外の数でも多項式である. ただし,
+$$\bunsuu{1}{x+1},\, x+\bunsuu{1}{x},\, x^2+x-3\sqrt{2x}+5$$
+などは多項式でない.
+
+また, 単項式では, \daiji{次数} (掛け合わされている文字の個数)を考えることがあるが, 3, $-1$などの数 (\daiji{定数})はそれ自身が1つの単項式で, \dotuline{定数の次数は0と考える.} ただし, 数0の次数は定めない (次数が0であるというわけではない). 
+
+
+
+\newpage 
+\section{多項式の乗法}
+ここでは, 多項式の乗法について学習しよう.
+
+\noindent
+\dotfill
+\subsection{指数法則 (数学I, 数学I\hspace{-1.2pt}I)}
+まずは, 多項式の乗法の計算の基本となる単項式の積の計算について学習しよう.
+
+中学校で学習したように, $a$を$n$個掛け合わせたものを \daiji{$a$の$n$乗} といい, \daiji{$a^n$} と書く. 特に, $a=a^1$である. また, $a^n$における$n$を, $a^n$の \daiji{指数} といい, $a(=a^1),\, a^2,\, a^3,\, \ldots$をまとめて$a$の \daiji{累乗} という.
+
+累乗の積は, 次のように計算することができる.
+\begin{eqnarray*}
+&a&^2\times a^4=(a\times a)\times (a\times a\times a\times a)=a^{2+4}=a^6\\
+&(&a^2)^4=a^2\times a^2\times a^2\times a^2=a^{2\times 4}=a^8\\
+&(&ab)^2=ab\times ab=(a\times b)\times (a\times b)=(a\times a)\times (b\times b)=a^2 b^2
+\end{eqnarray*}
+
+また, 累乗の商は次のように計算することができる.
+$$a^5\div a^3=\bunsuu{\teisei[r](red){a\times a\times a}\times a\times a}{\teisei[r](red){a\times a\times a}}=a^{5-3}=a^2$$
+
+一般に, 次の \daiji{指数法則} が成り立つ.
+\begin{itembox}[l]{\name{指数法則}}
+$m,\, n$を自然数とするとき
+\begin{edaenumerate}[(1)]
+\item \daiji{$a^m \times a^n =a^{m+n}$}
+\item \daiji{$a^m\div a^n=a^{m-n}$}
+\item \daiji{$(a^m)^n=a^{mn}$}
+\item \daiji{$(ab)^n=a^n b^n$}
+\end{edaenumerate}
+ただし, (2)では$a\neqq 0,\, m>n$とする.
+\end{itembox}
+\noindent
+\name{練習7}
+次の計算をせよ.
+\begin{edaenumerate}<3>[(1)]
+\item $a^3\times a^2$
+\item $(a^4)^3$
+\item $(3a^2b^3)^3$
+\item $8x^2y\times 3xy^2$
+\item $(-x^2y^3)^3\times (-xy)^2$
+\item $a^6 \div a^2$
+\item $(x^2)^3\div x^4$
+\item $(2pq^3)^4\div q^9$
+\item $2^3\times 2^6 \div 2^4$
+\item $(3^4)^3\times 3^3 \div 3^{11}$
+\item $5^3\times (5^3)^2\div (5^2)^4$
+\item $(2\times 5^2)^4 \div 5^6$
+\end{edaenumerate}
+
+\newpage 
+指数$n$が0や負の整数のとき, 累乗$a^n$をどのように定めればよいかを考えてみよう.
+
+例えば, $n$が自然数のとき, $2^n$の値は
+\begin{eqnarray}
+&n&=1\text{のとき}\hspace{2em}2^1=2\\
+&n&=2\text{のとき}\hspace{2em}2^2=2\times 2^1=4\\
+&n&=3\text{のとき}\hspace{2em}2^3=2\times 2^2=8\\
+&n&=4\text{のとき}\hspace{2em}2^4=2\times 2^3=16
+\end{eqnarray}
+のように, 指数$n$が1増えるごとに\textcolor{red}{2倍}になる. 逆に, 指数$n$が1減るごとに\textcolor{blue}{$\bunsuu{1}{2}$倍}になる.
+
+そこで, 指数$n$が0や負の整数の場合でも, $2^n$の値は指数$n$が1減るごとに$\bunsuu{1}{2}$倍になると考えることにする.
+
+このとき, $2^n$の値は
+\begin{eqnarray}
+n=0\text{のとき}\hspace{2em}&2&^0=\bunsuu{1}{2}\times 2^1 =1\\
+n=-1\text{のとき}\hspace{2em}&2&^{-1}=\bunsuu{1}{2}\times 2^0 =\bunsuu{1}{2}\\
+n=-2\text{のとき}\hspace{2em}&2&^{-2}=\bunsuu{1}{2}\times 2^{-1} =\bunsuu{1}{2^2}\left(=\bunsuu{1}{4}\right)\\
+n=-3\text{のとき}\hspace{2em}&2&^{-3}=\bunsuu{1}{2}\times 2^{-2} =\bunsuu{1}{2^3}\left(=\bunsuu{1}{8}\right)
+\end{eqnarray}
+となり, 同様にして, $n$が自然数のとき\hspace{2em}$2^{-n}=\bunsuu{1}{2^n}$\hspace{2em}となる.
+
+一般に, 指数が0や負の整数の場合の累乗を, 次のように定める.
+\begin{itembox}[l]{\name{定義 (指数が0や負の整数の場合の累乗)}}
+$a\neqq 0$で, $n$が自然数のとき\hspace{2em}\daiji{$a^0=1,\ a^{-n}=\bunsuu{1}{a^n}$}
+\end{itembox}
+\noindent
+\name{例6}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $5^0=1$
+\item $4^{-2}=\bunsuu{1}{4^2}$
+\item $\left(\bunsuu{1}{3}\right)^3=\bunsuu{1}{3^3}=3^{-3}$
+\item $0.0000000000667=6.67\times \bunsuu{1}{10^{11}}=6.67\times 10^{-11}$\ \footnote[1]{このように, 有効数字を扱う際にも負の整数の指数が利用されることがある.\\ 
+なお, $G=6.67\times 10^{-11}\, (\mathrm{N}\cdot \mathrm{m}^2/\mathrm{kg}^2)$は, 万有引力定数の有効数字3桁であることが知られている.}
+\end{enumerate}
+
+
+\newpage 
+\noindent 
+\name{練習8}
+例6のようにして, 次の$x$に適する整数を求めよ.
+\begin{edaenumerate}[(1)]
+\item $3^0=x$
+\item $5^{-3}=\bunsuu{1}{5^x}$
+\item $\left(\bunsuu{1}{7}\right)^2=7^x$
+\item $0.125=1.25\times 10^x$\\
+\end{edaenumerate}
+
+指数が0や負の整数の場合の累乗の定義から, 指数が整数のときにも, 一般に, 次の指数法則が成り立つ.
+\begin{itembox}[l]{\name{指数法則 (指数が整数)}}
+$a\neqq 0,\, b\neqq 0$で, $m,\, n$を整数とするとき
+\begin{edaenumerate}[(1)]
+\item \daiji{$a^m \times a^n =a^{m+n}$}
+\item \daiji{$a^m\div a^n=a^{m-n}$}
+\item \daiji{$(a^m)^n=a^{mn}$}
+\item \daiji{$(ab)^n=a^n b^n$}
+\end{edaenumerate}
+\end{itembox}
+\name{証明}
+
+$m,\, n$がともに自然数のとき, 指数法則が成り立つことは既知であるので, 以下, (i)$m$が自然数で, $n$が負の整数のとき; (ii)$m$が負の整数で, $n$が自然数のとき; (iii)$m,\,n$がともに負の整数のとき; (iv)$m,\,n$の少なくとも一方が0であるとき; の計4つの場合を示す.
+\vspace{-1em}
+\begin{enumerate}[(i)]
+\item $m$が自然数で, $n$が負の整数のとき, $n=-k\, (k\text{は自然数})$として
+\begin{enumerate}[(1)]
+\item $a^m\times a^n=a^m\times a^{-k}=a^m\times \bunsuu{1}{a^k}=a^m\div a^k=a^{m-k}=a^{m+n}$
+\item $a^m\div a^n=a^m \div a^{-k}=a^m\div \bunsuu{1}{a^k}=a^m\times a^k=a^{m+k}=a^{m-n}$
+\item $(a^m)^n=(a^m)^{-k}=\bunsuu{1}{(a^m)^k}=\bunsuu{1}{a^{mk}}=a^{-mk}=a^{mn}$
+\item $(ab)^n=(ab)^{-k}=\bunsuu{1}{(ab)^k}=\bunsuu{1}{a^kb^k}=\bunsuu{1}{a^k}\times \bunsuu{1}{b^k}=a^{-k}b^{-k}=a^nb^n$
+\end{enumerate}
+なお, $a^m\div a^k=a^{m-k}$がたとえ$m=k$や$m<k$であったとしても成り立つことは, 計算によって確かめることができる.
+\item $m$が負の整数で, $n$が自然数のとき, $m=-k\, (k\text{は自然数})$として
+\begin{enumerate}[(1)]
+\item 実数$A,\, B$について, 積の交換法則$AB=BA$が成り立つことから, (i)の(1)と同様.
+\item $a^m\div a^n=a^{-k} \div a^n=\bunsuu{1}{a^k} \times \bunsuu{1}{a^n}=\bunsuu{1}{a^{k+n}}=a^{-(k+n)}=a^{m-n}$
+\item $(a^m)^n=(a^{-k})^n=\left(\bunsuu{1}{a^k}\right)^n=\bunsuu{1}{a^{kn}}=a^{-kn}=a^{mn}$
+\item 指数が自然数のときの指数法則であるため, 省略.
+\end{enumerate}
+\item $m,\, n$がともに負の整数のとき, $n=-k \, (k\text{は自然数})$として
+\begin{enumerate}[(1)]
+\item $a^m\times a^n=a^m\times a^{-k}=a^m\times\bunsuu{1}{a^k}=a^m \div a^{k}$となり, (ii)の(2)と同様.
+\item $a^m\div a^n=a^m \div a^{-k}=a^m\div\bunsuu{1}{a^{k}}=a^m\times a^{k}$となり, (ii)の(1)と同様.
+\item (ii)の(3)より, $(a^m)^n=(a^m)^{-k}=\bunsuu{1}{(a^m)^k}=\bunsuu{1}{a^{mk}}=a^{-mk}=a^{mn}$
+\item (i)の(4)と同じため, 省略.
+\end{enumerate}
+\item $m,\, n$の少なくとも一方が$0$であるとき, (1)～(4)が成り立つのは明らか.
+\end{enumerate}
+\vspace{-1em}
+
+(i)～(iv)より, 指数が整数のときにも, 指数法則が成り立つことが示された. \qed\\
+
+
+
+
+指数法則を用いて, 式を計算してみよう.
+
+\noindent
+\name{例7}
+$a\neqq 0,\, b\neqq 0$とする.
+\begin{edaenumerate}[(1)]
+\item $a^{-2}\times a^{-3}=a^{-2+(-3)}=a^{-5}$
+\item $a^2\div a^{-2}=a^{2-(-2)}=a^4$
+\item $(a^{-3})^4=a^{(-3)\times 4}=a^{-12}$
+\item $(ab)^{-6}=a^{-6}b^{-6}$\\
+\end{edaenumerate}
+
+\noindent
+\name{練習9}
+次の計算をせよ. ただし, $a\neqq 0,\, b\neqq 0$とする.
+\begin{edaenumerate}[(1)]
+\item $2^2\times 2^7\div 2^{-1}$
+\item $(3^2)^2\div 3^3 \div (3^2)^{-2}$
+\item $a^6\div a^{-3}$
+\item $a^2b^5\div (ab^2)^{-2}$
+\item $(a^{-3})^{-6}$
+\item $a^2b^0\times a^{-2}$\\
+\end{edaenumerate}
+
+
+
+
+\subsection{展開の公式 (中学, 数学I, 数学I\hspace{-1.2pt}I)}
+中学校で, 次の \daiji{展開} の公式を学習した.
+\begin{itembox}[l]{\name{展開の公式 (中学)}}
+\begin{enumerate}[(1)]
+\item $(a\pm b)^2 = a^2\pm 2ab +b^2$ (複号同順)
+\item $(a+b)(a-b)=a^2-b^2$
+\item $(x+a)(x+b)=x^2+(a+b)x+ab$
+\end{enumerate}
+\end{itembox}
+\noindent 
+※複号同順とは, $\pm$や$\mp$という複号を含む式において, 複号が上側だけの式, または, 下側だけの式とみなすことである.
+
+
+
+
+\newpage
+\noindent
+\name{練習10}
+次の式を展開せよ.
+\begin{edaenumerate}<3>[(1)]
+\item $(x+3)^2$
+\item $(x-2)^2$
+\item $(x+3)(x-1)$
+\item $(x+4)(x-5)$
+\item $(2x+1)^2$
+\item $(3x+1)(3x-2)$
+\item $(2x+3)(2x-3)$
+\item $(x+3y)(x-2y)$
+\item $(2x-3y)^2$\\
+\end{edaenumerate}
+
+\dotuline{分配法則$A(B+C)=AB+AC,\, (A+B)C=AC+BC$}を利用して, $$(ax+b)(cx+d)$$を展開すると, 次の公式が得られる.
+\begin{itembox}[l]{\name{展開の公式 (数学I)}}
+\daiji{$(ax+b)(cx+d)=acx^2+(ad+bc)x+bd$}
+\end{itembox}
+\name{証明}
+
+\dotuline{$ax+b=M$}とおくと
+\begin{eqnarray*}
+\dotuline{(ax+b)}(cx+d) &=& \dotuline{M}(cx+d)\\
+&=& \dotuline{M}cx+\dotuline{M}d\\
+&=& \dotuline{(ax+b)}cx+\dotuline{(ax+b)}d\\
+&=& acx^2+bcx+adx+bd\\
+&=& acx^2+(ad+bc)x+bd
+\end{eqnarray*}
+\qed\\
+※$cx+d=N$とおいて, $(ax+b)(cx+d)=(ax+b)N$を展開しても同様の結果が得られる.\\
+
+\noindent
+\name{例8}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(2x+1)(3x-2)=2\cdot 3x^2+\{2\cdot (-2)+1\cdot 3\}x+1\cdot (-2)=6x^2-x-2$
+\item $(2x+3y)(4x+3y)=2\cdot 4x^2 +(2\cdot 3y+3y\cdot 4)x+3y\cdot 3y=8x^2+18xy+9y^2$ 
+\end{enumerate}
+※例8(1)の$2\cdot 3x^2$などの$\cdot$は, 記号$\times$と同じで, 積を表す記号である.
+
+
+
+\newpage 
+\noindent 
+\name{練習11}
+次の式を展開せよ.
+\begin{edaenumerate}<3>[(1)]
+\item $(2x+1)(4x+3)$
+\item $(3x+1)(x-2)$
+\item $(2x+3)(4x-2)$
+\item $(5x+2y)(3x-4y)$
+\item $(x+2y)(3x+4y)$
+\item $(6x+5y)(3x+2y)$\\
+\end{edaenumerate}
+
+展開の公式 (中学)の(1)と, 分配法則を用いて, $(a+b)^3$を展開してみよう.
+\begin{eqnarray*}
+(a+b)^3&=&(a+b)^2(a+b)\\
+&=& (a+b)^2a+(a+b)^2b\\
+&=& (a^2+2ab+b^2)a+(a^2+2ab+b^2)b\\
+&=& (a^3+2a^2b+ab^2)+(a^2b+2ab^2+b^3)\\
+&=& a^3+3a^2b+3ab^2+b^3
+\end{eqnarray*}
+
+よって\hspace{2em}$(a+b)^3=a^3+3a^2b+3ab^2+b^3\ \cdots$\ajMaru{1}
+
+また, \ajMaru{1}で, $b$を$-b$でおきかえると 
+$$\{a+(-b)\}^3=a^3+3a^2(-b)+3a(-b)^2+(-b)^3$$
+
+すなわち\hspace{2em}$(a-b)^3=a^3-3a^2b+3ab^2-b^3$
+
+したがって, 次の展開の公式が得られる.
+\begin{itembox}[l]{\name{展開の公式 (数学I\hspace{-1.2pt}I)}}
+\daiji{$(a\pm b)^3=a^3\pm 3a^2b+3ab^2\pm b^3$} (複号同順)
+\end{itembox}
+\noindent
+\name{例9}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(x+1)^3=x^3+3\cdot x^2\cdot 1+3\cdot x\cdot 1^2+1^3=x^3+3x^2+3x+1$
+\item $(x-2y)^3=x^3-3\cdot x^2\cdot 2y +3\cdot x\cdot (2y)^2 -(2y)^3=x^3-6x^2y +12xy^2 -8y^3$
+\end{enumerate}
+
+\noindent
+\name{練習12}
+次の式を展開せよ.
+\begin{edaenumerate}<3>[(1)]
+\item $(x+2)^3$
+\item $(x-3)^3$
+\item $(2x+y)^3$
+\end{edaenumerate}
+
+
+\newpage 
+次の式も展開の公式として覚えておくとよい.
+\begin{itembox}[l]{\name{展開の公式 (数学I\hspace{-1.2pt}I)}}
+\daiji{$(a\pm b)(a^2\mp ab+b^2)=a^3\pm b^3$} (複号同順)
+\end{itembox}
+
+\noindent
+\name{練習13}
+上の公式が成り立つことを, 左辺を展開することによって証明せよ.\\
+
+\noindent
+\name{例10}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(x-1)(x^2+x+1)=(x-1)(x^2+x\cdot 1+1^2)=x^3-1^3=x^3-1$
+\item $(x+2y)(x^2-2xy+4y^2)=(x+2y)\{x^2-x\cdot 2y +(2y)^2\}=x^3+(2y)^3=x^3+8y^3$
+\end{enumerate}
+
+\noindent
+\name{練習14}
+次の式を展開せよ.
+\begin{edaenumerate}[(1)]
+\item $(x+1)(x^2-x+1)$
+\item $(x-2)(x^2+2x+4)$
+\item $(x+3y)(x^2-3xy+9y^2)$
+\item $(2x-3y)(4x^2+6xy+9y^2)$\\
+\end{edaenumerate}
+
+\noindent
+※二項定理, 多項定理については, 第10章「数列」で学習する.
+
+
+\newpage 
+\subsection{式の展開の工夫と利用 (数学I)}
+複雑な式を展開する場合, 式の形に応じた工夫をすることで, 計算が簡単になることがある.
+
+ここでは, まず, その工夫について学習しよう.
+\begin{boxnote}
+\name{例題1}
+次の式を展開せよ.
+\begin{edaenumerate}[(1)]
+\item $(a+b+c)^2$
+\item $(x+y+2)(x+y-2)$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $a+b=M$とおくと, $(a+b+c)^2=(M+c)^2$となり, 計算しやすくなる.
+\item 2つの多項式に共通な$x+y$を$M$でおきかえると, 計算しやすくなる.
+\end{enumerate}
+
+なお, いずれの場合も, おきかえた式をもとに戻すことを忘れないようにしよう.\\
+
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $a+b=M$とおくと
+\begin{eqnarray*}
+(a+b+c)^2&=&(M+c)^2=M^2+2Mc+c^2\\
+&=&(a+b)^2+2(a+b)c+c^2\\
+&=&(a^2+2ab+b^2)+(2ac+2bc)+c^2\\
+&=&a^2+b^2+c^2+2ab+2bc+2ca
+\end{eqnarray*}
+\item $x+y=M$とおくと
+\begin{eqnarray*}
+(x+y+2)(x+y-2)&=&(M+2)(M-2)=M^2-2^2\\
+&=&(x+y)^2-4\\
+&=& x^2+2xy+y^2 -4
+\end{eqnarray*}
+\end{enumerate}
+
+\newpage 
+\subsection*{補足}
+例題1(1)のような式の展開では, $ab,\, bc,\, ca$の順に項を並べることが多い. このような並べ方を \daiji{輪環の順} という. (輪環の順で書かなくても減点される訳ではないが, 輪環の順で書いた方が見やすい.)
+
+また, 例題1(1)で得られた次の式は, 展開の公式として覚えておいてよいだろう.
+$$\daiji{(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca}$$
+
+\noindent
+\name{練習15}
+次の式を展開せよ.
+\begin{edaenumerate}[(1)]
+\item $(a+b+2)^2$
+\item $(a-b-c)^2$
+\item $(x+y+2)(x-y+2)$
+\item $(a+b+1)(a+b-2)$
+\item $(x+y-z)(x-y+z)$
+\item $(x^2+x+1)(x^2-x+1)$\\
+\end{edaenumerate}
+\begin{boxnote}
+\name{例題2}
+次の式を展開せよ.
+\begin{edaenumerate}[(1)]
+\item $(a^2+b^2)(a+b)(a-b)$
+\item $(x+2)^2(x-2)^2$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(a^2+b^2)(a+b)$を先に展開すると, 計算が複雑になってしまう.
+
+そこで, $(a+b)(a-b)$を先に展開してみよう.
+\item $(x+2)^2$または$(x-2)^2$を先に展開すると, 計算量が増えて大変である.
+
+そこで, 指数法則$A^2B^2=(AB)^2$が成り立つことに着目して,
+$$(x+2)^2(x-2)^2=\{(x+2)(x-2)\}^2$$
+とし, $(x+2)(x-2)$を先に展開してみよう.
+\end{enumerate}
+
+\newpage
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 
+\begin{eqnarray*}
+(a^2+b^2)(a+b)(a-b)&=&(a^2+b^2)\{(a+b)(a-b)\}=(a^2+b^2)(a^2-b^2)\\
+&=&(a^2)^2-(b^2)^2=a^4-b^4
+\end{eqnarray*}
+\item
+\begin{eqnarray*}
+(x+2)^2(x-2)^2&=&\{(x+2)(x-2)\}^2=(x^2-4)^2\\
+&=&(x^2)^2-8x^2+16=x^4-8x^2+16
+\end{eqnarray*}
+\end{enumerate}
+
+\noindent 
+\name{練習16}
+次の式を展開せよ.
+\begin{edaenumerate}[(1)]
+\item $(a^2+4)(a+2)(a-2)$
+\item $(x^2+9y^2)(x+3y)(x-3y)$
+\item $(a+1)^2(a-1)^2$
+\item $(x+3y)^3(x-3y)^3$\\
+\end{edaenumerate}
+
+次に, 以下の式を利用して, 分母を有理化してみよう.
+$$(\sqrt{a}+\sqrt{b})(\sqrt{a}-\sqrt{b})=(\sqrt{a})^2-(\sqrt{b})^2=a-b$$
+\begin{boxnote}
+\name{例題3}
+$\bunsuu{2}{\sqrt{5}+\sqrt{3}}$の分母を有理化せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+分母と分子に$\sqrt{5}-\sqrt{3}$を掛ける.\\
+\name{解答}
+\begin{eqnarray*}
+\bunsuu{2}{\sqrt{5}+\sqrt{3}}&=&\bunsuu{2(\sqrt{5}-\sqrt{3})}{(\sqrt{5}+\sqrt{3})(\sqrt{5}-\sqrt{3})}
+=\bunsuu{2(\sqrt{5}-\sqrt{3})}{(\sqrt{5})^2-(\sqrt{3})^2}\\
+&=&\bunsuu{2(\sqrt{5}-\sqrt{3})}{2}=\sqrt{5}-\sqrt{3}
+\end{eqnarray*}
+
+\noindent
+\name{練習17}
+次の数の分母を有理化せよ.
+\begin{edaenumerate}<4>[(1)]
+\item $\bunsuu{1}{\sqrt{3}+\sqrt{2}}$
+\item $\bunsuu{3}{\sqrt{5}-\sqrt{3}}$
+\item $\bunsuu{\sqrt{5}+1}{\sqrt{5}-1}$
+\item $\bunsuu{\sqrt{5}}{\sqrt{6}+\sqrt{5}}$
+\end{edaenumerate}
+
+\newpage 
+
+\subsection{因数分解 (中学, 数学I, 数学I\hspace{-1.2pt}I)}
+
+ここでは, 中学校で学習した \daiji{因数分解} について, 理解を深めよう.
+
+1つの多項式を1次以上の多項式の積の形に表すことを, もとの式を因数分解するといい, 積を作っているそれぞれの式を, もとの式の \daiji{因数} という.
+
+なお, 与えられた多項式を因数分解する場合, 特に断りがない限り, \textbf{因数の係数は有理数の範囲とする.}
+
+共通因数をくくりだす方法$ma+mb=m(a+b)$を利用して, 因数分解してみよう.
+
+\begin{boxnote}
+\name{例題4}
+次の式を因数分解せよ.
+$$(a-3)x+(3-a)y$$
+\end{boxnote}
+\noindent
+\name{解答}
+
+$(a-3)x+(3-a)y=\dotuline{(a-3)}x-\dotuline{(a-3)}y=(a-3)(x-y)$\\
+
+\noindent
+\name{練習18}\\
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $(a-2)x+(a-2)y^2$
+\item $a(x-2y)+3(2y-x)$\\
+\end{edaenumerate}
+
+1.3.2で学習した展開の公式を逆にみると, 次の因数分解の公式が得られる.
+\begin{itembox}[l]{\name{因数分解の公式}}
+複号同順とする.
+\begin{enumerate}[(1)]
+\vspace{-1em}
+\item $a^2\pm 2ab+b^2=(a\pm b)^2$
+\item $a^2-b^2=(a+b)(a-b)$
+\item $x^2+(a+b)x+ab=(x+a)(x+b)$
+\item $acx^2+(ad+bc)x+bd=(ax+b)(cx+d)$
+\item $a^3\pm 3a^2b +3ab^2\pm b^3=(a\pm b)^3$
+\item $a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)$
+\end{enumerate}
+\end{itembox}
+
+なお, 因数分解の公式(1)～(3)は, 中学校で学習した.
+
+
+
+\newpage 
+復習として, 因数分解の公式(1)～(3)を利用して因数分解してみよう.
+
+\noindent
+\name{練習19}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $x^2+6x+9$
+\item $16a^2-8ab+b^2$
+\item $x^2-9$
+\item $25x^2-16y^2$
+\item $x^2+x-12$
+\item $x^2-6x+8$
+\item $x^2-5xy+6y^2$
+\item $x^2+(2y+1)x+y(y+1)$\\
+\end{edaenumerate}
+
+因数分解の公式(4)を利用して因数分解してみよう.
+
+因数分解の公式(4)を再掲すると, 以下の通りである.
+\begin{shadebox}
+\name{因数分解の公式(4)}
+
+\centerline{$acx^2+(ad+bc)x+bd=(ax+b)(cx+d)$}
+\end{shadebox}
+
+\noindent 
+\name{例11}
+$3x^2+5x-2$の因数分解
+
+因数分解の公式(4)において, $ac=3,\, ad+bc=5,\, bd=-2$となるような$a,\, b,\, c,\, d$を探す. その際, 次のような図(\daiji{たすき掛け})を利用するとよい.
+
+\centerline{
+\def\tasukikata{2}
+$\Tasuki{a}{c}{b}{d}{bc}{ad}{ad+bc}$
+}
+\begin{enumerate}[(i)]
+\item $ac=3$の3を積の形に分解すると\hspace{2em}$3\times 1$
+
+$bd=-2$の$-2$を積の形に分解すると\hspace{2em}$(-2)\times 1,\, (-1)\times 2$
+
+\item $a=3,\, c=1$として, $ad+bc=5$となるものを, たすき掛けで調べる.
+
+\def\tasukikata{1}
+$\tasuki{3}{1}{-2}{1}$
+より, $b=-2,\, d=1$の場合は不適である. 
+
+同様にして, $b=2,\, d=-1$の場合も不適であることが直ちにわかる.
+
+なお, 実際に, たすき掛けとして適するものは次の場合のみである.
+
+\centerline{
+\def\tasukikata{1}
+$\tasuki{3}{1}{-1}{2}$
+}
+
+すなわち\hspace{2em}$a=3,\, b=-1,\, c=1,\, d=2$
+\end{enumerate}
+
+よって\hspace{2em}$3x^2+5x-2=(3x-1)(x+2)$
+
+\begin{boxnote}
+\name{例題5}
+次の式を因数分解せよ.
+$$2x^2-5x+3$$
+\end{boxnote}
+\noindent
+\name{解答}
+
+$2x^2-5x+3=(2x-3)(x-1)$
+\hspace{6em}
+\def\tasukikata{1}
+$\tasuki{2}{1}{-3}{-1}$\\
+
+例題5の解答において, 因数分解前の式の定数項3を$(-3)\times (-1)$と分解した場合が適するが, $3\times 1$と分解する場合は, 計算しなくても不適であることがすぐにわかる. なぜなら, 3を$3\times 1$と分解してしまうと, $x$の係数が負になり得ないからである.\\
+
+\noindent
+\name{練習20}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $5x^2+17x+6$
+\item $3x^2-11x+8$
+\item $2x^2-x-6$
+\item $4x^2+8x-21$
+\item $8x^2+10x+3$
+\item $2a^2-9a-5$
+\item $6x^2-19xy+15y^2$
+\item $4x^2+12xy-40y^2$\\
+\end{edaenumerate}
+
+\noindent
+\name{練習21}
+$2x^2+mx+4$が1次式の積に因数分解できるような整数$m$の値をすべて求めよ. また, 求めた各々の$m$の値に対し, その式を因数分解せよ.\\
+
+因数分解の公式(5), (6)を利用して因数分解してみよう.
+
+\noindent
+\name{例12}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x^3+6x^2+12x+8=x^3+3\cdot x^2 \cdot 2+3\cdot x\cdot 2^2+2^3=(x+2)^3$
+\item $x^3-8a^3=x^3-(2a)^3=(x-2a)\{x^2+x\cdot 2a+(2a)^2\}=(x-2a)(x^2+2ax+4a^2)$
+\end{enumerate}
+
+\noindent
+\name{練習22}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $x^3-3x^2+3x-1$
+\item $x^3+9ax^2+27a^2x+27a^3$
+\item $x^3-1$
+\item $27x^3+64y^3$
+\end{edaenumerate}
+
+\newpage 
+\subsection{因数分解の工夫 (数学I, 数学I\hspace{-1.2pt}I)}
+複雑な式を因数分解する場合, 1.3.3の式の展開の工夫のときと同様に, 式の形に応じた工夫をすることで, 因数分解が簡単になることがある.
+
+\begin{boxnote}
+\name{例題6}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $x^4-2x^2-8$
+\item $x^6-y^6$
+\end{edaenumerate}
+\end{boxnote}
+
+\noindent
+\name{Point}\\
+(1)では, $x^2=A$とおけば因数分解の公式を利用できる.
+
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x^4-2x^2-8=(x^2)^2-2x^2-8=(x^2+2)(x^2-4)=(x^2+2)(x+2)(x-2)$
+\item \begin{eqnarray*}
+x^6-y^6&=&(x^3)^2-(y^3)^2=(x^3+y^3)(x^3-y^3)\\
+&=&(x+y)(x^2-xy+y^2)(x-y)(x^2+xy+y^2)
+\end{eqnarray*}
+\end{enumerate}
+
+\noindent
+\name{練習23}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $x^6+7x^3-8$
+\item $x^4-16$\\
+\end{edaenumerate}
+
+2つ以上の文字を含む式を因数分解するとき, すぐに因数分解の公式を利用できない場合は, 式を\dotuline{1つの文字について整理}してみるとよい. 特に, 次数の低い文字について整理するとよい.
+
+\begin{boxnote}
+\name{例題7}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $x^2+xy+x+2y-2$
+\item $2x^2+5xy+3y^2-3x-5y-2$
+\end{edaenumerate}
+\end{boxnote}
+
+\newpage 
+
+
+
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item \begin{eqnarray*}
+x^2+xy+x+2y-2&=&(x+2)y+(x^2+x-2)\\
+&=&(x+2)y+(x+2)(x-1)\\
+&=&(x+2)\{ y+(x-1) \}=(x+2)(x+y-1)
+\end{eqnarray*}
+\item \begin{eqnarray*}
+&{}&2x^2+5xy+3y^2-3x-5y-2\\
+&=&2x^2+(5y-3)x+(3y^2-5y-2)\\
+&=&2x^2+(5y-3)x+(3y+1)(y-2)\cdots\text{\ajMaru{1}}\\
+&=&\{ 2x+(3y+1) \}\{ x+(y-2) \}\cdots\text{\ajMaru{2}}\\
+&=& (2x+3y+1)(x+y-2)
+\end{eqnarray*}
+\centerline{↓↓↓\ajMaru{1}から\ajMaru{2}へ因数分解するときに使ったたすき掛け↓↓↓}\\
+\centerline{\def\tasukikata{2}
+$\Tasuki{2}{1}{3y+1}{y-2}{3y+1}{2y-4}{5y-3}$}\\
+\end{enumerate}
+
+\noindent
+\name{練習24}
+次の式を因数分解せよ.
+\begin{edaenumerate}<2>[(1)]
+\item $x^2-y^2+2y-1$
+\item $x^2+xy-4x-y+3$
+\item $x^2+3xy+2y^2-2x-3y+1$
+\item $3x^2-ax-2a^2-9x-a+6$
+\end{edaenumerate}
+
+\begin{itembox}[l]{\name{因数分解のまとめ(基本)}}
+\begin{enumerate}[1. ]
+\item 共通因数があれば, それをくくりだす.
+\item 因数分解の公式を利用できないかを考える.
+\item 2つ以上の文字を含む式で, すぐに因数分解の公式を利用できない場合は, 式を次数の低い1つの文字について整理してみる.
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{練習25}
+次の式を因数分解せよ.
+$$a(b^2-c^2)+b(c^2-a^2)+c(a^2-b^2)$$
+
+
+
+
+\newpage 
+\begin{boxnote}
+\name{例題8}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 等式$a^3+b^3=(a+b)^3-3ab(a+b)$が成り立つことを示せ.
+\item (1)の等式を用いて, $a^3+b^3+c^3-3abc$を因数分解せよ.
+\end{enumerate}
+\end{boxnote}
+
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(a+b)^3=a^3+3a^2b+3ab^2+b^3$であるから\hspace{2em}$a^3+b^3+3ab(a+b)=(a+b)^3$
+
+両辺から$3ab(a+b)$を引くと\hspace{2em}$a^3+b^3=(a+b)^3-3ab(a+b)$
+
+よって, 題意は示された.
+
+\item \begin{eqnarray*}
+a^3+b^3+c^3-3abc&=&(a^3+b^3)+c^3-3abc\\
+&=&(a+b)^3-3ab(a+b)+c^3-3abc\\
+&=&(a+b)^3+c^3-3ab(a+b)-3abc\\
+&=&\{ (a+b)+c \}^3-3(a+b)c\{ (a+b)+c \}-3ab(a+b+c)\\
+&=&(a+b+c)\{ (a+b+c)^2 -3(a+b)c-3ab \}\\
+&=&(a+b+c)(a^2+b^2+c^2-ab-bc-ca)
+\end{eqnarray*}
+\end{enumerate}
+
+\subsection*{補足}
+例題8(2)で得られた次の式は, 展開・因数分解の公式として覚えておいてよい.
+$$\daiji{a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)}$$
+
+\noindent 
+\name{練習26}
+次の式を因数分解せよ.
+\begin{edaenumerate}[(1)]
+\item $x^3+3xy+y^3-1$
+\item $x^3+6xy-8y^3+1$
+\end{edaenumerate}
+
+\subsection*{補足}
+与えられた多項式を因数分解する場合, 特に断りのない限り, \textbf{因数の係数が有理数の範囲で, 可能な限り多項式の積で分解する.}
+
+しかし, 例えば$x^2-x+\bunsuu{1}{4}$の場合, 
+$$x^2-x+\bunsuu{1}{4}=\left(x-\bunsuu{1}{2}\right)^2,\ x^2-x+\bunsuu{1}{4}=\bunsuu{1}{4}(4x^2-4x+1)=\bunsuu{1}{4}(2x-1)^2$$
+といった複数の答えが考えられるが, どちらも正解である.
+
+\section{多項式の除法}
+多項式の加法, 減法, 乗法については, 中学校からここまで学習してきた. 次は, 多項式の除法(割り算)について考える.\\
+\dotfill
+\subsection{多項式の割り算 (数学I\hspace{-1.2pt}I)}
+\begin{wrapfigure}[7]{r}{5cm}
+$\zyohou{1,4,2,}% 被除式
+{1,1}% 除式
+{,1,2}% 商
+{1,1,% 途中の計算式
+3,2,% を , で区切って
+2,2,% 並べる．
+10
+}$
+\end{wrapfigure}
+
+小学校では, 自然数を自然数で割る計算を行い, 商と余りを求めることを学習した. 
+
+例えば, 142を11で割った商と余りを求めるには, 右のような割り算の筆算をして, 商12, 余り10が得られる. このことは, 次の等式で表すことができる.
+$$142=11\times 12+10$$
+
+一般に, どんな2つの自然数$a,\, b$に対しても,  
+$$\daiji{a=bq+r\hspace{1em}(\dotuline{0\leqq r<b})}$$
+を満たす非負整数 (0以上の整数) $q, r$の組がただ1通りに定まる\footnote[1]{このことの証明は, 第9章「整数の性質」で扱う.}. 
+
+このとき, 非負整数$q,\, r$を, それぞれ$a$を$b$で割った \daiji{商, 余り} といい, 特に, $r=0$ \\ すなわち $a=bq$のとき, $a$は$b$で \daiji{割り切れる} というのであった.
+
+多項式の割り算について, 自然数の割り算と比較しながら, その方法を学習しよう.\\
+
+多項式を多項式で割る計算は, 自然数の割り算と同じような方法で行う. 
+
+\begin{wrapfigure}[9]{r}{5cm}
+\centerline{$\izyohou{1,-5,2}{1,-1}$}
+\end{wrapfigure}
+
+例えば, $x^2-5x+2$を$x-1$で割ると, 次のようになる.
+\begin{enumerate}[(1)]
+\vspace{-1em}
+\item 割られる式の最高次の項$x^2$を消すために,\\ $(x-1)\times x$を引く.
+\item (1)で引いて得られた式$-4x+2$の最高次の項$-4x$を消すために, $(x-1)\times (-4)$を引く.
+\item (2)で引いて得られた式$-2$は, 割る式$x-1$よりも次数が低いので, これ以上計算を続けることができず, これで計算は終了となる.
+\end{enumerate}
+
+\newpage 
+
+前ページの計算結果から, $x^2-5x+2$を$x-1$で割った商は$x-4$, 余りは$-2$であり,  
+$$x^2-5x+2=(x-1)(x-4)-2$$
+が成り立つ.\\
+
+一般に, 次が成り立つ.
+
+\begin{shadebox}
+どんな同じ文字についての2つの多項式$A,\, B\ (B\neqq 0)$に対しても, 
+$$\daiji{A=BQ+R\hspace{1em}(\dotuline{R\text{は0か, $B$より次数の低い多項式}})}$$
+を満たす多項式$Q,\, R$がただ1通りに定まる.
+\end{shadebox}
+このとき, 多項式$Q,\, R$を, それぞれ$A$を$B$で割った \daiji{商, 余り} という. 特に, $R=0$ すなわち $A=BQ$のとき, $A$は$B$で \daiji{割り切れる} という.\\
+
+\noindent
+\name{例13} 多項式$2x^3-7x^2+8$を多項式$x^2-4x+3$で割った商と余りを求める.
+
+\centerline{$\izyohou{2,-7,,8}{1,-4,3}$}
+
+上の計算より, 商は$2x+1$, 余りは$-2x+5$\\
+
+\noindent
+\name{練習27} 次の多項式$A,\, B$について, $A$を$B$で割った商と余りを求めよ.
+\begin{enumerate}[(1)]
+\vspace{-1em}
+\item $A=x^2+5x+8,\, B=x+2$
+\item $A=2x^3+5x^2-2x+4,\, B=x^2-5x+6$
+\item $A=x^3-5x+7,\, B=x^2+2x+4$
+\end{enumerate}
+
+
+\newpage
+\begin{boxnote}
+\name{例題9}
+多項式$x^3+2x-1$を多項式$B$で割ると, 商が$x+2$, 余りが$6x-1$であるような$B$を求めよ. 
+\end{boxnote}
+
+\noindent
+\name{解答}
+
+題意から, 次の等式が成り立つ.
+$$x^3+2x-1=B(x+2)+6x-1$$
+
+整理して\hspace{2em}$x^3-4x=B(x+2)\ \cdots$\ajMaru{1}
+
+よって, $x^3-4x$は$x+2$で割り切れて, その商が$B$である.
+
+下の計算により, $B=x^2-2x$を得る.
+
+\centerline{$\izyohou{1,,-4,}{1,2}$}
+
+
+\noindent
+\name{別解} (\ajMaru{1}までは同じ)
+
+\ajMaru{1}の左辺を因数分解して\hspace{2em}$x(x-2)(x+2)=B(x+2)$
+
+これが$x$についての恒等式なので, $B=x(x-2)=x^2-2x$を得る.\\
+
+\subsection*{補足}
+$(a+b)^2=a^2+2ab+b^2$や$x^2-5x+2=(x-1)(x-4)-2$のように, 含まれている各文字にどのような値を代入しても, 両辺の値が存在する限り常に成り立つ等式を, それらの文字についての \daiji{\ruby{恒等式}{こう|とう|しき}} という. 一方, 等式$x^2-5x+6=0$は, $x=2$または$x=3$のときに限り成り立つので, 恒等式ではない. 
+
+詳しくは, 第4章「式と証明」で扱う.\\
+
+\noindent
+\name{練習28} 多項式$x^3+3x^2+4x+1$を多項式$B$で割ると, 商が$x+1$, 余りが$2x+1$であるような$B$を求めよ.
+
+\newpage
+\noindent
+\column
+
+\vspace{-1.8em}
+\section*{多項式の除法の原理}
+\addcontentsline{toc}{subsection}{Column　多項式の除法の原理}
+
+{\normalsize 第2章「集合と命題」で学習する内容や, 第10章「数列」で学習する内容を必要とするが, 多項式の割り算における商と余りがただ1通りに定まることの証明を扱う. 意欲がある方は読むとよい. 
+
+なお, このコラム内では, $x$についての多項式を$A(x)$や$B(x)$などで表し, 多項式$A(x)$の次数を, $\deg A(x)$で表すことにする. 一般に, 多項式$A(x)$について, $A(x)\neqq 0$のとき, $\deg A(x)\geqq 0$が成り立つ. 例えば, 多項式$A(x)=x^2-x,\, B(x)=3$はそれぞれ2次式, 0次式であるから, $\deg A(x)=2,\, \deg B(x)=0$である. なお, 数0の次数$\deg 0$は定義しない.}
+
+\begin{itembox}[l]{\name{多項式の除法の原理}}
+どんな2つの多項式$A(x),\, B(x)\ (B(x)\neqq 0)$に対しても, 
+$$A(x)=B(x)Q(x)+R(x)\hspace{1em}(\dotuline{R(x)=0\text{ または }\deg R(x)<\deg B(x)})$$
+を満たす多項式$Q(x),\, R(x)$がただ1通りに定まる.
+\end{itembox}
+
+\noindent
+\name{証明}\\
+\noindent
+(存在性)
+
+どんな多項式$A(x),\, B(x)\ (B(x)\neqq 0)$に対しても, 
+$$A(x)=B(x)Q(x)+R(x)\hspace{1em}(R(x)=0\text{ または }\deg R(x)<\deg B(x))\ \cdots\text{\ajMaru{1}}$$
+を満たす多項式$Q(x),\, R(x)$が\dotuline{存在すること}を示す.
+
+$A(x)=0$のときは, $0=B(x)\cdot 0 +0$であるから, $Q(x)=0,\, R(x)=0$とおけば, $A(x)=B(x)Q(x)+R(x)$となる.
+
+次に, 0でないどんな多項式$A(x),\, B(x)$に対しても, \ajMaru{1}を満たす多項式$Q(x),\, R(x)$が存在することを, $\deg A(x)$に関する数学的帰納法で示す.
+\begin{enumerate}[(1)]
+\item $\deg A(x)=0$のとき, $A(x)=a\ (a\neqq 0)$とする. 
+
+まず, $\deg B(x)\geqq 1$のとき, $A(x)=B(x)\cdot 0+A(x)$より, $Q(x)=0,\, R(x)=A(x)$とおけば, $\deg R(x)<\deg B(x)$で, $A(x)=B(x)Q(x)+R(x)$となる. 
+
+また, $\deg B(x)=0$のとき, $B(x)=b\ (b\neqq 0)$とすると, $a=b\cdot \bunsuu{a}{b}+0$より, $Q(x)=\bunsuu{a}{b},\, R(x)=0$とおけば, $A(x)=B(x)Q(x)+R(x)$となる. 
+
+よって, $\deg A(x)=0$のときは真である.
+
+\newpage
+\item $\deg A(x)\leqq n-1\ (n=1,\, 2,\, \ldots)$のときに真であると仮定して, $\deg A(x)=n$のときを考える. 
+
+$\deg B(x)>n$のとき, $Q(x)=0,\, R(x)=A(x)$とおけば, $\deg R(x)<\deg B(x)$で, 
+$A(x)=B(x)Q(x)+R(x)$となる. また, $\deg B(x)=0$のとき, 同様に$Q(x)=\bunsuu{A(x)}{B(x)},\, R(x)=0$とおけば, $A(x)=B(x)Q(x)+R(x)$となる. 
+
+一方, $0<\deg B(x)\leqq n$のときは, $m=\deg B(x)$として
+$$
+\left\{
+\begin{array}{ll}
+\displaystyle A(x)=\sum_{k=0}^n a_k x^k & (a_n \neqq 0)\\
+\displaystyle B(x)=\sum_{k=0}^m b_k x^k & (b_m \neqq 0)
+\end{array}
+\right.
+$$
+とおき, $P(x)=A(x)-\bunsuu{a_n}{b_m}x^{n-m}B(x)$とおくと, 
+\begin{eqnarray*}
+P(x) &=& \sum_{k=0}^n a_k x^k - \bunsuu{a_n}{b_m}x^{n-m}\sum_{k=0}^m b_k x^k\\
+&=& a_nx^n - \bunsuu{a_n}{\teisei[r](red){b_m}}x^{n-m}\cdot \teisei[r](red){b_m}x^m + \sum_{k=0}^{n-1} a_k x^k - \bunsuu{a_n}{b_m}x^{n-m}\sum_{k=0}^{m-1} b_k x^k\\
+&=& a_nx^n -a_nx^{(n-m)+m}+ \sum_{k=0}^{n-1} a_k x^k - \bunsuu{a_n}{b_m}x^{n-m}\sum_{k=0}^{m-1} b_k x^k\\
+&=&a_nx^n-a_nx^n+ \sum_{k=0}^{n-1} a_k x^k - \bunsuu{a_n}{b_m}x^{n-m}\sum_{k=0}^{m-1} b_k x^k\\
+&=& \sum_{k=0}^{n-1} a_k x^k - \bunsuu{a_n}{b_m}x^{n-m}\sum_{k=0}^{m-1} b_k x^k
+\end{eqnarray*}
+であるから, $\deg P(x)\leqq n-1$または$P(x)=0$を得る.
+\begin{enumerate}[(i)]
+\item $P(x)=0$のときは, 多項式$Q_1(x),\, R_1(x)$を$Q_1(x)=0,\, R_1(x)=0$で定めると, $P(x)=B(x)Q_1(x)+R_1(x)$となる.
+
+\item $\deg P(x)\leqq n-1$のときは, 数学的帰納法の仮定より, \\
+$P(x)=B(x)Q_1(x)+R_1(x)\hspace{1em}(R_1(x)=0\text{ または }\deg R_1(x)<\deg B(x))$\\
+を満たす多項式$Q_1(x),\, R_1(x)$が存在する.
+\end{enumerate}
+
+(i), (ii)のいずれの場合も, \\
+\centerline{$P(x)=B(x)Q_1(x)+R_1(x)\hspace{1em}(R_1(x)=0\text{ または }\deg R_1(x)<\deg B(x))$}\\
+を満たす多項式$Q_1(x),\, R_1(x)$が存在する.
+
+よって, $Q(x)=Q_1(x)+\bunsuu{a_n}{b_m}x^{n-m},\, R(x)=R_1(x)$とおくと, \\
+\centerline{$A(x)=B(x)Q(x)+R(x)\hspace{1em}(R(x)=0\text{ または }\deg R(x)<\deg B(x))$}\\
+となり, $\deg A(x)=n$のときも真となる.
+\end{enumerate}
+
+(1), (2)より, 0でないどんな多項式$A(x),\, B(x)$に対しても, \ajMaru{1}を満たす多項式 $Q(x),\, R(x)$が存在することが示され, 以上により, どんな多項式$A(x),\, B(x)$ $(B(x)\neqq 0)$に対しても, \ajMaru{1}を満たす多項式$Q(x),\, R(x)$が\dotuline{存在すること}が示された.\\
+\noindent
+(一意性)
+
+どんな多項式$A(x),\, B(x)\ (B(x)\neqq 0)$に対しても, \ajMaru{1}を満たす多項式$Q(x),\, R(x)$が\dotuline{ただ1通りに定まること}を示す. すべての多項式$A(x),\, B(x)\ (B(x)\neqq 0)$に対して, ある多項式$Q_2(x),\, Q_3(x),\, R_2(x),\, R_3(x)$が存在して, 
+$$
+\left\{
+\begin{array}{ll}
+A(x)=B(x)Q_2(x)+R_2(x)\hspace{1em}(R_2(x)=0\text{ または }\deg R_2(x)<\deg B(x)) & \cdots\text{\ajMaru{2}}\\
+A(x)=B(x)Q_3(x)+R_3(x)\hspace{1em}(R_3(x)=0\text{ または }\deg R_3(x)<\deg B(x)) & \cdots\text{\ajMaru{3}}
+\end{array}
+\right.
+$$
+と表されているとする. このとき, $Q_2(x)=Q_3(x)$かつ$R_2(x)=R_3(x)$であることを示せばよい.
+
+$\text{\ajMaru{2}}-\text{\ajMaru{3}}$より\hspace{2em}$0=B(x)Q_2(x)+R_2(x)-\{B(x)Q_3(x)+R_3(x)\}$
+
+すなわち\hspace{3.2em}$B(x)\{Q_2(x)-Q_3(x)\}=R_3(x)-R_2(x)\ \cdots\text{\ajMaru{4}}$
+
+ここで, $Q_2(x)-Q_3(x)\neqq 0$であると仮定すると, 
+
+\centerline{$\deg (B(x)\{Q_2(x)-Q_3(x)\})=\deg B(x)+\deg (Q_2(x)-Q_3(x))\geqq \deg B(x)\ \footnote[1]{一般に, 0でない多項式$f(x),\, g(x)$について, $\deg (f(x)g(x))=\deg f(x)+\deg g(x)$が成り立つ.\\ 例えば多項式$x^2,\, x^3$について, $\deg x^2 +\deg x^3=2+3=5,\, \deg (x^2\cdot x^3)=\deg x^{2+3}=\deg x^5 =5$より, 確かに$\deg (x^2\cdot x^3)=\deg x^2+\deg x^3$が成り立つ.}$}
+
+一方, 
+$$
+\left\{
+\begin{array}{l}
+R_2(x)=0\text{ または }\deg R_2(x)<\deg B(x)\\
+R_3(x)=0\text{ または }\deg R_3(x)<\deg B(x)
+\end{array}
+\right.
+$$
+であるから, $R_3(x)-R_2(x)=0$または$\deg(R_3(x)-R_2(x))<\deg B(x)$である.
+\begin{enumerate}[(I)]
+\vspace{-1em}
+\item $R_3(x)-R_2(x)=0$のとき, \ajMaru{4}より, $B(x)\{Q_2(x)-Q_3(x)\}=0$
+
+$B(x)\neqq 0,\, Q_2(x)-Q_3(x)\neqq 0$より, これは成り立たず, 矛盾.
+\item $\deg(R_3(x)-R_2(x))<\deg B(x)$のとき
+
+$\deg B(x)\leqq \deg (B(x)\{Q_2(x)-Q_3(x)\})$より,\\
+\centerline{$\deg(R_3(x)-R_2(x))<\deg (B(x)\{Q_2(x)-Q_3(x)\})$}\\
+となるが, これは矛盾.
+\end{enumerate}
+             
+\vspace{-1em}
+(I), (II)のいずれの場合も仮定に矛盾が生じるから, $Q_2(x)-Q_3(x)=0$となる.
+
+このとき, \ajMaru{4}から, $R_3(x)-R_2(x) = 0$となる. 
+
+よって, $Q_2(x)=Q_3(x)$かつ$R_2(x)=R_3(x)$を得る.\qed
+
+\newpage 
+\subsection{分数式 (数学I\hspace{-1.2pt}I)}
+$\bunsuu{1}{x},\, \bunsuu{x+1}{x-2},\, \bunsuu{x^2+2x-1}{x+1}$などのように, 0でない2つの多項式$A,\, B$によって$\bunsuu{A}{B}$の形に表され, \dotuline{$B$に文字を含む式}を, \daiji{分数式} という. $A=0$である場合や, $B$が0でない定数である場合, $\bunsuu{A}{B}$は分数式といわない (多項式である).
+
+多項式と分数式を合わせて \daiji{有理式} という. すなわち, 有理式とは, 2つの多項式$A,\, B\ (B\neqq 0)$によって$\bunsuu{A}{B}$の形に表される式のことである.\\
+
+分数式$\bunsuu{A}{B}$において, $B$をその \daiji{分母} といい, $A$ をその \daiji{分子} という.
+
+なお, 特に断りがなくても, \textbf{与えられた分数式の分母は0でないとする.} 
+             
+例えば, 分数式$\bunsuu{x+1}{x-2}$において, 特に断りがなくても, $x-2\neqq 0$ すなわち $x\neqq 2$が仮定される.\\
+
+分数式では, 次のように, 分母と分子に0でない同じ多項式を掛けても, 分母と分子をその共通因数で割っても, もとの式と等しくなる. 
+             $$\bunsuu{A}{B}=\bunsuu{AC}{BC}\ (\text{ただし, $C\neqq 0$}),\hspace{2em}\bunsuu{A\teisei[r](red){C}}{B\teisei[r](red){C}}=\bunsuu{A}{B}$$
+             
+分数式の分母と分子をその共通因数で割ることを, 分数式を \daiji{約分} するという.
+
+
+
+             
+
+
+
+
+
+
+
+
+

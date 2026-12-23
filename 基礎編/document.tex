@@ -1,0 +1,91 @@
+\documentclass[dvips]{jsbook}
+\addtolength{\fullwidth}{-26truemm} %全体の幅(ヘッダ部の幅)を既定値から26mm小さくする
+\setlength{\textwidth}{\fullwidth}  %本文の幅(textwidth)を全体の幅(=ヘッダ部の幅)にそろえる
+\setlength{\evensidemargin}{10truemm}   %偶数ページの左余白を10mm(+1インチ)にする
+\setlength{\oddsidemargin}{10truemm}    
+
+
+
+%前文(定義など)
+\input{preamble.tex}
+\usepackage{enumerate}
+
+%題名, 作成者, dateの定義
+
+
+%仮名(space)
+\input{title1.tex} 
+\usepackage{bm}
+
+%本名
+%\input{title2.tex}
+
+
+%end(題名, 作成者, dateの定義)
+
+%文字を丸で囲む："\ctext"
+%参考文献："\refname"
+%斜体太字："\bm"
+%「:=」：\coloneqq
+\begin{document}
+
+
+%段落の空白なし
+%\parindent = 0pt
+
+
+%題名, 作成者, date
+
+%章: \chapter{名前}
+%節: \section{名前}
+%小節: \subsection{名前}
+%小々節: \subsubsection{名前}
+\large
+
+
+
+
+\maketitle 
+
+\thispagestyle{empty}
+\clearpage
+\addtocounter{page}{-1}
+\newpage
+${}$
+\newpage
+
+
+\section*{はじめに}
+「体系的に学ぶ高校数学」シリーズは, 高校数学を素早く学ぶ必要性がある人や, 高校数学を素早く学びたい人, また, 体系的に学びなおしたい人などに向けて, 「体系的に効率よく, かつ, 論理的に学習できる高校数学の教科書」をモットーとした高校数学の参考書です.
+ 
+体系的に数学を学ぶ教材として, 例えば中高一貫用の教科書が挙げられますが, 中高一貫用ゆえか, 中学校数学の内容に一部高校数学の内容が組み込まれているので, 体系的に高校数学を勉強しようとしたときに, 高校生になって初めて中高一貫用の教科書シリーズの途中から読むとなると大変酷であると考えます.
+
+そこで, 小学校算数及び中学校数学の学習指導要領範囲以外の数学の知識がなくても高校数学を体系的に学べる参考書を作りたいと思い, 「体系的に学ぶ高校数学」シリーズを作成しました.
+
+「体系的に学ぶ高校数学」シリーズは, 〔基礎編〕〔図形編〕〔微分積分編〕〔確率統計編〕の計4巻からなり, 令和4年度入学生から適用された高校数学の学習指導要領の内容を再編して作成しています.
+
+なお, 本書の〔基礎編〕では, 令和3年度から実施された中学校数学の学習指導要領の範囲すべてを前提知識とすることにご留意ください.
+
+
+\tableofcontents
+
+
+
+\newpage
+\input{第01章.tex}
+%\input{第02章.tex}
+%\input{第03章.tex}
+%\input{第04章.tex}
+%\input{第05章.tex}
+%\input{第06章.tex}
+%\input{第07章.tex}
+%\input{第08章.tex}
+%\input{第09章.tex}
+%\input{第10章.tex}
+
+
+
+
+  
+
+\end{document}

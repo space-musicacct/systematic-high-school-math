@@ -1,0 +1,26 @@
+# 秘密情報
+.env
+.env.*
+
+# ビルド出力 (CloudLaTeX)
+.workspace/
+
+# ツールの自動生成物
+.github/modernize/
+
+# LaTeX 中間ファイル
+*.aux
+*.log
+*.dvi
+*.toc
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+
+# 外部の配布物 (原稿では未使用)
+基礎編/ascolorbox.sty
+基礎編/emath_sumple.pdf
