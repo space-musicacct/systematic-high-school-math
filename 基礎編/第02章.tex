@@ -4,4 +4,841 @@
 %一時的に字下げしない　\noindent
 %コラム　\column \\
 
+%ベン図 (斜線は, 傾き1の線分の端点を計算したもの)
+%\vennzu{斜線など}{図の下の説明}: 全体集合U, 集合A, Bの図
+%\vennzuAB{斜線など}{図の下の説明}: 集合A, Bだけの図
+\newcommand{\vennen}{%
+\put(2.6,2.1){\circle{3}}
+\put(4.4,2.1){\circle{3}}
+\put(1.3,3.6){\makebox(0,0){$A$}}
+\put(5.7,3.6){\makebox(0,0){$B$}}}
+\newcommand{\vennzu}[2]{{\unitlength=7mm
+\begin{picture}(7,5.6)(0,-1)
+#1\path(0,0)(7,0)(7,4.6)(0,4.6)(0,0)
+\put(0.4,4.2){\makebox(0,0){$U$}}
+\vennen
+\put(3.5,-0.6){\makebox(0,0){#2}}
+\end{picture}}}
+\newcommand{\vennzuAB}[2]{{\unitlength=7mm
+\begin{picture}(7,4.3)(0,-0.4)
+#1\vennen
+\put(3.5,0){\makebox(0,0){#2}}
+\end{picture}}}
+\newcommand{\venncap}{%
+\path(3.43,0.96)(3.98,1.51)%
+\path(3.25,1.14)(4.10,1.99)%
+\path(3.10,1.35)(4.08,2.33)%
+\path(2.99,1.60)(4.01,2.62)%
+\path(2.92,1.89)(3.89,2.86)%
+\path(2.91,2.24)(3.74,3.07)%
+\path(3.04,2.73)(3.56,3.25)%
+}
+\newcommand{\venncup}{%
+\path(4.99,0.72)(5.78,1.51)%
+\path(4.51,0.60)(5.90,1.99)%
+\path(4.17,0.62)(5.88,2.33)%
+\path(3.88,0.69)(5.81,2.62)%
+\path(3.64,0.81)(5.69,2.86)%
+\path(3.19,0.72)(5.54,3.07)%
+\path(2.71,0.60)(5.36,3.25)%
+\path(2.37,0.62)(5.15,3.40)%
+\path(2.08,0.69)(4.90,3.51)%
+\path(1.84,0.81)(4.61,3.58)%
+\path(1.63,0.96)(4.26,3.59)%
+\path(1.45,1.14)(3.77,3.46)%
+\path(1.30,1.35)(3.35,3.40)%
+\path(1.19,1.60)(3.10,3.51)%
+\path(1.12,1.89)(2.81,3.58)%
+\path(1.11,2.24)(2.46,3.59)%
+\path(1.24,2.73)(1.97,3.46)%
+}
+\newcommand{\venncupc}{%
+\path(6.79,0.00)(7.00,0.21)%
+\path(6.43,0.00)(7.00,0.57)%
+\path(6.07,0.00)(7.00,0.93)%
+\path(5.71,0.00)(7.00,1.29)%
+\path(5.35,0.00)(7.00,1.65)%
+\path(4.99,0.00)(7.00,2.01)%
+\path(4.63,0.00)(7.00,2.37)%
+\path(4.27,0.00)(4.99,0.72)%
+\path(5.78,1.51)(7.00,2.73)%
+\path(3.91,0.00)(4.51,0.60)%
+\path(5.90,1.99)(7.00,3.09)%
+\path(3.55,0.00)(4.17,0.62)%
+\path(5.88,2.33)(7.00,3.45)%
+\path(3.19,0.00)(3.88,0.69)%
+\path(5.81,2.62)(7.00,3.81)%
+\path(2.83,0.00)(3.64,0.81)%
+\path(5.69,2.86)(7.00,4.17)%
+\path(2.47,0.00)(3.19,0.72)%
+\path(5.54,3.07)(5.74,3.27)%
+\path(6.03,3.56)(7.00,4.53)%
+\path(2.11,0.00)(2.71,0.60)%
+\path(6.03,3.92)(6.71,4.60)%
+\path(1.75,0.00)(2.37,0.62)%
+\path(5.15,3.40)(5.37,3.62)%
+\path(5.68,3.93)(6.35,4.60)%
+\path(1.39,0.00)(2.08,0.69)%
+\path(4.90,3.51)(5.99,4.60)%
+\path(1.03,0.00)(1.84,0.81)%
+\path(4.61,3.58)(5.63,4.60)%
+\path(0.67,0.00)(1.63,0.96)%
+\path(4.26,3.59)(5.27,4.60)%
+\path(0.31,0.00)(1.45,1.14)%
+\path(3.77,3.46)(4.91,4.60)%
+\path(0.00,0.05)(1.30,1.35)%
+\path(3.35,3.40)(4.55,4.60)%
+\path(0.00,0.41)(1.19,1.60)%
+\path(3.10,3.51)(4.19,4.60)%
+\path(0.00,0.77)(1.12,1.89)%
+\path(2.81,3.58)(3.83,4.60)%
+\path(0.00,1.13)(1.11,2.24)%
+\path(2.46,3.59)(3.47,4.60)%
+\path(0.00,1.49)(1.24,2.73)%
+\path(1.97,3.46)(3.11,4.60)%
+\path(0.00,1.85)(1.42,3.27)%
+\path(1.63,3.48)(2.75,4.60)%
+\path(0.00,2.21)(1.06,3.27)%
+\path(1.63,3.84)(2.39,4.60)%
+\path(0.00,2.57)(0.97,3.54)%
+\path(1.36,3.93)(2.03,4.60)%
+\path(0.00,2.93)(0.83,3.76)%
+\path(0.84,3.77)(0.97,3.90)%
+\path(1.00,3.93)(1.67,4.60)%
+\path(0.00,3.29)(0.47,3.76)%
+\path(0.84,4.13)(1.31,4.60)%
+\path(0.00,3.65)(0.11,3.76)%
+\path(0.84,4.49)(0.95,4.60)%
+}
+\newcommand{\venncapc}{%
+\path(6.79,0.00)(7.00,0.21)%
+\path(6.43,0.00)(7.00,0.57)%
+\path(6.07,0.00)(7.00,0.93)%
+\path(5.71,0.00)(7.00,1.29)%
+\path(5.35,0.00)(7.00,1.65)%
+\path(4.99,0.00)(7.00,2.01)%
+\path(4.63,0.00)(7.00,2.37)%
+\path(4.27,0.00)(7.00,2.73)%
+\path(3.91,0.00)(7.00,3.09)%
+\path(3.55,0.00)(7.00,3.45)%
+\path(3.19,0.00)(7.00,3.81)%
+\path(2.83,0.00)(7.00,4.17)%
+\path(2.47,0.00)(3.43,0.96)%
+\path(3.98,1.51)(5.74,3.27)%
+\path(6.03,3.56)(7.00,4.53)%
+\path(2.11,0.00)(3.25,1.14)%
+\path(4.10,1.99)(5.38,3.27)%
+\path(6.03,3.92)(6.71,4.60)%
+\path(1.75,0.00)(3.10,1.35)%
+\path(4.08,2.33)(5.37,3.62)%
+\path(5.68,3.93)(6.35,4.60)%
+\path(1.39,0.00)(2.99,1.60)%
+\path(4.01,2.62)(5.99,4.60)%
+\path(1.03,0.00)(2.92,1.89)%
+\path(3.89,2.86)(5.63,4.60)%
+\path(0.67,0.00)(2.91,2.24)%
+\path(3.74,3.07)(5.27,4.60)%
+\path(0.31,0.00)(3.04,2.73)%
+\path(3.56,3.25)(4.91,4.60)%
+\path(0.00,0.05)(4.55,4.60)%
+\path(0.00,0.41)(4.19,4.60)%
+\path(0.00,0.77)(3.83,4.60)%
+\path(0.00,1.13)(3.47,4.60)%
+\path(0.00,1.49)(3.11,4.60)%
+\path(0.00,1.85)(1.42,3.27)%
+\path(1.63,3.48)(2.75,4.60)%
+\path(0.00,2.21)(1.06,3.27)%
+\path(1.63,3.84)(2.39,4.60)%
+\path(0.00,2.57)(0.97,3.54)%
+\path(1.36,3.93)(2.03,4.60)%
+\path(0.00,2.93)(0.83,3.76)%
+\path(0.84,3.77)(0.97,3.90)%
+\path(1.00,3.93)(1.67,4.60)%
+\path(0.00,3.29)(0.47,3.76)%
+\path(0.84,4.13)(1.31,4.60)%
+\path(0.00,3.65)(0.11,3.76)%
+\path(0.84,4.49)(0.95,4.60)%
+}
+\newcommand{\vennsa}{%
+\path(3.19,0.72)(3.43,0.96)%
+\path(2.71,0.60)(3.25,1.14)%
+\path(2.37,0.62)(3.10,1.35)%
+\path(2.08,0.69)(2.99,1.60)%
+\path(1.84,0.81)(2.92,1.89)%
+\path(1.63,0.96)(2.91,2.24)%
+\path(1.45,1.14)(3.04,2.73)%
+\path(1.30,1.35)(3.35,3.40)%
+\path(1.19,1.60)(3.10,3.51)%
+\path(1.12,1.89)(2.81,3.58)%
+\path(1.11,2.24)(2.46,3.59)%
+\path(1.24,2.73)(1.97,3.46)%
+}
+%補集合の図
+\newcommand{\hoshuugou}{{\unitlength=7mm
+\begin{picture}(7,4.6)
+\path(6.79,0.00)(7.00,0.21)%
+\path(6.43,0.00)(7.00,0.57)%
+\path(6.07,0.00)(7.00,0.93)%
+\path(5.71,0.00)(7.00,1.29)%
+\path(5.35,0.00)(7.00,1.65)%
+\path(4.99,0.00)(7.00,2.01)%
+\path(4.63,0.00)(7.00,2.37)%
+\path(4.27,0.00)(7.00,2.73)%
+\path(3.91,0.00)(7.00,3.09)%
+\path(3.55,0.00)(7.00,3.45)%
+\path(3.19,0.00)(3.83,0.64)%
+\path(4.96,1.77)(7.00,3.81)%
+\path(2.83,0.00)(3.43,0.60)%
+\path(5.00,2.17)(5.87,3.04)%
+\path(6.16,3.33)(7.00,4.17)%
+\path(2.47,0.00)(3.12,0.65)%
+\path(4.95,2.48)(5.51,3.04)%
+\path(6.16,3.69)(7.00,4.53)%
+\path(2.11,0.00)(2.86,0.75)%
+\path(4.85,2.74)(5.44,3.33)%
+\path(5.87,3.76)(6.71,4.60)%
+\path(1.75,0.00)(2.63,0.88)%
+\path(4.72,2.97)(5.44,3.69)%
+\path(5.51,3.76)(6.35,4.60)%
+\path(1.39,0.00)(2.43,1.04)%
+\path(4.56,3.17)(5.99,4.60)%
+\path(1.03,0.00)(2.27,1.24)%
+\path(4.36,3.33)(5.63,4.60)%
+\path(0.67,0.00)(2.14,1.47)%
+\path(4.13,3.46)(5.27,4.60)%
+\path(0.31,0.00)(2.05,1.74)%
+\path(3.86,3.55)(4.91,4.60)%
+\path(0.00,0.05)(2.00,2.05)%
+\path(3.55,3.60)(4.55,4.60)%
+\path(0.00,0.41)(2.04,2.45)%
+\path(3.15,3.56)(4.19,4.60)%
+\path(0.00,0.77)(3.83,4.60)%
+\path(0.00,1.13)(3.47,4.60)%
+\path(0.00,1.49)(3.11,4.60)%
+\path(0.00,1.85)(2.75,4.60)%
+\path(0.00,2.21)(2.39,4.60)%
+\path(0.00,2.57)(2.03,4.60)%
+\path(0.00,2.93)(0.83,3.76)%
+\path(0.84,3.77)(1.67,4.60)%
+\path(0.00,3.29)(0.47,3.76)%
+\path(0.84,4.13)(1.31,4.60)%
+\path(0.00,3.65)(0.11,3.76)%
+\path(0.84,4.49)(0.95,4.60)%
+\path(0,0)(7,0)(7,4.6)(0,4.6)(0,0)
+\put(3.5,2.1){\circle{3}}
+\put(0.4,4.2){\makebox(0,0){$U$}}
+\put(3.5,2.1){\makebox(0,0){$A$}}
+\put(5.8,3.4){\makebox(0,0){$\overline{A}$}}
+\end{picture}}}
+
 \chapter{集合と命題}
+\vfill
+第1章では, 「$x<-3$または$3<x$」や「2つの不等式を同時に成り立たせる」, 「反例」といった言葉を用いた. 
+
+この章では, まず, ものの集まりを数学的に扱うための「集合」を学習し, それを土台として, 「ならば」「かつ」「または」「すべて」「ある」などの, 数学で用いられる言葉の意味を正確に捉える.
+
+ここで学習する内容は, この先のすべての章で, 論理的に正しく考え, 正しく伝えるための基礎となる.
+\vfill
+
+\newpage
+\section{集合}
+ここでは, ものの集まりを表す「集合」について学習しよう.\\
+\dotfill
+\subsection{集合と要素 (数学I)}
+「10以下の正の偶数の集まり」のように, 範囲がはっきりしたものの集まりを \daiji{集合} といい, 集合を構成している1つ1つのものを, その集合の \daiji{\ruby{要素}{よう|そ}} という.
+
+一方, 「大きい数の集まり」は, どの数が大きい数であるかがはっきりしないので, 集合とはいわない.
+
+$a$が集合$A$の要素であるとき, $a$は集合$A$に \daiji{属する} といい, \daiji{$a\in A$} と書く. また, $b$が集合$A$の要素でないことを, \daiji{$b\notin A$} と書く.
+
+\noindent
+\name{例1}
+10以下の正の偶数全体の集合を$A$とすると, 4は$A$の要素であり, 5は$A$の要素でないから
+$$4\in A,\hspace{2em}5\notin A$$
+
+\noindent
+\name{練習1}
+12の正の約数全体の集合を$A$とする. 次の\hspace{0.5em}$\Box$\hspace{0.5em}に適する記号$\in$または$\notin$を答えよ.
+\begin{edaenumerate}<4>[(1)]
+\item $3\ \Box\ A$
+\item $5\ \Box\ A$
+\item $12\ \Box\ A$
+\item $0\ \Box\ A$\\
+\end{edaenumerate}
+
+集合を表すには, $\{\hspace{1em}\}$を用いた次の2通りの方法がある.
+\begin{itembox}[l]{\name{集合の表し方}}
+\begin{enumerate}[(1)]
+\item 要素を書き並べる.\hspace{4.5em}$\{1,\, 2,\, 4,\, 8\}$
+\item 要素が満たす条件を書く.\hspace{1.5em}$\{x\mid x\text{は8の正の約数}\}$
+\end{enumerate}
+\end{itembox}
+
+(2)では, 縦線の左側に要素を代表する文字や式を, 右側にその文字が満たす条件を書く.
+
+なお, (1)では, 要素を書き並べる順番は問わない. また, 同じ要素は1つだけ書く.
+
+\newpage
+\noindent
+\name{例2}
+\begin{enumerate}[(1)]
+\item 100以下の正の偶数全体の集合は, 要素の個数が多いので, 省略記号$\ldots$を用いて, $\{2,\, 4,\, 6,\, \ldots,\, 100\}$と表す.
+\item 正の偶数全体の集合は, 要素が限りなく多くあるので, $\{2,\, 4,\, 6,\, \ldots\}$と表す. また, 正の偶数は$2n$ ($n$は自然数)の形で表されるので, $\{2n\mid n\text{は自然数}\}$とも表す.\\
+\end{enumerate}
+
+例2の(1)のように, 要素の個数が有限である集合を \daiji{有限集合} といい, (2)のように, 要素が限りなく多くある集合を \daiji{無限集合} という.
+
+\noindent
+\name{練習2}
+次の集合を, 要素を書き並べて表せ.
+\begin{edaenumerate}[(1)]
+\item $\{x\mid x\text{は20以下の素数}\}$
+\item $\{x\mid x\text{は整数},\ -2\leqq x\leqq 3\}$
+\item $\{3n\mid n=1,\, 2,\, 3,\, 4\}$
+\item $\{n^2\mid n\text{は整数},\ -2\leqq n\leqq 2\}$\\
+\end{edaenumerate}
+
+数の集合のうち, よく用いられるものは, 次のような特別な記号で表す.
+\begin{itembox}[l]{\name{数の集合の記号}}
+\begin{tabular}{ll}
+\daiji{$\mathbb{N}$} & 自然数全体の集合\hspace{1em}$\{1,\, 2,\, 3,\, \ldots\}$\\
+\daiji{$\mathbb{Z}$} & 整数全体の集合\hspace{2em}$\{\ldots,\, -2,\, -1,\, 0,\, 1,\, 2,\, \ldots\}$\\
+\daiji{$\mathbb{Q}$} & 有理数全体の集合\hspace{1em}$\left\{\bunsuu{m}{n}\ \middle|\ m\in\mathbb{Z},\ n\in\mathbb{Z},\ n\neqq 0\right\}$\rule[-1.4em]{0pt}{3.3em}\\
+\daiji{$\mathbb{R}$} & 実数全体の集合
+\end{tabular}
+\end{itembox}
+
+これらの記号を用いると, 例えば「$x$は実数である」ことを, $x\in\mathbb{R}$と簡潔に表すことができる.
+
+\noindent
+\name{例3}
+$-3\in\mathbb{Z},\hspace{1.5em}-3\notin\mathbb{N},\hspace{1.5em}\bunsuu{1}{2}\in\mathbb{Q},\hspace{1.5em}\sqrt{2}\notin\mathbb{Q},\hspace{1.5em}\sqrt{2}\in\mathbb{R}$\\
+
+\noindent
+\name{練習3}
+次の\hspace{0.5em}$\Box$\hspace{0.5em}に適する記号$\in$または$\notin$を答えよ.
+\begin{edaenumerate}<3>[(1)]
+\item $-5\ \Box\ \mathbb{N}$
+\item $0\ \Box\ \mathbb{Z}$
+\item $0.\dot{3}\ \Box\ \mathbb{Q}$
+\item $\pi\ \Box\ \mathbb{Q}$
+\item $-\sqrt{5}\ \Box\ \mathbb{R}$
+\item $\sqrt{9}\ \Box\ \mathbb{N}$
+\end{edaenumerate}
+
+\newpage
+\subsection{部分集合 (数学I)}
+\begin{wrapfigure}[7]{r}{5cm}
+\unitlength=7mm
+\begin{picture}(6,4)
+\put(3.2,2){\circle{4}}
+\put(2.8,1.7){\circle{2}}
+\put(2.8,1.7){\makebox(0,0){$A$}}
+\put(4.4,2.6){\makebox(0,0){$B$}}
+\end{picture}
+\end{wrapfigure}
+2つの集合$A,\, B$について, $A$のどの要素も$B$の要素であるとき, すなわち
+$$x\in A\text{ならば}x\in B$$
+が成り立つとき, $A$は$B$の \daiji{部分集合} であるといい, \daiji{$A\subset B$} と書く. このとき, $A$は$B$に \daiji{含まれる}, または, $B$は$A$を \daiji{含む} という.
+
+右の図のように, 集合の関係を表した図を \daiji{ベン図} という.
+
+$A$のどの要素も$A$の要素であるから, $A\subset A$である. すなわち, どの集合も, その集合自身の部分集合である.
+
+また, $A$と$B$の要素がすべて一致しているとき, $A$と$B$は \daiji{等しい} といい, \daiji{$A=B$} と書く. $A=B$であることは, \dotuline{$A\subset B$と$B\subset A$がともに成り立つ}ことと同じである.
+
+$A\subset B$であるが$A\neqq B$であるとき, $A$は$B$の \daiji{\ruby{真部分集合}{しん|ぶ|ぶん|しゅう|ごう}} であるという.
+
+\noindent
+\name{例4}
+\begin{enumerate}[(1)]
+\item $A=\{1,\, 3\},\ B=\{1,\, 2,\, 3\}$について, $A\subset B$であり, $A$は$B$の真部分集合である.
+\item 自然数は整数であり, 整数は有理数であり, 有理数は実数であるから
+$$\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$$
+\end{enumerate}
+
+\noindent
+\name{練習4}
+$A=\{x\mid x\text{は12の正の約数}\}$とする. 次の集合のうち, $A$の部分集合であるものをすべて選べ.
+$$B=\{1,\, 3,\, 6\},\hspace{1.5em}C=\{2,\, 4,\, 8\},\hspace{1.5em}D=\{x\mid x\text{は6の正の約数}\}$$
+
+\newpage
+要素を1つももたない集合を \daiji{\ruby{空集合}{くう|しゅう|ごう}} といい, \daiji{$\varnothing$} で表す. 空集合は, どんな集合に対しても, その部分集合であると考える.
+
+\noindent
+\name{例5}
+集合$\{1,\, 2\}$の部分集合は, $\varnothing,\ \{1\},\ \{2\},\ \{1,\, 2\}$の4個である.\\
+
+\noindent
+\name{練習5}
+集合$\{a,\, b,\, c\}$の部分集合をすべて求めよ.
+
+\subsection*{補足}
+記号$\in$は「要素と集合」の関係を, 記号$\subset$は「集合と集合」の関係を表す. 例えば, $1\in\{1,\, 2\}$や$\{1\}\subset\{1,\, 2\}$は正しいが, $1\subset\{1,\, 2\}$や$\{1\}\in\{1,\, 2\}$は正しくない.
+
+\newpage
+\begin{boxnote}
+\name{例題1}
+次のことを示せ.
+\begin{enumerate}[(1)]
+\item $A=\{4n\mid n\in\mathbb{Z}\},\ B=\{2n\mid n\in\mathbb{Z}\}$のとき, $A\subset B$である.
+\item $C=\{2n+1\mid n\in\mathbb{Z}\},\ D=\{2n-1\mid n\in\mathbb{Z}\}$のとき, $C=D$である.
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $A$の要素を1つとって$x$とし, $x$が$B$の要素であること, すなわち, $x$が$2\times(\text{整数})$の形で表されることを示す.
+\item \daiji{$C\subset D$と$D\subset C$の両方を示す}.
+\end{enumerate}
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x\in A$とすると, 整数$k$を用いて$x=4k$と表され
+$$x=4k=2\cdot 2k$$
+
+$2k$は整数であるから, $x\in B$である.
+
+よって, $x\in A$ならば$x\in B$が成り立つので, $A\subset B$である.\qed
+\item $x\in C$とすると, 整数$k$を用いて$x=2k+1$と表され
+$$x=2k+1=2(k+1)-1$$
+
+$k+1$は整数であるから, $x\in D$である. よって\hspace{1em}$C\subset D\ \cdots$\ajMaru{1}
+
+また, $x\in D$とすると, 整数$l$を用いて$x=2l-1$と表され
+$$x=2l-1=2(l-1)+1$$
+
+$l-1$は整数であるから, $x\in C$である. よって\hspace{1em}$D\subset C\ \cdots$\ajMaru{2}
+
+\ajMaru{1}, \ajMaru{2}より, $C=D$である.\qed
+\end{enumerate}
+
+\noindent
+\name{練習6}
+次のことを示せ.
+\begin{enumerate}[(1)]
+\item $A=\{6n\mid n\in\mathbb{Z}\},\ B=\{3n\mid n\in\mathbb{Z}\}$のとき, $A\subset B$である.
+\item $C=\{3n+1\mid n\in\mathbb{Z}\},\ D=\{3n-2\mid n\in\mathbb{Z}\}$のとき, $C=D$である.
+\end{enumerate}
+
+\newpage
+\subsection{共通部分と和集合 (数学I)}
+2つの集合$A,\, B$について, $A$と$B$の両方に属する要素全体の集合を, $A$と$B$の \daiji{共通部分} といい, \daiji{$A\cap B$} と書く.
+
+また, $A$と$B$の少なくとも一方に属する要素全体の集合を, $A$と$B$の \daiji{和集合} といい, \daiji{$A\cup B$} と書く.
+
+すなわち
+$$A\cap B=\{x\mid x\in A\text{かつ}x\in B\},\hspace{2em}A\cup B=\{x\mid x\in A\text{または}x\in B\}$$
+
+\begin{center}
+\vennzuAB{\venncap}{$A\cap B$}\hspace{2em}\vennzuAB{\venncup}{$A\cup B$}
+\end{center}
+
+\dotuline{数学における「$p$または$q$」は, $p$と$q$の両方が成り立つ場合も含む}ことに注意しよう.
+
+\noindent
+\name{例6}
+$A=\{1,\, 2,\, 3,\, 4\},\ B=\{2,\, 4,\, 6\}$のとき
+$$A\cap B=\{2,\, 4\},\hspace{2em}A\cup B=\{1,\, 2,\, 3,\, 4,\, 6\}$$
+
+例えば, $A=\{1,\, 3\},\ B=\{2,\, 4\}$のように, $A$と$B$の両方に属する要素がないとき, $A\cap B=\varnothing$である.\\
+
+\noindent
+\name{練習7}
+次の集合$A,\, B$について, $A\cap B$と$A\cup B$を求めよ.
+\begin{enumerate}[(1)]
+\item $A=\{1,\, 3,\, 5,\, 7\},\ B=\{2,\, 3,\, 5,\, 7\}$
+\item $A=\{x\mid x\text{は12の正の約数}\},\ B=\{x\mid x\text{は18の正の約数}\}$
+\end{enumerate}
+
+\newpage
+$x$についての不等式の解も, その不等式を成り立たせる実数$x$全体の集合と考えることができる.
+\begin{boxnote}
+\name{例題2}
+$\mathbb{R}$の部分集合$A,\ B$が$A=\{x\mid -2\leqq x<3\},\ B=\{x\mid 1<x\leqq 5\}$を満たすとき, 次の集合を求めよ.
+\begin{edaenumerate}[(1)]
+\item $A\cap B$
+\item $A\cup B$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+数直線上に図示して考える. 端の点を含むかどうかに注意する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 次の図の斜線部分であるから\hspace{1em}$A\cap B=\{x\mid 1<x<3\}$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-4,7)(0,1.6)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(-2,-0.2)}[s]{$-2$}
+\Put{(1,-0.2)}[s]{$1$}
+\Put{(3,-0.2)}[s]{$3$}
+\Put{(5,-0.2)}[s]{$5$}
+\put(1,0.4){\line(1,1){0.4}}
+\multiput(1,0)(0.4,0){4}{\line(1,1){0.8}}
+\put(2.6,0){\line(1,1){0.4}}
+\Drawline{(-2,0)(-2,0.8)(3,0.8)(3,0)}
+\Drawline{(1,0)(1,1.4)(5,1.4)(5,0)}
+\Put{(-2,0.8)}[w]{$A$}
+\Put{(5,1.4)}[e]{$B$}
+\Kuromaru[3pt]{(-2,0)}
+\Siromaru[3pt]{(1,0)}
+\Siromaru[3pt]{(3,0)}
+\Kuromaru[3pt]{(5,0)}
+\end{zahyou*}
+\end{center}
+\item 次の図の斜線部分であるから\hspace{1em}$A\cup B=\{x\mid -2\leqq x\leqq 5\}$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-4,7)(0,1.6)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(-2,-0.2)}[s]{$-2$}
+\Put{(1,-0.2)}[s]{$1$}
+\Put{(3,-0.2)}[s]{$3$}
+\Put{(5,-0.2)}[s]{$5$}
+\path(-2.00,0.40)(-1.60,0.80)
+\path(-2.00,0.00)(-1.20,0.80)
+\path(-1.60,0.00)(-0.80,0.80)
+\path(-1.20,0.00)(-0.40,0.80)
+\path(-0.80,0.00)(0.00,0.80)
+\path(-0.40,0.00)(0.40,0.80)
+\path(0.00,0.00)(0.80,0.80)
+\path(1.00,1.00)(1.40,1.40)
+\path(0.40,0.00)(1.80,1.40)
+\path(0.80,0.00)(2.20,1.40)
+\path(1.20,0.00)(2.60,1.40)
+\path(1.60,0.00)(3.00,1.40)
+\path(2.00,0.00)(3.40,1.40)
+\path(2.40,0.00)(3.80,1.40)
+\path(2.80,0.00)(4.20,1.40)
+\path(3.20,0.00)(4.60,1.40)
+\path(3.60,0.00)(5.00,1.40)
+\path(4.00,0.00)(5.00,1.00)
+\path(4.40,0.00)(5.00,0.60)
+\path(4.80,0.00)(5.00,0.20)
+\Drawline{(-2,0)(-2,0.8)(3,0.8)(3,0)}
+\Drawline{(1,0)(1,1.4)(5,1.4)(5,0)}
+\Put{(-2,0.8)}[w]{$A$}
+\Put{(5,1.4)}[e]{$B$}
+\Kuromaru[3pt]{(-2,0)}
+\Siromaru[3pt]{(1,0)}
+\Siromaru[3pt]{(3,0)}
+\Kuromaru[3pt]{(5,0)}
+\end{zahyou*}
+\end{center}
+\end{enumerate}
+
+1.5.3で学習した連立不等式の解は, それぞれの不等式の解の集合の共通部分であり, 1.6.1で学習した不等式$|x|>3$の解$x<-3,\ 3<x$は, 2つの集合$\{x\mid x<-3\}$と$\{x\mid 3<x\}$の和集合である.\\
+
+\noindent
+\name{練習8}
+次の$\mathbb{R}$の部分集合$A,\, B$について, $A\cap B$と$A\cup B$を求めよ.
+\begin{enumerate}[(1)]
+\item $A=\{x\mid -1<x\leqq 4\},\ B=\{x\mid x<2\}$
+\item $A=\{x\mid |x|\leqq 3\},\ B=\{x\mid x\geqq 1\}$
+\end{enumerate}
+
+\newpage
+\subsection{補集合 (数学I)}
+集合を考えるとき, あらかじめ1つの集合$U$を定め, その部分集合だけを考えることが多い. このとき, $U$を \daiji{全体集合} という.
+
+全体集合$U$の部分集合$A$に対して, $U$の要素のうち, $A$に属さない要素全体の集合を, $A$の \daiji{\ruby{補集合}{ほ|しゅう|ごう}} といい, \daiji{$\overline{A}$} と書く. すなわち
+$$\overline{A}=\{x\mid x\in U\text{かつ}x\notin A\}$$
+
+\begin{center}
+\hoshuugou
+\end{center}
+
+補集合の定義から, 次のことが成り立つ.
+\begin{itembox}[l]{\name{補集合の性質}}
+$U$を全体集合とし, $A,\, B$を$U$の部分集合とする.
+\begin{enumerate}[(1)]
+\item $A\cap\overline{A}=\varnothing,\hspace{1.5em}A\cup\overline{A}=U,\hspace{1.5em}\overline{\overline{A}}=A$
+\item $\overline{\varnothing}=U,\hspace{1.5em}\overline{U}=\varnothing$
+\item $A\subset B$ならば\hspace{1em}$\overline{B}\subset\overline{A}$
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{例7}
+\begin{enumerate}[(1)]
+\item $U=\{1,\, 2,\, 3,\, 4,\, 5,\, 6\}$を全体集合とし, $A=\{1,\, 2,\, 4\}$とすると\hspace{1em}$\overline{A}=\{3,\, 5,\, 6\}$
+\item $\mathbb{R}$を全体集合とすると, $\overline{\mathbb{Q}}$は, 有理数でない実数全体の集合, すなわち, 無理数全体の集合である.\\
+\end{enumerate}
+
+補集合は, 全体集合をどのように定めるかによって変わる. 例えば, 例7の(1)の$A$について, 全体集合を$\{1,\, 2,\, 3,\, 4\}$とすると, $\overline{A}=\{3\}$である.
+
+\newpage
+$A\cup B$や$A\cap B$の補集合について, 次の \daiji{ド・モルガンの法則} が成り立つ.
+\begin{itembox}[l]{\name{ド・モルガンの法則}}
+$$\daiji{\overline{A\cup B}=\overline{A}\cap\overline{B}},\hspace{3em}\daiji{\overline{A\cap B}=\overline{A}\cup\overline{B}}$$
+\end{itembox}
+
+\begin{center}
+\vennzu{\venncupc}{$\overline{A\cup B}=\overline{A}\cap\overline{B}$}\hspace{2em}\vennzu{\venncapc}{$\overline{A\cap B}=\overline{A}\cup\overline{B}$}
+\end{center}
+
+全体集合の要素$x$について考えてみよう.
+
+$x\in\overline{A\cup B}$であることは, $x$が「$A$と$B$の少なくとも一方に属する」ことはない, すなわち, $x$が$A$にも$B$にも属さないことであるから, $x\in\overline{A}\cap\overline{B}$であることと同じである.
+
+また, $x\in\overline{A\cap B}$であることは, $x$が「$A$と$B$の両方に属する」ことはない, すなわち, $x$が$A$と$B$の少なくとも一方に属さないことであるから, $x\in\overline{A}\cup\overline{B}$であることと同じである.
+
+このように, 補集合をとると, \dotuline{$\cup$と$\cap$が入れ替わる}ことに注意しよう.
+
+\subsection*{補足}
+\begin{wrapfigure}[6]{r}{5.2cm}
+\vennzuAB{\vennsa}{$A\setminus B$}
+\end{wrapfigure}
+2つの集合$A,\, B$について, $A$に属し, $B$に属さない要素全体の集合を, $A$から$B$を引いた \daiji{\ruby{差集合}{さ|しゅう|ごう}} といい, \daiji{$A\setminus B$} と書く. すなわち
+$$A\setminus B=\{x\mid x\in A\text{かつ}x\notin B\}$$
+
+例えば, $A=\{1,\, 2,\, 3,\, 4\},\ B=\{2,\, 4,\, 6\}$のとき, $A\setminus B=\{1,\, 3\},\ B\setminus A=\{6\}$である.
+
+全体集合$U$の部分集合$A,\, B$については, $\overline{A}=U\setminus A,\ A\setminus B=A\cap\overline{B}$が成り立つ.
+
+無理数全体の集合は, $\mathbb{R}$が全体集合のときは$\overline{\mathbb{Q}}$と表されるが, $\mathbb{R}$が全体集合でないときは, $\overline{\mathbb{Q}}$が無理数全体の集合を表すとは限らない. 差集合を用いると, 全体集合が何であっても, 無理数全体の集合を \daiji{$\mathbb{R}\setminus\mathbb{Q}$} と表すことができる.
+
+\newpage
+\begin{boxnote}
+\name{例題3}
+$U=\{1,\, 2,\, 3,\, 4,\, 5,\, 6,\, 7,\, 8,\, 9\}$を全体集合とする. $U$の部分集合$A=\{2,\, 4,\, 6,\, 8\},\ B=\{3,\, 6,\, 9\}$について, 次の集合を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $\overline{A}$
+\item $A\cap\overline{B}$
+\item $\overline{A}\cap\overline{B}$
+\item $\overline{A}\cup\overline{B}$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+ベン図に要素を書き込んで考える. (3), (4)は, ド・モルガンの法則を利用する.
+\begin{center}
+\vennzu{\put(1.9,2.7){\makebox(0,0){2}}\put(1.6,2.0){\makebox(0,0){4}}\put(2.1,1.4){\makebox(0,0){8}}\put(3.5,2.1){\makebox(0,0){6}}\put(5.0,2.6){\makebox(0,0){3}}\put(5.0,1.6){\makebox(0,0){9}}\put(0.6,1.0){\makebox(0,0){1}}\put(3.5,0.4){\makebox(0,0){5}}\put(6.4,1.0){\makebox(0,0){7}}}{}
+\end{center}
+\vspace{-2em}
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $\overline{A}=\{1,\, 3,\, 5,\, 7,\, 9\}$
+\item $A$に属し, $B$に属さない要素全体の集合であるから\hspace{1em}$A\cap\overline{B}=\{2,\, 4,\, 8\}$
+\item $A\cup B=\{2,\, 3,\, 4,\, 6,\, 8,\, 9\}$であるから\hspace{1em}$\overline{A}\cap\overline{B}=\overline{A\cup B}=\{1,\, 5,\, 7\}$
+\item $A\cap B=\{6\}$であるから\hspace{1em}$\overline{A}\cup\overline{B}=\overline{A\cap B}=\{1,\, 2,\, 3,\, 4,\, 5,\, 7,\, 8,\, 9\}$
+\end{enumerate}
+
+\noindent
+\name{練習9}
+$U=\{x\mid x\text{は10以下の自然数}\}$を全体集合とする. $U$の部分集合\\$A=\{1,\, 2,\, 3,\, 4,\, 5\},\ B=\{2,\, 4,\, 6,\, 8,\, 10\}$について, 次の集合を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $\overline{B}$
+\item $\overline{A}\cap B$
+\item $\overline{A}\cap\overline{B}$
+\item $\overline{A\cap B}$\\
+\end{edaenumerate}
+
+\noindent
+\name{練習10}
+$\mathbb{R}$を全体集合とする. $\mathbb{R}$の部分集合$A=\{x\mid -2\leqq x<5\},$ \\$B=\{x\mid x>1\}$について, 次の集合を求めよ.
+\begin{edaenumerate}<3>[(1)]
+\item $\overline{A}$
+\item $A\cap\overline{B}$
+\item $\overline{A}\cup\overline{B}$
+\end{edaenumerate}
+
+\newpage
+\subsection{集合の要素の個数 (数学A)}
+有限集合$A$の要素の個数を \daiji{$n(A)$} で表す. 空集合は要素を1つももたないから, $n(\varnothing)=0$である.
+
+\noindent
+\name{例8}
+$A=\{x\mid x\text{は8の正の約数}\}$とすると, $A=\{1,\, 2,\, 4,\, 8\}$であるから\hspace{1em}$n(A)=4$\\
+
+\begin{wrapfigure}[7]{r}{5.2cm}
+\vennzuAB{\venncap}{$A\cap B$}
+\end{wrapfigure}
+和集合$A\cup B$の要素の個数について考えてみよう.
+
+$A$の要素の個数と$B$の要素の個数を足すと, $A$と$B$の両方に属する要素, すなわち, $A\cap B$の要素を2回数えることになる.
+
+そこで, $n(A)+n(B)$から, 重複して数えた${n(A\cap B)}$を引けば, $n(A\cup B)$が得られる.
+
+特に, $A\cap B=\varnothing$のとき, $n(A\cap B)=0$であるから, $n(A\cup B)=n(A)+n(B)$となる.
+
+また, 全体集合$U$の要素は, $A$と$\overline{A}$のどちらか一方だけに属するから, $n(U)=n(A)+n(\overline{A})$である.
+
+以上から, 次のことが成り立つ.
+\begin{itembox}[l]{\name{集合の要素の個数}}
+全体集合$U$を有限集合とし, $A,\, B$を$U$の部分集合とする.
+\begin{enumerate}[(1)]
+\item \daiji{$n(A\cup B)=n(A)+n(B)-n(A\cap B)$}
+
+特に, $A\cap B=\varnothing$のとき\hspace{1em}$n(A\cup B)=n(A)+n(B)$
+\item \daiji{$n(\overline{A})=n(U)-n(A)$}
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{練習11}
+全体集合$U$と, その部分集合$A,\, B$について
+$$n(U)=30,\hspace{1.5em}n(A)=16,\hspace{1.5em}n(B)=11,\hspace{1.5em}n(A\cap B)=4$$
+であるとき, 次の値を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $n(A\cup B)$
+\item $n(\overline{A})$
+\item $n(\overline{A}\cap\overline{B})$
+\item $n(A\cap\overline{B})$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題4}
+100以下の自然数のうち, 次のような数は何個あるか.
+\begin{enumerate}[(1)]
+\item 3の倍数または4の倍数
+\item 3の倍数でも4の倍数でもない数
+\item 3の倍数であるが4の倍数でない数
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+3の倍数かつ4の倍数である数は, 3と4の最小公倍数12の倍数である. (2)はド・モルガンの法則を利用する.\\
+\name{解答}
+
+100以下の自然数全体の集合を$U$とし, そのうち, 3の倍数全体の集合を$A$, 4の倍数全体の集合を$B$とすると
+$$A=\{3\cdot 1,\, 3\cdot 2,\, \ldots,\, 3\cdot 33\},\hspace{2em}B=\{4\cdot 1,\, 4\cdot 2,\, \ldots,\, 4\cdot 25\}$$
+
+また, $A\cap B$は12の倍数全体の集合であるから
+$$A\cap B=\{12\cdot 1,\, 12\cdot 2,\, \ldots,\, 12\cdot 8\}$$
+
+よって\hspace{1em}$n(U)=100,\ n(A)=33,\ n(B)=25,\ n(A\cap B)=8$
+\begin{enumerate}[(1)]
+\item $n(A\cup B)=n(A)+n(B)-n(A\cap B)=33+25-8=50$\hspace{1em}よって\hspace{1em}50個
+\item $n(\overline{A}\cap\overline{B})=n(\overline{A\cup B})=n(U)-n(A\cup B)=100-50=50$\hspace{1em}よって\hspace{1em}50個
+\item 求める個数は$n(A\cap\overline{B})$である. $A$は, 共通の要素をもたない2つの集合$A\cap B$と$A\cap\overline{B}$の和集合であるから
+$$n(A\cap\overline{B})=n(A)-n(A\cap B)=33-8=25$$
+
+よって\hspace{1em}25個
+\end{enumerate}
+
+\noindent
+\name{練習12}
+200以下の自然数のうち, 次のような数は何個あるか.
+\begin{edaenumerate}[(1)]
+\item 4の倍数または6の倍数
+\item 4の倍数でも6の倍数でもない数
+\item 4の倍数であるが6の倍数でない数
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題5}
+40人の生徒に, 犬と猫が好きかどうかを尋ねたところ, 犬が好きな生徒は25人, 猫が好きな生徒は18人, どちらも好きでない生徒は5人であった. 次のような生徒は何人いるか.
+\begin{edaenumerate}[(1)]
+\item 犬と猫の両方が好きな生徒
+\item 犬だけが好きな生徒
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+集合を用いて条件を整理し, まず, $n(A\cup B)$を求める.\\
+\name{解答}
+
+生徒全体の集合を$U$とし, そのうち, 犬が好きな生徒全体の集合を$A$, 猫が好きな生徒全体の集合を$B$とすると
+$$n(U)=40,\hspace{1.5em}n(A)=25,\hspace{1.5em}n(B)=18,\hspace{1.5em}n(\overline{A}\cap\overline{B})=5$$
+
+$\overline{A}\cap\overline{B}=\overline{A\cup B}$であるから
+$$n(A\cup B)=n(U)-n(\overline{A\cup B})=40-5=35$$
+\begin{enumerate}[(1)]
+\item $n(A\cup B)=n(A)+n(B)-n(A\cap B)$であるから
+$$n(A\cap B)=n(A)+n(B)-n(A\cup B)=25+18-35=8$$
+
+よって\hspace{1em}8人
+\item $n(A\cap\overline{B})=n(A)-n(A\cap B)=25-8=17$\hspace{1em}よって\hspace{1em}17人
+\end{enumerate}
+
+\noindent
+\name{練習13}
+50人の生徒に, 2つの問題$a,\, b$を解かせたところ, $a$を正解した生徒は32人, $b$を正解した生徒は27人, どちらも正解しなかった生徒は6人であった. 次のような生徒は何人いるか.
+\begin{edaenumerate}[(1)]
+\item $a$と$b$の両方を正解した生徒
+\item $b$だけを正解した生徒
+\end{edaenumerate}
+
+\newpage
+3つの集合$A,\, B,\, C$について, $(A\cup B)\cup C=A\cup(B\cup C),\ (A\cap B)\cap C=A\cap(B\cap C)$が成り立つ. そこで, これらをそれぞれ単に$A\cup B\cup C$, $A\cap B\cap C$と書き, $A,\, B,\, C$の和集合, 共通部分という.
+
+すなわち, $A\cup B\cup C$は$A,\, B,\, C$の少なくとも1つに属する要素全体の集合であり, $A\cap B\cap C$は$A,\, B,\, C$のすべてに属する要素全体の集合である.
+
+\begin{wrapfigure}[7]{r}{5.2cm}
+\unitlength=7mm
+\begin{picture}(7,5.2)
+\put(2.6,3.2){\circle{3}}
+\put(4.4,3.2){\circle{3}}
+\put(3.5,1.7){\circle{3}}
+\put(1.2,4.6){\makebox(0,0){$A$}}
+\put(5.8,4.6){\makebox(0,0){$B$}}
+\put(5.2,0.7){\makebox(0,0){$C$}}
+\put(2.0,3.6){\makebox(0,0){1}}
+\put(5.0,3.6){\makebox(0,0){1}}
+\put(3.5,0.9){\makebox(0,0){1}}
+\put(3.5,3.8){\makebox(0,0){2}}
+\put(2.6,2.2){\makebox(0,0){2}}
+\put(4.4,2.2){\makebox(0,0){2}}
+\put(3.5,2.7){\makebox(0,0){3}}
+\end{picture}
+\end{wrapfigure}
+$n(A\cup B\cup C)$について考えてみよう.
+
+$n(A)+n(B)+n(C)$では, 各部分の要素を, 右の図に書かれた回数だけ数えている.
+
+ここから$n(A\cap B),\, n(B\cap C),\, n(C\cap A)$を引くと, 図の2の部分は1回ずつ数えたことになるが, 図の3の部分, すなわち, $A\cap B\cap C$の要素は3回とも引かれて, 1回も数えていないことになる.
+
+そこで, 最後に$n(A\cap B\cap C)$を足せば, どの要素もちょうど1回ずつ数えたことになる.
+
+よって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{3つの集合の和集合の要素の個数}}
+$A,\, B,\, C$を有限集合とする.
+\begin{align*}
+n(A\cup B\cup C)=\ &n(A)+n(B)+n(C)\\
+&-n(A\cap B)-n(B\cap C)-n(C\cap A)+n(A\cap B\cap C)
+\end{align*}
+\end{itembox}
+
+\newpage
+\begin{boxnote}
+\name{例題6}
+100以下の自然数のうち, 2, 3, 5の少なくとも1つで割り切れる数は何個あるか.
+\end{boxnote}
+\noindent
+\name{Point}
+2, 3, 5の倍数全体の集合をそれぞれ$A,\, B,\, C$として, $n(A\cup B\cup C)$を求める.\\
+\name{解答}
+
+100以下の自然数のうち, 2の倍数, 3の倍数, 5の倍数全体の集合をそれぞれ$A,\, B,\, C$とすると
+$$n(A)=50,\hspace{1.5em}n(B)=33,\hspace{1.5em}n(C)=20$$
+
+$A\cap B,\, B\cap C,\, C\cap A$はそれぞれ6の倍数, 15の倍数, 10の倍数全体の集合であるから
+$$n(A\cap B)=16,\hspace{1.5em}n(B\cap C)=6,\hspace{1.5em}n(C\cap A)=10$$
+
+また, $A\cap B\cap C$は30の倍数全体の集合であるから\hspace{1em}$n(A\cap B\cap C)=3$
+
+よって\hspace{1em}$n(A\cup B\cup C)=50+33+20-16-6-10+3=74$
+
+したがって, 求める個数は\hspace{1em}74個\\
+
+\noindent
+\name{練習14}
+200以下の自然数のうち, 次のような数は何個あるか.
+\begin{enumerate}[(1)]
+\item 2, 5, 7の少なくとも1つで割り切れる数
+\item 2, 5, 7のどれでも割り切れない数
+\end{enumerate}
