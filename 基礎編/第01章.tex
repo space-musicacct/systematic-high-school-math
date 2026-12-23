@@ -1982,3 +1982,257 @@ x\geqq 2
 \Kuromaru[3pt]{(2,0)}
 \end{zahyou*}
 \end{center}
+
+\newpage
+\section{絶対値を含む1次方程式・1次不等式}
+ここでは, 絶対値の記号を含む1次方程式や1次不等式の解き方について学習しよう.\\
+\dotfill
+\subsection{絶対値と方程式・不等式 (数学I)}
+1.1.3で学習したように, $|x|$は, 数直線上で, $x$に対応する点と原点Oとの距離を表す.
+
+したがって, 方程式$|x|=3$の解は, 原点からの距離が3である点の座標であるから\hspace{1em}$x=\pm 3$
+
+また, 不等式$|x|<3$の解は, 原点からの距離が3より小さい点の座標の範囲であるから, 次の図の斜線部分のようになり\hspace{1em}$-3<x<3$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-7,7)(0,0.8)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(0,-0.2)}[s]{0}
+\Put{(-3,-0.2)}[s]{$-3$}
+\Put{(3,-0.2)}[s]{$3$}
+\put(-3,0.3){\line(1,1){0.3}}
+\multiput(-3,0)(0.3,0){19}{\line(1,1){0.6}}
+\put(2.7,0){\line(1,1){0.3}}
+\Drawline{(-3,0)(-3,0.6)(3,0.6)(3,0)}
+\Siromaru[3pt]{(-3,0)}
+\Siromaru[3pt]{(3,0)}
+\end{zahyou*}
+\end{center}
+
+同様に, 不等式$|x|>3$の解は, 原点からの距離が3より大きい点の座標の範囲であるから, 次の図の斜線部分のようになり\hspace{1em}$x<-3,\ 3<x$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-7,7)(0,0.8)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(0,-0.2)}[s]{0}
+\Put{(-3,-0.2)}[s]{$-3$}
+\Put{(3,-0.2)}[s]{$3$}
+\multiput(-6,0)(0.3,0){9}{\line(1,1){0.6}}
+\put(-3.3,0){\line(1,1){0.3}}
+\put(3,0.3){\line(1,1){0.3}}
+\multiput(3,0)(0.3,0){9}{\line(1,1){0.6}}
+\put(5.7,0){\line(1,1){0.3}}
+\Drawline{(-3,0)(-3,0.6)(-6,0.6)}
+\Drawline{(3,0)(3,0.6)(6,0.6)}
+\Siromaru[3pt]{(-3,0)}
+\Siromaru[3pt]{(3,0)}
+\end{zahyou*}
+\end{center}
+
+ここで, $x<-3,\ 3<x$は, 「$x<-3$または$3<x$」という意味であり, 連立不等式のように共通範囲を求めるのではないことに注意しよう.
+
+一般に, 次のことが成り立つ.
+\begin{itembox}[l]{\name{絶対値を含む方程式・不等式}}
+$c>0$のとき
+\begin{enumerate}[(1)]
+\item 方程式$|x|=c$の解は\hspace{1em}\daiji{$x=\pm c$}
+\item 不等式$|x|<c$の解は\hspace{1em}\daiji{$-c<x<c$}
+\item 不等式$|x|>c$の解は\hspace{1em}\daiji{$x<-c,\ c<x$}
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{練習42}
+次の方程式, 不等式を解け.
+\begin{edaenumerate}<4>[(1)]
+\item $|x|=5$
+\item $|x|<2$
+\item $|x|\geqq 4$
+\item $2|x|-6\leqq 0$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題18}
+次の方程式, 不等式を解け.
+\begin{edaenumerate}<3>[(1)]
+\item $|x-2|=3$
+\item $|2x+1|<5$
+\item $|3-x|\geqq 2$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+絶対値の記号の中の式を, ひとまとまりとみる. 例えば, (1)では, $x-2=A$とおくと, $|A|=3$となる.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $|x-2|=3$から\hspace{1em}$x-2=\pm 3$
+
+$x-2=3$のとき\hspace{1em}$x=5$,\hspace{2em}$x-2=-3$のとき\hspace{1em}$x=-1$
+
+よって\hspace{1em}$x=5,\, -1$
+\item $|2x+1|<5$から\hspace{1em}$-5<2x+1<5$
+
+各辺から1を引いて\hspace{1em}$-6<2x<4$
+
+各辺を2で割って\hspace{1em}$-3<x<2$
+\item $|3-x|=|-(x-3)|=|x-3|$であるから\hspace{1em}$|x-3|\geqq 2$
+
+よって\hspace{1em}$x-3\leqq -2,\ 2\leqq x-3$
+
+したがって\hspace{1em}$x\leqq 1,\ 5\leqq x$
+\end{enumerate}
+
+\noindent
+\name{練習43}
+次の方程式, 不等式を解け.
+\begin{edaenumerate}<3>[(1)]
+\item $|x+1|=4$
+\item $|3x-2|=7$
+\item $|x-4|<1$
+\item $|2x+3|\leqq 7$
+\item $|x+2|>3$
+\item $|1-2x|\geqq 5$
+\end{edaenumerate}
+
+\subsection*{補足}
+一般に, 数直線上の2点$\mathrm{X}(x),\ \mathrm{A}(a)$間の距離は \daiji{$|x-a|$} で表される. 
+
+例えば, 例題18(1)の方程式$|x-2|=3$の解は, 2に対応する点からの距離が3である点の座標であるから, $2+3=5$と$2-3=-1$である.
+
+\newpage
+\subsection{場合分けを利用する解き方 (数学I)}
+方程式$|x-1|=2x$のように, 絶対値の記号の外にも$x$を含む場合は, 次の絶対値の性質を利用して, 絶対値の記号をはずして考えるとよい.
+$$|a|=
+\left\{
+\begin{array}{ll}
+a & (a\geqq 0)\\
+-a & (a<0)
+\end{array}
+\right.
+$$
+
+\noindent
+\name{例20}
+$|x-1|$の絶対値の記号をはずしてみよう.
+
+$x-1\geqq 0$すなわち$x\geqq 1$のとき\hspace{2em}$|x-1|=x-1$
+
+$x-1<0$すなわち$x<1$のとき\hspace{2em}$|x-1|=-(x-1)=-x+1$\\
+
+\begin{boxnote}
+\name{例題19}
+方程式$|x-1|=2x$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+$x\geqq 1$のときと$x<1$のときに分けて, 絶対値の記号をはずす. 得られた$x$の値が, \dotuline{場合分けの条件を満たすかどうか}を必ず確認する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(i)]
+\item $x\geqq 1$のとき, 方程式は\hspace{1em}$x-1=2x$
+
+これを解くと\hspace{1em}$x=-1$
+
+これは$x\geqq 1$を満たさないので, 不適.
+\item $x<1$のとき, 方程式は\hspace{1em}$-x+1=2x$
+
+これを解くと\hspace{1em}$x=\bunsuu{1}{3}$
+
+これは$x<1$を満たす.
+\end{enumerate}
+
+(i), (ii)より\hspace{1em}$x=\bunsuu{1}{3}$
+
+\newpage
+\begin{boxnote}
+\name{例題20}
+不等式$|x-4|<3x$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+それぞれの場合で, 不等式の解と場合分けの条件との共通範囲を求め, 最後に, それらの範囲を合わせる.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(i)]
+\item $x\geqq 4$のとき, 不等式は\hspace{1em}$x-4<3x$
+
+これを解くと\hspace{1em}$x>-2$
+
+$x\geqq 4$との共通範囲を求めて\hspace{1em}$x\geqq 4$
+\item $x<4$のとき, 不等式は\hspace{1em}$-(x-4)<3x$
+
+これを解くと\hspace{1em}$x>1$
+
+$x<4$との共通範囲を求めて\hspace{1em}$1<x<4$
+\end{enumerate}
+
+求める解は, (i), (ii)の範囲を合わせて\hspace{1em}$x>1$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-1,9)(0,1.4)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(0,-0.2)}[s]{0}
+\Put{(1,-0.2)}[s]{$1$}
+\Put{(4,-0.2)}[s]{$4$}
+\put(1,0.3){\line(1,1){0.3}}
+\multiput(1,0)(0.3,0){22}{\line(1,1){0.6}}
+\put(7.6,0){\line(1,1){0.3}}
+\Drawline{(1,0)(1,0.6)(7.9,0.6)}
+\Drawline{(4,0)(4,0.6)}
+\Put{(2.5,0.7)}[n]{(ii)}
+\Put{(6,0.7)}[n]{(i)}
+\Siromaru[3pt]{(1,0)}
+\Kuromaru[3pt]{(4,0)}
+\end{zahyou*}
+\end{center}
+
+\noindent
+\name{練習44}
+次の方程式, 不等式を解け.
+\begin{edaenumerate}[(1)]
+\item $|x+2|=3x$
+\item $|2x-3|=x$
+\item $|x-3|\leqq 2x$
+\item $|2x+1|>x+5$
+\end{edaenumerate}
+
+\newpage
+絶対値の記号を2つ含む場合も, 同じように場合分けをして解くことができる.
+\begin{boxnote}
+\name{例題21}
+方程式$|x|+|x-2|=4$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+$x$の符号は$x=0$, $x-2$の符号は$x=2$を境に変わるので, \mbox{$x<0$}, \mbox{$0\leqq x<2$}, \mbox{$2\leqq x$}の3つの場合に分ける.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(i)]
+\item $x<0$のとき, 方程式は\hspace{1em}$-x-(x-2)=4$
+
+これを解くと\hspace{1em}$x=-1$\hspace{2em}これは$x<0$を満たす.
+\item $0\leqq x<2$のとき, 方程式は\hspace{1em}$x-(x-2)=4$
+
+整理すると$2=4$となり, これを満たす$x$は存在しない.
+\item $2\leqq x$のとき, 方程式は\hspace{1em}$x+(x-2)=4$
+
+これを解くと\hspace{1em}$x=3$\hspace{2em}これは$2\leqq x$を満たす.
+\end{enumerate}
+
+(i)～(iii)より\hspace{1em}$x=-1,\, 3$\\
+
+\noindent
+\name{練習45}
+次の方程式, 不等式を解け.
+\begin{edaenumerate}[(1)]
+\item $|x+1|+|x-3|=6$
+\item $|x|+|x-1|<3$
+\end{edaenumerate}
