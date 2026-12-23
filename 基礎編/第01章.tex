@@ -1916,20 +1916,68 @@ $2x+5<3x+7$を解くと\hspace{1em}$x>-2\ \cdots$\ajMaru{2}
 x-4\geqq -2x+2
 \end{array}
 \right.$
-\item $x-1<3x+5\leqq 2x+9$
+\item $x-1<3x+5\leqq 2x+9$\\
+\end{edaenumerate}
+
+\noindent
+\name{練習41}
+一般に, 次の(1), (2)はどちらも正しくない. それぞれの事柄について, 反例を示せ.
+\begin{edaenumerate}[(1)]
+\item $\left\{
+\begin{array}{l}
+A<B\\
+A<C
+\end{array}
+\right.$ならば\hspace{0.5em}$A<B<C$
+\item $\left\{
+\begin{array}{l}
+A<C\\
+B<C
+\end{array}
+\right.$ならば\hspace{0.5em}$A<B<C$
 \end{edaenumerate}
 
 \subsection*{補足}
-連立不等式の解は, いつも$-3\leqq x<4$のような範囲になるとは限らない. 例えば, $x<1$と$x>3$には共通範囲がないので, 連立不等式$\left\{
+連立不等式の解は, いつも$-3\leqq x<4$のような範囲になるとは限らない. 例えば, 次の図のように, $x<1$と$x>3$には共通範囲がないので, 連立不等式$\left\{
 \begin{array}{l}
 x<1\\
 x>3
 \end{array}
 \right.$の \daiji{解はない}.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-5,8)(0,1)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(1,-0.2)}[s]{$1$}
+\Put{(3,-0.2)}[s]{$3$}
+\Drawline{(1,0)(1,0.7)(-4.5,0.7)}
+\Drawline{(3,0)(3,0.7)(7.5,0.7)}
+\Put{(-4.5,0.7)}[w]{$x<1$}
+\Put{(7.5,0.7)}[e]{$x>3$}
+\Siromaru[3pt]{(1,0)}
+\Siromaru[3pt]{(3,0)}
+\end{zahyou*}
+\end{center}
 
-また, $x\leqq 2$と$x\geqq 2$に共通する値は2だけなので, 連立不等式$\left\{
+また, 次の図のように, $x\leqq 2$と$x\geqq 2$に共通する値は2だけなので, 連立不等式$\left\{
 \begin{array}{l}
 x\leqq 2\\
 x\geqq 2
 \end{array}
 \right.$の解は$x=2$である.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-5,8)(0,1.6)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(2,-0.2)}[s]{$2$}
+\Drawline{(2,0)(2,0.7)(-4.5,0.7)}
+\Drawline{(2,0)(2,1.3)(7.5,1.3)}
+\Put{(-4.5,0.7)}[w]{$x\leqq 2$}
+\Put{(7.5,1.3)}[e]{$x\geqq 2$}
+\Kuromaru[3pt]{(2,0)}
+\end{zahyou*}
+\end{center}
