@@ -2,7 +2,13 @@
 
 「体系的に効率よく, かつ, 論理的に学習できる高校数学の教科書」をモットーとした, 高校数学の参考書の LaTeX 原稿です.
 
-**現在執筆中です.** 〔基礎編〕の第1章「数と式」から順に書いています.
+## 読む
+
+**[〔基礎編〕の PDF をダウンロード](https://github.com/space-musicacct/systematic-high-school-math/releases/latest/download/systematic-high-school-math-1-kiso.pdf)**
+
+〔基礎編〕の第1章「数と式」を公開中です. 練習の解答は巻末にあります. 第2章以降は執筆中です.
+
+中学校数学の学習指導要領の範囲を前提としています. 誤植や内容の誤りを見つけた方は, [Issues](https://github.com/space-musicacct/systematic-high-school-math/issues) でお知らせいただけると助かります.
 
 ## 構成
 
