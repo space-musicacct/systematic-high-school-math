@@ -842,3 +842,457 @@ $$n(A\cap B)=16,\hspace{1.5em}n(B\cap C)=6,\hspace{1.5em}n(C\cap A)=10$$
 \item 2, 5, 7の少なくとも1つで割り切れる数
 \item 2, 5, 7のどれでも割り切れない数
 \end{enumerate}
+
+\newpage
+\section{命題と条件}
+中学校で学習したように, ある事柄や性質は「$p$ならば$q$」という形で述べられることが多い. ここでは, 「ならば」を用いて表される事柄と集合との関係や, 必要条件・十分条件について学習しよう.\\
+\dotfill
+\subsection{命題と真偽 (中学, 数学I)}
+正しいか正しくないかが明確に定まる文や式を \daiji{命題} という. 命題が正しいとき, その命題は \daiji{\ruby{真}{しん}} であるといい, 正しくないとき, その命題は \daiji{\ruby{偽}{ぎ}} であるという.
+
+\noindent
+\name{例9}
+\begin{enumerate}[(1)]
+\item 「$\sqrt{2}$は無理数である」は, 真の命題である.
+\item 「$3>5$」は, 偽の命題である.
+\item 「1000は大きい数である」は, 正しいかどうかが明確に定まらないので, 命題ではない.\\
+\end{enumerate}
+
+「$x>3$」は, $x$の値が定まらないと真偽が定まらないが, $x=5$のときは真, $x=1$のときは偽となる. このように, 文字を含む文や式で, その文字に値を代入すると真偽が定まるものを, その文字についての \daiji{条件} という.
+
+条件を考えるときは, 文字がどのような集合の要素であるかをはっきりさせておく. この集合を, その条件の全体集合という.
+
+2つの条件$p,\, q$について, 「$p$ならば$q$」という形の命題を, \daiji{$p\implies q$} と書き, $p$をこの命題の \daiji{仮定}, $q$をこの命題の \daiji{結論} という.
+
+命題$p\implies q$が真であるとは, \dotuline{$p$を満たすものが, すべて$q$を満たす}ことである.
+
+したがって, $p$を満たすのに$q$を満たさないものが1つでもあれば, 命題$p\implies q$は偽である. このようなものを, 命題$p\implies q$の \daiji{反例} という.
+\begin{shadebox}
+命題$p\implies q$が偽であることを示すには, 反例を1つ挙げればよい.
+\end{shadebox}
+
+例えば, 1.5.3の練習41では, 「$A<B$かつ$A<C$ならば$A<B<C$」という命題が偽であることを, 反例を挙げて示したのである.
+
+\newpage
+\begin{boxnote}
+\name{例題7}
+$x,\, y$を実数, $n$を整数とする. 次の命題の真偽を答えよ.
+\begin{enumerate}[(1)]
+\item $n$は4の倍数である$\implies n$は偶数である
+\item $x^2=4\implies x=2$
+\item $x<y\implies x^2<y^2$
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+真であるときは証明し, 偽であるときは反例を1つ挙げる.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $n$が4の倍数であるとき, 整数$k$を用いて$n=4k$と表され\hspace{1em}$n=2\cdot 2k$
+
+$2k$は整数であるから, $n$は偶数である. よって\hspace{1em}真
+\item 偽\hspace{1em}反例は\hspace{1em}$x=-2$
+\item 偽\hspace{1em}反例は\hspace{1em}$x=-2,\ y=1$
+\end{enumerate}
+
+(3)の反例は, $x=-2,\ y=1$のほかにも, $x=-1,\ y=0$など無数にあるが, そのうちの1つを挙げれば十分である. なお, $x=1,\ y=2$のように, $x<y$と$x^2<y^2$をともに満たす例をいくら挙げても, 命題が真であることを示したことにはならない.\\
+
+\noindent
+\name{練習15}
+$x,\, y$を実数, $n$を整数とする. 次の命題の真偽を答えよ. また, 偽であるときは反例を1つ挙げよ.
+\begin{enumerate}[(1)]
+\item $x=-3\implies x^2=9$
+\item $x^2=5x\implies x=5$
+\item $n$は6の倍数である$\implies n$は3の倍数である
+\item $x+y>0\implies$「$x>0$かつ$y>0$」
+\end{enumerate}
+
+\newpage
+\subsection{条件と集合 (数学I)}
+全体集合を$U$とし, 条件$p,\, q$を満たす$U$の要素全体の集合を, それぞれ$P,\, Q$とする.
+
+命題$p\implies q$が真であるとは, $p$を満たすものがすべて$q$を満たすこと, すなわち, $P$のどの要素も$Q$の要素であることである. これは, $P\subset Q$が成り立つことにほかならない.
+
+また, 命題$p\implies q$の反例とは, $p$を満たすが$q$を満たさないもの, すなわち, 差集合$P\setminus Q$の要素のことである.
+\begin{center}
+{\unitlength=7mm
+\begin{picture}(7,5.6)(0,-1)
+\path(0,0)(7,0)(7,4.6)(0,4.6)(0,0)
+\put(0.4,4.2){\makebox(0,0){$U$}}
+\put(3.5,2.2){\circle{4}}
+\put(3.1,1.9){\circle{2}}
+\put(3.1,1.9){\makebox(0,0){$P$}}
+\put(4.7,2.8){\makebox(0,0){$Q$}}
+\put(3.5,-0.6){\makebox(0,0){$p\implies q$が真}}
+\end{picture}}\hspace{2em}
+{\unitlength=7mm
+\begin{picture}(7,5.6)(0,-1)
+\vennsa
+\path(0,0)(7,0)(7,4.6)(0,4.6)(0,0)
+\put(0.4,4.2){\makebox(0,0){$U$}}
+\put(2.6,2.1){\circle{3}}
+\put(4.4,2.1){\circle{3}}
+\put(1.3,3.6){\makebox(0,0){$P$}}
+\put(5.7,3.6){\makebox(0,0){$Q$}}
+\put(3.5,-0.6){\makebox(0,0){$p\implies q$が偽 (斜線部分が反例)}}
+\end{picture}}
+\end{center}
+\begin{itembox}[l]{\name{命題と集合}}
+条件$p,\, q$を満たすもの全体の集合を, それぞれ$P,\, Q$とする.
+\begin{enumerate}[(1)]
+\item 命題$p\implies q$が真であることと, \daiji{$P\subset Q$}が成り立つことは同じである.
+\item 命題$p\implies q$が偽であるとき, \daiji{$P\setminus Q$の要素}が反例である.
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{例10}
+例題7の(2)で, 条件$x^2=4,\ x=2$を満たす実数$x$全体の集合を, それぞれ$P,\, Q$とすると
+$$P=\{-2,\, 2\},\hspace{2em}Q=\{2\}$$
+
+$P\subset Q$は成り立たないので, 命題$x^2=4\implies x=2$は偽であり, 反例は$P\setminus Q=\{-2\}$の要素, すなわち, $x=-2$である.
+
+\subsection*{補足}
+条件$p$を満たすものが存在しないとき, $P=\varnothing$である. 空集合はどんな集合に対しても, その部分集合であるから, $P\subset Q$が成り立ち, 命題$p\implies q$は, $q$が何であっても真となる. 実際, $p$を満たすものがないので, 反例を挙げることはできない.
+
+\newpage
+\begin{boxnote}
+\name{例題8}
+$x$を実数とする. 集合を用いて, 次の命題の真偽を調べよ.
+\begin{edaenumerate}[(1)]
+\item $|x|<2\implies x<3$
+\item $|x-1|\leqq 2\implies 0\leqq x\leqq 4$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+仮定を満たす実数$x$全体の集合を$P$, 結論を満たす実数$x$全体の集合を$Q$として, $P\subset Q$が成り立つかどうかを, 数直線を用いて調べる.\\
+\name{解答}
+
+仮定, 結論を満たす実数$x$全体の集合を, それぞれ$P,\, Q$とする.
+\begin{enumerate}[(1)]
+\item $|x|<2$を解くと\hspace{1em}$-2<x<2$
+
+よって\hspace{1em}$P=\{x\mid -2<x<2\},\ Q=\{x\mid x<3\}$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-5,6)(0,1.6)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(-2,-0.2)}[s]{$-2$}
+\Put{(2,-0.2)}[s]{$2$}
+\Put{(3,-0.2)}[s]{$3$}
+\Drawline{(-2,0)(-2,0.8)(2,0.8)(2,0)}
+\Drawline{(3,0)(3,1.4)(-4.5,1.4)}
+\Put{(-2,0.8)}[w]{$P$}
+\Put{(3,1.4)}[e]{$Q$}
+\Siromaru[3pt]{(-2,0)}
+\Siromaru[3pt]{(2,0)}
+\Siromaru[3pt]{(3,0)}
+\end{zahyou*}
+\end{center}
+$P\subset Q$が成り立つので, この命題は\hspace{1em}真
+\item $|x-1|\leqq 2$を解くと, $-2\leqq x-1\leqq 2$より\hspace{1em}$-1\leqq x\leqq 3$
+
+よって\hspace{1em}$P=\{x\mid -1\leqq x\leqq 3\},\ Q=\{x\mid 0\leqq x\leqq 4\}$
+\begin{center}
+\unitlength=7mm
+\begin{zahyou*}
+(-4,7)(0,1.6)
+\drawXaxis
+\Put{(\xmax,0)}[e]{$x$}
+\Put{(-1,-0.2)}[s]{$-1$}
+\Put{(0,-0.2)}[s]{$0$}
+\Put{(3,-0.2)}[s]{$3$}
+\Put{(4,-0.2)}[s]{$4$}
+\Drawline{(-1,0)(-1,0.8)(3,0.8)(3,0)}
+\Drawline{(0,0)(0,1.4)(4,1.4)(4,0)}
+\Put{(-1,0.8)}[w]{$P$}
+\Put{(4,1.4)}[e]{$Q$}
+\Kuromaru[3pt]{(-1,0)}
+\Kuromaru[3pt]{(0,0)}
+\Kuromaru[3pt]{(3,0)}
+\Kuromaru[3pt]{(4,0)}
+\end{zahyou*}
+\end{center}
+$P\subset Q$は成り立たないので, この命題は\hspace{1em}偽\hspace{2em}反例は\hspace{1em}$x=-1$
+\end{enumerate}
+
+\noindent
+\name{練習16}
+$x$を実数とする. 集合を用いて, 次の命題の真偽を調べよ. また, 偽であるときは反例を1つ挙げよ.
+\begin{edaenumerate}[(1)]
+\item $1<x<2\implies |x|<2$
+\item $|x|>1\implies x>1$
+\item $|x+1|<2\implies x\leqq 1$
+\end{edaenumerate}
+
+\newpage
+\subsection{必要条件と十分条件 (数学I)}
+2つの条件$p,\, q$について, 命題$p\implies q$が真であるとき
+\begin{center}
+$p$は$q$であるための \daiji{\ruby{十分条件}{じゅう|ぶん|じょう|けん}} である\\
+$q$は$p$であるための \daiji{\ruby{必要条件}{ひつ|よう|じょう|けん}} である
+\end{center}
+という.
+
+$p\implies q$が真であれば, $q$が成り立つためには, $p$が成り立っていれば十分である. また, $q$が成り立たなければ$p$も成り立たないので, $p$が成り立つためには, $q$が成り立っていることが必要である.
+
+\noindent
+\name{例11}
+命題「$x=2\implies x^2=4$」は真であるから, $x=2$は$x^2=4$であるための十分条件であり, $x^2=4$は$x=2$であるための必要条件である.\\
+
+2つの命題$p\implies q$と$q\implies p$がともに真であるとき, \daiji{$p\iff q$} と書き, $p$は$q$であるための \daiji{必要十分条件} であるという. このとき, $q$は$p$であるための必要十分条件でもある.
+
+また, $p\iff q$であるとき, $p$と$q$は互いに \daiji{\ruby{同値}{どう|ち}} であるという.
+
+条件$p,\, q$を満たすもの全体の集合を, それぞれ$P,\, Q$とすると, 次のことがいえる.
+\begin{itembox}[l]{\name{必要条件・十分条件と集合}}
+\begin{enumerate}[(1)]
+\item $p$が$q$であるための十分条件であることは, $P\subset Q$と同じである.
+\item $p$が$q$であるための必要条件であることは, $Q\subset P$と同じである.
+\item $p$が$q$であるための必要十分条件であることは, $P=Q$と同じである.
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{例12}
+1次不等式$2x-1<7$は, 不等式の性質から
+$$2x-1<7\iff 2x<8\iff x<4$$
+と変形できる.
+
+このように, \dotuline{方程式や不等式を解くことは, 同値な条件に書き換えることである.}
+
+\newpage
+\begin{boxnote}
+\name{例題9}
+$x,\, y$を実数とする. 次の\hspace{0.5em}$\Box$\hspace{0.5em}に適するものを, 下の(ア)～(エ)から選べ.
+\begin{enumerate}[(1)]
+\item $x=3$は, $x^2=9$であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item $xy=0$は, $x=0$であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item $|x|<1$は, $-1<x<1$であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item $x<1$は, $x>0$であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\end{enumerate}
+(ア) 必要十分条件である\\
+(イ) 必要条件であるが十分条件でない\\
+(ウ) 十分条件であるが必要条件でない\\
+(エ) 必要条件でも十分条件でもない
+\end{boxnote}
+\noindent
+\name{Point}
+「$p$は$q$であるための\hspace{0.5em}$\Box$\hspace{0.5em}」では, \daiji{$p\implies q$と$q\implies p$の両方の真偽}を調べる. $p\implies q$が真ならば十分条件, $q\implies p$が真ならば必要条件である.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x=3\implies x^2=9$は真である.
+
+$x^2=9\implies x=3$は偽である. (反例: $x=-3$)\hspace{2em}よって\hspace{1em}(ウ)
+\item $xy=0\implies x=0$は偽である. (反例: $x=1,\ y=0$)
+
+$x=0\implies xy=0$は真である.\hspace{2em}よって\hspace{1em}(イ)
+\item $|x|<1\iff -1<x<1$であるから\hspace{1em}(ア)
+\item $x<1\implies x>0$は偽である. (反例: $x=-1$)
+
+$x>0\implies x<1$は偽である. (反例: $x=2$)\hspace{2em}よって\hspace{1em}(エ)
+\end{enumerate}
+
+\noindent
+\name{練習17}
+$x,\, y$を実数, $n$を整数とする. 次の\hspace{0.5em}$\Box$\hspace{0.5em}に適するものを, 例題9の(ア)～(エ)から選べ.
+\begin{enumerate}[(1)]
+\item $x>2$は, $x>1$であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item $x^2=2x$は, $x=2$であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item 「$x+y=0$かつ$xy=0$」は, 「$x=0$かつ$y=0$」であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item $n$が2の倍数であることは, $n$が3の倍数であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\item $x+y$が有理数であることは, $x,\, y$がともに有理数であるための\hspace{0.5em}$\Box$\hspace{0.5em}.
+\end{enumerate}
+
+\newpage
+\subsection{条件の否定 (数学I)}
+条件$p$に対して, 「$p$でない」という条件を$p$の \daiji{否定} といい, \daiji{$\overline{p}$} と書く. 
+
+全体集合を$U$とし, 条件$p,\, q$を満たすもの全体の集合を, それぞれ$P,\, Q$とすると, いろいろな条件とそれを満たすもの全体の集合は, 次のように対応する.
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c||c|c|c|}\hline
+条件 & $p$かつ$q$ & $p$または$q$ & $\overline{p}$\\ \hline
+集合 & $P\cap Q$ & $P\cup Q$ & $\overline{P}$\\ \hline
+\end{tabular}
+\end{center}
+
+$\overline{\overline{P}}=P$であるから, $\overline{p}$の否定は$p$である.
+
+\noindent
+\name{例13}
+$x$を実数, $n$を整数とする.
+\begin{enumerate}[(1)]
+\item 「$x=1$」の否定は\hspace{1em}「$x\neqq 1$」
+\item 「$x>3$」の否定は\hspace{1em}「$x\leqq 3$」
+\item 「$n$は偶数である」の否定は\hspace{1em}「$n$は奇数である」\\
+\end{enumerate}
+
+例13の(2)で, 「$x>3$」の否定を「$x<3$」としないように注意しよう. $x=3$は, 「$x>3$」を満たさない.
+
+集合についてのド・モルガンの法則
+$$\overline{P\cap Q}=\overline{P}\cup\overline{Q},\hspace{2em}\overline{P\cup Q}=\overline{P}\cap\overline{Q}$$
+から, 条件についても, 次の \daiji{ド・モルガンの法則} が成り立つ.
+\begin{itembox}[l]{\name{「かつ」「または」の否定}}
+\begin{enumerate}[(1)]
+\item \daiji{$\overline{p\text{かつ}q}\iff \overline{p}\text{または}\overline{q}$}
+\item \daiji{$\overline{p\text{または}q}\iff \overline{p}\text{かつ}\overline{q}$}
+\end{enumerate}
+\end{itembox}
+
+すなわち, 否定をとると, \dotuline{「かつ」と「または」が入れ替わる.}
+
+\newpage
+\begin{boxnote}
+\name{例題10}
+$x,\, y$を実数とする. 次の条件の否定を述べよ.
+\begin{edaenumerate}[(1)]
+\item $x>0$かつ$y>0$
+\item $x=0$または$y=0$
+\item $-1\leqq x<2$
+\item $x,\, y$の少なくとも一方は有理数
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\setcounter{enumi}{2}
+\item $-1\leqq x<2$は, 「$-1\leqq x$かつ$x<2$」という意味である.
+\item 「$x,\, y$の少なくとも一方は有理数」は, 「$x$は有理数または$y$は有理数」という意味である.
+\end{enumerate}
+\noindent
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x\leqq 0$または$y\leqq 0$
+\item $x\neqq 0$かつ$y\neqq 0$
+\item 「$-1\leqq x$かつ$x<2$」の否定であるから\hspace{1em}$x<-1$または$2\leqq x$
+\item 「$x$は有理数または$y$は有理数」の否定であるから\hspace{1em}$x,\, y$はともに無理数
+\end{enumerate}
+
+(4)のように, \dotuline{「少なくとも一方は～である」の否定は「ともに～でない」}であり, \dotuline{「ともに～である」の否定は「少なくとも一方は～でない」}である.\\
+
+\noindent
+\name{練習18}
+$x,\, y$を実数, $m,\, n$を整数とする. 次の条件の否定を述べよ.
+\begin{edaenumerate}[(1)]
+\item $x\leqq 3$
+\item $x=1$または$y=2$
+\item $0<x\leqq 5$
+\item $m,\, n$はともに偶数
+\end{edaenumerate}
+
+\newpage
+\noindent
+\column
+
+\vspace{-1.8em}
+\section*{排他的論理和}
+\addcontentsline{toc}{subsection}{Column　排他的論理和}
+レストランで「食後に, コーヒーまたは紅茶をお選びください」といわれたとき, 両方を頼む人はあまりいないだろう. このように, 日常で使われる「または」は, 「どちらか一方だけ」という意味になることがある.
+
+一方, 2.1.3で学習したように, 数学における「$p$または$q$」は, $p$と$q$の両方が成り立つ場合も含む. では, 「どちらか一方だけが成り立つ」ことは, どのように表せばよいだろうか.
+
+条件$p,\, q$のうち, \dotuline{どちらか一方だけが成り立つ}という条件を, $p$と$q$の \daiji{\ruby{排他的論理和}{はい|た|てき|ろん|り|わ}} といい, \daiji{$p\oplus q$} と書く. すなわち
+$$p\oplus q\iff\text{「}p\text{かつ}\overline{q}\text{」または「}\overline{p}\text{かつ}q\text{」}$$
+
+$p,\, q$の真偽によって, これらの条件の真偽は, 次の表のようになる. このような表を \daiji{真理値表} という.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|c||c|c|c|}\hline
+$p$ & $q$ & $p$かつ$q$ & $p$または$q$ & $p\oplus q$\\ \hline
+真 & 真 & 真 & 真 & \daiji{偽}\\ \hline
+真 & 偽 & 偽 & 真 & 真\\ \hline
+偽 & 真 & 偽 & 真 & 真\\ \hline
+偽 & 偽 & 偽 & 偽 & 偽\\ \hline
+\end{tabular}
+\end{center}
+
+「$p$または$q$」と$p\oplus q$の違いは, $p$と$q$がともに真である場合だけである.
+
+\begin{wrapfigure}[7]{r}{5.4cm}
+\unitlength=7mm
+\begin{picture}(7,4.6)(0,-0.7)
+\path(4.99,0.72)(5.78,1.51)%
+\path(4.51,0.60)(5.90,1.99)%
+\path(4.17,0.62)(5.88,2.33)%
+\path(3.88,0.69)(5.81,2.62)%
+\path(3.64,0.81)(5.69,2.86)%
+\path(3.19,0.72)(3.43,0.96)%
+\path(3.98,1.51)(5.54,3.07)%
+\path(2.71,0.60)(3.25,1.14)%
+\path(4.10,1.99)(5.36,3.25)%
+\path(2.37,0.62)(3.10,1.35)%
+\path(4.08,2.33)(5.15,3.40)%
+\path(2.08,0.69)(2.99,1.60)%
+\path(4.01,2.62)(4.90,3.51)%
+\path(1.84,0.81)(2.92,1.89)%
+\path(3.89,2.86)(4.61,3.58)%
+\path(1.63,0.96)(2.91,2.24)%
+\path(3.74,3.07)(4.26,3.59)%
+\path(1.45,1.14)(3.04,2.73)%
+\path(3.56,3.25)(3.77,3.46)%
+\path(1.30,1.35)(3.35,3.40)%
+\path(1.19,1.60)(3.10,3.51)%
+\path(1.12,1.89)(2.81,3.58)%
+\path(1.11,2.24)(2.46,3.59)%
+\path(1.24,2.73)(1.97,3.46)%
+\put(2.6,2.1){\circle{3}}
+\put(4.4,2.1){\circle{3}}
+\put(1.3,3.6){\makebox(0,0){$P$}}
+\put(5.7,3.6){\makebox(0,0){$Q$}}
+\put(3.5,-0.2){\makebox(0,0){$(P\setminus Q)\cup(Q\setminus P)$}}
+\end{picture}
+\end{wrapfigure}
+条件$p,\, q$を満たすもの全体の集合を, それぞれ$P,\, Q$とすると, $p\oplus q$を満たすもの全体の集合は, 右の図の斜線部分, すなわち, 2つの差集合の和集合$(P\setminus Q)\cup(Q\setminus P)$である.
+
+これは, $P\cup Q$から$P\cap Q$を除いた集合
+$$(P\cup Q)\setminus(P\cap Q)$$
+とも等しい.
+
+\newpage
+\noindent
+\name{情報科とのつながり}
+
+排他的論理和は, 教科「情報」では \daiji{XOR} (エックスオア, exclusive ORの略)とも呼ばれ, コンピュータの中で広く用いられている. 真を1, 偽を0で表すと, 次のようになる.
+$$0\oplus 0=0,\hspace{2em}0\oplus 1=1,\hspace{2em}1\oplus 0=1,\hspace{2em}1\oplus 1=0$$
+
+\begin{enumerate}[(1)]
+\item \daiji{2進法の足し算}\footnote[1]{2進法については, 第9章「整数の性質」で詳しく学習する. また, 「情報I」でも2進法について学習する.}
+
+0と1だけで数を表す2進法では, 1桁の足し算は次のようになる.
+$$0+0=0,\hspace{2em}0+1=1,\hspace{2em}1+0=1,\hspace{2em}1+1=10$$
+
+このとき, 和の一番下の桁は排他的論理和と一致し, 上の桁への繰り上がりは「かつ」と一致する. コンピュータは, これらを組み合わせて足し算を行っている.
+\item \daiji{暗号}
+
+$0\oplus 0=0,\ 1\oplus 1=0$であるから, 同じものどうしの排他的論理和は必ず0になる. このことから, $b$が0でも1でも
+$$(a\oplus b)\oplus b=a$$
+
+が成り立つ. すなわち, \dotuline{同じ$b$との排他的論理和を2回とると, もとに戻る.}
+
+例えば, 1011という情報を, 0110という「鍵」を使って暗号にしてみよう. 各桁の排他的論理和をとると
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{rc}
+もとの情報 & 1011\\
+鍵 & 0110\\ \hline
+暗号 & 1101
+\end{tabular}\hspace{4em}
+\begin{tabular}{rc}
+暗号 & 1101\\
+鍵 & 0110\\ \hline
+もとの情報 & 1011
+\end{tabular}
+\end{center}
+
+となり, 暗号1101と鍵0110の排他的論理和を再びとると, もとの情報1011に戻る.
+\end{enumerate}
+
+「どちらか一方だけ」という単純な考え方が, 足し算から暗号まで, 身の回りの情報技術を支えているのである.
