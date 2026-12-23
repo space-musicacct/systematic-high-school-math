@@ -1415,6 +1415,125 @@ $\bunsuu{1}{x},\, \bunsuu{x+1}{x-2},\, \bunsuu{x^2+2x-1}{x+1}$などのように
              
 分数式の分母と分子をその共通因数で割ることを, 分数式を \daiji{約分} するという.
 
+また, それ以上約分できない分数式を \daiji{既約分数式} という. 計算の結果が分数式になるときは, ふつう, 既約分数式の形にしておく.\\
+
+\noindent
+\name{例14}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $\bunsuu{6a^2b^3}{4a^3b}=\bunsuu{3b^2\cdot 2a^2b}{2a\cdot 2a^2b}=\bunsuu{3b^2}{2a}$
+\item $\bunsuu{x^2-x-2}{x^2-4}=\bunsuu{(x+1)(x-2)}{(x+2)(x-2)}=\bunsuu{x+1}{x+2}$
+\end{enumerate}
+
+例14(2)のように, 分母や分子が多項式のときは, まず因数分解して, 共通因数を見つけるとよい. 約分できるのは\dotuline{因数}であって, 項ではないことに注意しよう. 例えば, $\bunsuu{x+1}{x+2}$の$x$どうしを約分することはできない.\\
+
+\noindent
+\name{練習29}
+次の分数式を約分せよ.
+\begin{edaenumerate}<4>[(1)]
+\item $\bunsuu{8x^3y}{12xy^2}$
+\item $\bunsuu{x^2+3x}{x^2-9}$
+\item $\bunsuu{x^2-5x+6}{2x^2-5x+2}$
+\item $\bunsuu{x^3+1}{x^2-1}$
+\end{edaenumerate}
+
+\newpage
+分数式の乗法, 除法は, 分数の場合と同じように, 次のように行う.
+\begin{itembox}[l]{\name{分数式の乗法・除法}}
+$$\daiji{\bunsuu{A}{B}\times\bunsuu{C}{D}=\bunsuu{AC}{BD}},\hspace{2em}\daiji{\bunsuu{A}{B}\div\bunsuu{C}{D}=\bunsuu{A}{B}\times\bunsuu{D}{C}=\bunsuu{AD}{BC}}$$
+ただし, 除法では$C\neqq 0$とする.
+\end{itembox}
+
+\noindent
+\name{例15}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $\bunsuu{x+1}{x-3}\times\bunsuu{x^2-9}{x^2+x}=\bunsuu{x+1}{x-3}\times\bunsuu{(x+3)(x-3)}{x(x+1)}=\bunsuu{x+3}{x}$
+\item $\bunsuu{x^2-4}{x^2+2x+1}\div\bunsuu{x-2}{x+1}=\bunsuu{(x+2)(x-2)}{(x+1)^2}\times\bunsuu{x+1}{x-2}=\bunsuu{x+2}{x+1}$
+\end{enumerate}
+
+\noindent
+\name{練習30}
+次の計算をせよ.
+\begin{edaenumerate}[(1)]
+\item $\bunsuu{x^2-1}{x+2}\times\bunsuu{x^2+2x}{x-1}$\rule[-1.5em]{0pt}{3.4em}
+\item $\bunsuu{x^2-x-6}{x^2-4x}\times\bunsuu{x-4}{x-3}$
+\item $\bunsuu{x^2-2x}{x+3}\div\bunsuu{x-2}{x^2+3x}$\rule[-1.5em]{0pt}{3.4em}
+\item $\bunsuu{x^2-2x+1}{x^2+x-6}\div\bunsuu{x^2-1}{x-2}$\\
+\end{edaenumerate}
+
+分母が同じ分数式の加法, 減法は, 次のように行う.
+\begin{itembox}[l]{\name{分数式の加法・減法}}
+$$\daiji{\bunsuu{A}{C}+\bunsuu{B}{C}=\bunsuu{A+B}{C}},\hspace{2em}\daiji{\bunsuu{A}{C}-\bunsuu{B}{C}=\bunsuu{A-B}{C}}$$
+\end{itembox}
+
+\noindent
+\name{例16}
+$\bunsuu{x^2}{x-1}-\bunsuu{1}{x-1}=\bunsuu{x^2-1}{x-1}=\bunsuu{(x+1)(x-1)}{x-1}=x+1$\\
+
+分母が異なる分数式の加法, 減法では, 分母と分子に適当な多項式を掛けて, 分母を同じ多項式にしてから計算する. 2つ以上の分数式の分母を同じ多項式にすることを, \daiji{通分} するという.
+
+\newpage
+\begin{boxnote}
+\name{例題10}
+次の計算をせよ.
+$$\bunsuu{3}{x^2+x-2}-\bunsuu{2}{x^2-1}$$
+\end{boxnote}
+\noindent
+\name{Point}
+まず分母を因数分解して, どの因数が足りないかを調べる.\\
+\name{解答}
+\begin{eqnarray*}
+\bunsuu{3}{x^2+x-2}-\bunsuu{2}{x^2-1}&=&\bunsuu{3}{(x+2)(x-1)}-\bunsuu{2}{(x+1)(x-1)}\\
+&=&\bunsuu{3(x+1)}{(x+2)(x-1)(x+1)}-\bunsuu{2(x+2)}{(x+1)(x-1)(x+2)}\\
+&=&\bunsuu{3(x+1)-2(x+2)}{(x+1)(x+2)(x-1)}\\
+&=&\bunsuu{x-1}{(x+1)(x+2)(x-1)}=\bunsuu{1}{(x+1)(x+2)}
+\end{eqnarray*}
+
+分子を引くときは, $-2(x+2)=-2x-4$のように, 符号に注意しよう. また, 最後に約分できないかを必ず確認しよう.\\
+
+\noindent
+\name{練習31}
+次の計算をせよ.
+\begin{edaenumerate}[(1)]
+\item $\bunsuu{x^2}{x+2}-\bunsuu{4}{x+2}$\rule[-1.5em]{0pt}{3.4em}
+\item $\bunsuu{1}{x-1}-\bunsuu{1}{x+1}$
+\item $\bunsuu{x}{x+1}+\bunsuu{3x-1}{x^2-2x-3}$\rule[-1.5em]{0pt}{3.4em}
+\item $\bunsuu{3}{x^2+x-2}-\bunsuu{1}{x^2-x}$
+\end{edaenumerate}
+
+\newpage
+分母や分子に分数式を含む式についても考えてみよう.
+\begin{boxnote}
+\name{例題11}
+次の式を簡単にせよ.
+$$\bunsuu{1-\bunsuu{1}{x}}{x-\bunsuu{1}{x}}$$
+\end{boxnote}
+\noindent
+\name{Point}
+分母と分子に同じ多項式を掛けて, 分母や分子に含まれる分数式をなくす.\\
+\name{解答}
+
+分母と分子に$x$を掛けると
+$$\bunsuu{1-\bunsuu{1}{x}}{x-\bunsuu{1}{x}}=\bunsuu{\left(1-\bunsuu{1}{x}\right)\times x}{\left(x-\bunsuu{1}{x}\right)\times x}=\bunsuu{x-1}{x^2-1}=\bunsuu{x-1}{(x+1)(x-1)}=\bunsuu{1}{x+1}$$
+
+\noindent
+\name{別解}
+
+$\bunsuu{A}{B}=A\div B$であることを利用すると
+\begin{eqnarray*}
+\bunsuu{1-\bunsuu{1}{x}}{x-\bunsuu{1}{x}}&=&\left(1-\bunsuu{1}{x}\right)\div\left(x-\bunsuu{1}{x}\right)=\bunsuu{x-1}{x}\div\bunsuu{x^2-1}{x}\\
+&=&\bunsuu{x-1}{x}\times\bunsuu{x}{(x+1)(x-1)}=\bunsuu{1}{x+1}
+\end{eqnarray*}
+
+\noindent
+\name{練習32}
+次の式を簡単にせよ.
+\begin{edaenumerate}[(1)]
+\item $\bunsuu{1+\bunsuu{1}{x}}{1-\bunsuu{1}{x^2}}$
+\item $\bunsuu{x-\bunsuu{4}{x}}{1+\bunsuu{2}{x}}$
+\end{edaenumerate}
+
 
 
              
