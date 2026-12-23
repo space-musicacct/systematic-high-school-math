@@ -1529,9 +1529,152 @@ $\bunsuu{A}{B}=A\div B$であることを利用すると
 \noindent
 \name{練習32}
 次の式を簡単にせよ.
-\begin{edaenumerate}[(1)]
+\begin{edaenumerate}<3>[(1)]
 \item $\bunsuu{1+\bunsuu{1}{x}}{1-\bunsuu{1}{x^2}}$
 \item $\bunsuu{x-\bunsuu{4}{x}}{1+\bunsuu{2}{x}}$
+\item $\bunsuu{1}{1-\bunsuu{1}{1-\bunsuu{1}{1+x}}}$\\
+\end{edaenumerate}
+
+これまでに学んだことからわかるように, 有理式の和, 差, 積, 商はまた有理式である. ただし, 0で割ることは考えない.
+
+これは, 有理数の和, 差, 積, 商がまた有理数であることと同様である.
+
+\newpage
+\subsection{式の値と対称式 (数学I, 数学I\hspace{-1.2pt}I)}
+これまでに学習した式の計算を利用して, 式の値を求めてみよう.
+\begin{boxnote}
+\name{例題12}
+$x+y=\bunsuu{1}{2},\, xy=-3$のとき, 次の式の値を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $x^2+y^2$
+\item $\bunsuu{y}{x}+\bunsuu{x}{y}$
+\item $\bunsuu{1}{x^2}+\bunsuu{1}{y^2}$
+\item $x^3+y^3$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+$x^2+y^2=(x+y)^2-2xy,\ x^3+y^3=(x+y)^3-3xy(x+y)$であることを利用する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x^2+y^2=(x+y)^2-2xy=\left(\bunsuu{1}{2}\right)^2-2\cdot (-3)=\bunsuu{25}{4}$
+\item (1)の結果を利用すると
+$$\bunsuu{y}{x}+\bunsuu{x}{y}=\bunsuu{x^2+y^2}{xy}=\bunsuu{25}{4}\div (-3)=-\bunsuu{25}{12}$$
+\item (1)の結果を利用すると
+$$\bunsuu{1}{x^2}+\bunsuu{1}{y^2}=\bunsuu{x^2+y^2}{x^2y^2}=\bunsuu{x^2+y^2}{(xy)^2}=\bunsuu{25}{4}\div (-3)^2=\bunsuu{25}{36}$$
+\item $x^3+y^3=(x+y)^3-3xy(x+y)=\left(\bunsuu{1}{2}\right)^3-3\cdot (-3)\cdot \bunsuu{1}{2}=\bunsuu{37}{8}$
+\end{enumerate}
+
+例題12で, $x+y$と$xy$の値だけから式の値を求めることができた理由を考えてみよう.
+
+$x^2+y^2$や$x^3+y^3$は, $x$と$y$を入れ替えると, それぞれ$y^2+x^2,\, y^3+x^3$となり, もとの式と同じ式になる. このように, $x$と$y$を入れ替えても, もとの式と同じになる多項式を, $x,\, y$の \daiji{対称式} という. 特に, $x+y$と$xy$を, $x,\, y$の \daiji{基本対称式} という.
+
+一方, $x-y$は, $x$と$y$を入れ替えると$y-x=-(x-y)$となるので, 対称式ではない.
+
+一般に, 次のことが知られている.
+\begin{shadebox}
+対称式は, 必ず基本対称式を用いて表すことができる.
+\end{shadebox}
+
+\newpage
+特に, 次の2つの式はよく利用される.
+\begin{itembox}[l]{\name{対称式と基本対称式}}
+\begin{enumerate}[(1)]
+\item \daiji{$x^2+y^2=(x+y)^2-2xy$}
+\item \daiji{$x^3+y^3=(x+y)^3-3xy(x+y)$}
+\end{enumerate}
+\end{itembox}
+
+(2)の式は例題8(1)で証明した.
+
+例題12の$\bunsuu{y}{x}+\bunsuu{x}{y}$や$\bunsuu{1}{x^2}+\bunsuu{1}{y^2}$は多項式ではないが, 通分すると分母と分子がともに対称式になるので, 基本対称式で表すことができる.\\
+
+\noindent
+\name{例17}
+$x^2y+xy^2$は$x,\, y$の対称式であり, 基本対称式で表すと\hspace{1em}$x^2y+xy^2=xy(x+y)$\\
+
+\noindent
+\name{練習33}
+次の対称式を, 基本対称式$x+y,\, xy$で表せ.
+\begin{edaenumerate}<3>[(1)]
+\item $x^2+xy+y^2$
+\item $(x-y)^2$
+\item $x^4+y^4$\\
+\end{edaenumerate}
+
+\noindent
+\name{練習34}
+$x+y=\bunsuu{7}{2},\, xy=3$のとき, 次の式の値を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $x^2+y^2$
+\item $\bunsuu{y}{x}+\bunsuu{x}{y}$
+\item $\bunsuu{1}{x^2}+\bunsuu{1}{y^2}$
+\item $x^3+y^3$
+\end{edaenumerate}
+
+\subsection*{補足}
+$x,\, y,\, z$の3文字の場合は, どの2つの文字を入れ替えても, もとの式と同じになる多項式を対称式といい, $x+y+z,\, xy+yz+zx,\, xyz$を基本対称式という. この場合も, 対称式は, 必ず基本対称式を用いて表すことができる. 例えば, $x^2+y^2+z^2$は, 例題1(1)で得られた公式から, 次のように表すことができる.
+$$x^2+y^2+z^2=(x+y+z)^2-2(xy+yz+zx)$$
+
+\newpage
+\begin{boxnote}
+\name{例題13}
+$x+\bunsuu{1}{x}=3$のとき, 次の式の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $x^2+\bunsuu{1}{x^2}$
+\item $x^3+\bunsuu{1}{x^3}$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+$x\cdot \bunsuu{1}{x}=1$であることに着目して, 例題12の$y$を$\bunsuu{1}{x}$とみる.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x^2+\bunsuu{1}{x^2}=\left(x+\bunsuu{1}{x}\right)^2-2\cdot x\cdot \bunsuu{1}{x}=3^2-2\cdot 1=7$
+\item $x^3+\bunsuu{1}{x^3}=\left(x+\bunsuu{1}{x}\right)^3-3\cdot x\cdot \bunsuu{1}{x}\left(x+\bunsuu{1}{x}\right)=3^3-3\cdot 1\cdot 3=18$
+\end{enumerate}
+
+例題13は, $x$と$\bunsuu{1}{x}$の基本対称式$x+\bunsuu{1}{x},\, x\cdot \bunsuu{1}{x}$のうち, $x\cdot \bunsuu{1}{x}$の値が常に1であることを利用したものである.\\
+
+\noindent
+\name{練習35}
+$x+\bunsuu{1}{x}=4$のとき, 次の式の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $x^2+\bunsuu{1}{x^2}$
+\item $x^3+\bunsuu{1}{x^3}$\\
+\end{edaenumerate}
+
+\begin{boxnote}
+\name{例題14}
+$x=\bunsuu{1}{\sqrt{5}+\sqrt{3}},\, y=\bunsuu{1}{\sqrt{5}-\sqrt{3}}$のとき, 次の式の値を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $x+y$
+\item $xy$
+\item $x^2+y^2$
+\item $x^3+y^3$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+(3), (4)は対称式なので, $x,\, y$の値を直接代入せずに, (1), (2)の結果を利用する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x+y=\bunsuu{(\sqrt{5}-\sqrt{3})+(\sqrt{5}+\sqrt{3})}{(\sqrt{5}+\sqrt{3})(\sqrt{5}-\sqrt{3})}=\bunsuu{2\sqrt{5}}{(\sqrt{5})^2-(\sqrt{3})^2}=\bunsuu{2\sqrt{5}}{2}=\sqrt{5}$
+\item $xy=\bunsuu{1}{(\sqrt{5}+\sqrt{3})(\sqrt{5}-\sqrt{3})}=\bunsuu{1}{2}$
+\item $x^2+y^2=(x+y)^2-2xy=(\sqrt{5})^2-2\cdot \bunsuu{1}{2}=4$
+\item $x^3+y^3=(x+y)^3-3xy(x+y)=(\sqrt{5})^3-3\cdot \bunsuu{1}{2}\cdot \sqrt{5}=5\sqrt{5}-\bunsuu{3\sqrt{5}}{2}=\bunsuu{7\sqrt{5}}{2}$
+\end{enumerate}
+
+\noindent
+\name{練習36}
+$x=\bunsuu{1}{\sqrt{7}+\sqrt{3}},\, y=\bunsuu{1}{\sqrt{7}-\sqrt{3}}$のとき, 次の式の値を求めよ.
+\begin{edaenumerate}<3>[(1)]
+\item $x^2+y^2$
+\item $x^3+y^3$
+\item $\bunsuu{y}{x}+\bunsuu{x}{y}$
 \end{edaenumerate}
 
 
