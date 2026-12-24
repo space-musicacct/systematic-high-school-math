@@ -2096,7 +2096,7 @@ A+C=B+D
 \right.$$
 
 \newpage
-\subsection{必要条件で絞り込む (数学I 発展)}
+\subsection{必要条件で絞り込む (数学I\hspace{-1.2pt}I)}
 条件を満たす値を求めるとき, 同値変形だけで進めることが難しい場合は, 次の手順で考えるとよい.
 \begin{shadebox}
 \begin{enumerate}[{[}1{]}]
@@ -2135,3 +2135,178 @@ $$(\text{左辺})=(x-1)+3(x+1)=4x+2$$
 \noindent
 \name{練習31}
 等式$a(x-2)+b(x+1)=5x-1$が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
+
+\newpage
+\section{命題と証明}
+ここでは, 命題の逆・裏・対偶と, 対偶を利用した証明や背理法について学習しよう.\\
+\dotfill
+\subsection{逆・裏・対偶 (中学, 数学I)}
+命題$p\implies q$に対して
+\begin{center}
+$q\implies p$を \daiji{\ruby{逆}{ぎゃく}},\hspace{1.5em}$\overline{p}\implies\overline{q}$を \daiji{\ruby{裏}{うら}},\hspace{1.5em}$\overline{q}\implies\overline{p}$を \daiji{\ruby{対偶}{たい|ぐう}}
+\end{center}
+という. これらの関係は, 次の図のようになる.
+\begin{center}
+{\unitlength=9mm
+\begin{picture}(11,4.4)
+\put(0.2,3.4){\framebox(2.6,0.8){$p\implies q$}}
+\put(8.2,3.4){\framebox(2.6,0.8){$q\implies p$}}
+\put(0.2,0.2){\framebox(2.6,0.8){$\overline{p}\implies\overline{q}$}}
+\put(8.2,0.2){\framebox(2.6,0.8){$\overline{q}\implies\overline{p}$}}
+\put(5.5,3.8){\vector(1,0){2.5}}
+\put(5.5,3.8){\vector(-1,0){2.5}}
+\put(5.5,0.6){\vector(1,0){2.5}}
+\put(5.5,0.6){\vector(-1,0){2.5}}
+\put(1.5,2.2){\vector(0,1){1}}
+\put(1.5,2.2){\vector(0,-1){1}}
+\put(9.5,2.2){\vector(0,1){1}}
+\put(9.5,2.2){\vector(0,-1){1}}
+\put(5.5,2.2){\vector(2,1){2.4}}
+\put(5.5,2.2){\vector(-2,-1){2.4}}
+\put(5.5,2.2){\vector(2,-1){2.4}}
+\put(5.5,2.2){\vector(-2,1){2.4}}
+\put(5.5,4.1){\makebox(0,0){逆}}
+\put(5.5,0.3){\makebox(0,0){逆}}
+\put(1.1,2.2){\makebox(0,0){裏}}
+\put(9.9,2.2){\makebox(0,0){裏}}
+\put(5.5,2.2){\makebox(0,0){\colorbox{white}{対偶}}}
+\end{picture}}
+\end{center}
+
+\noindent
+\name{例22}
+$x$を実数とする. 命題「$x=2\implies x^2=4$」は真である. この命題について
+\begin{enumerate}[(1)]
+\item 逆「$x^2=4\implies x=2$」は偽である. (反例: $x=-2$)
+\item 裏「$x\neqq 2\implies x^2\neqq 4$」は偽である. (反例: $x=-2$)
+\item 対偶「$x^2\neqq 4\implies x\neqq 2$」は真である.
+\end{enumerate}
+
+例22のように, \dotuline{もとの命題が真であっても, その逆や裏が真であるとは限らない.}
+
+一方, 対偶については, 次のことが成り立つ.
+\begin{itembox}[l]{\name{命題とその対偶}}
+命題$p\implies q$とその対偶$\overline{q}\implies\overline{p}$の\daiji{真偽は一致する}.
+\end{itembox}
+
+\newpage
+このことは, 条件$p,\, q$を満たすもの全体の集合をそれぞれ$P,\, Q$として, 次のように確かめられる.
+$$p\implies q\text{が真}\hspace{1em}\iff\hspace{1em}P\subset Q\hspace{1em}\iff\hspace{1em}\overline{Q}\subset\overline{P}\hspace{1em}\iff\hspace{1em}\overline{q}\implies\overline{p}\text{が真}$$
+
+また, $p\implies q$の反例は, $p\land\overline{q}$を満たすものである. $\overline{q}\implies\overline{p}$の反例は, $\overline{q}\land\overline{\overline{p}}$, すなわち, $p\land\overline{q}$を満たすものであるから, 2つの命題の反例は一致する.
+
+なお, 命題の裏は, 逆の対偶であるから, 逆と裏の真偽も一致する.\\
+
+\noindent
+\name{練習32}
+$x,\, y$を実数とする. 次の命題の逆・裏・対偶を述べよ. また, もとの命題と, その逆・裏・対偶の真偽を答えよ.
+\begin{enumerate}[(1)]
+\item $x>3\implies x>1$
+\item $x+y>0\implies$「$x>0$または$y>0$」
+\end{enumerate}
+
+\newpage
+\subsection{対偶を利用した証明 (数学I)}
+命題とその対偶の真偽は一致するから, 命題$p\implies q$を証明する代わりに, その対偶$\overline{q}\implies\overline{p}$を証明してもよい.
+\begin{boxnote}
+\name{例題20}
+$n$を整数とする. 「$n^2$が偶数ならば, $n$は偶数である」ことを証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$n^2$についての仮定から$n$についての結論を導くのは難しいが, 対偶をとれば, \daiji{$n$についての仮定から$n^2$についての結論を導く}ことになり, 証明しやすくなる.\\
+\name{解答}
+
+対偶「$n$が奇数ならば, $n^2$は奇数である」を証明する.
+
+$n$が奇数のとき, 整数$k$を用いて$n=2k+1$と表され
+$$n^2=(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$$
+
+$2k^2+2k$は整数であるから, $n^2$は奇数である.
+
+よって, 対偶が真であるから, もとの命題も真である.\qed\\
+
+\noindent
+\name{別解の概要}
+
+どの整数も, 偶数と奇数のどちらか一方であり
+$$(\text{偶数})^2=(\text{偶数}),\hspace{2em}(\text{奇数})^2=(\text{奇数})$$
+
+であるから, 2乗して偶数となる整数は, 必ず偶数である.\\
+
+\noindent
+\name{練習33}
+$m,\, n$を整数とする. 次の命題を証明せよ.
+\begin{enumerate}[(1)]
+\item $n^2$が3の倍数ならば, $n$は3の倍数である.
+\item $mn$が偶数ならば, $m,\, n$の少なくとも一方は偶数である.
+\end{enumerate}
+
+\newpage
+\subsection{背理法 (数学I)}
+ある命題を証明するとき, その命題が成り立たないと仮定して矛盾を導き, それによって, もとの命題が成り立つことを示す方法がある. このような証明方法を \daiji{\ruby{背理法}{はい|り|ほう}} という.
+
+1.1.2では, $\sqrt{2}$が無理数であることを認めて用いてきた. ここで, このことを証明しよう.
+\begin{boxnote}
+\name{例題21}
+$\sqrt{2}$が無理数であることを証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+無理数は「有理数でない実数」であり, 「～でない」ことを直接示すのは難しい. そこで, $\sqrt{2}$が有理数であると仮定して, 矛盾を導く.\\
+\name{解答}
+
+$\sqrt{2}$が無理数でない, すなわち, 有理数であると仮定すると, 自然数$m,\, n$を用いて
+$$\sqrt{2}=\bunsuu{m}{n}\ \left(\text{ただし, }\bunsuu{m}{n}\text{は既約分数\footnotemark[1]}\right)$$
+\footnotetext[1]{\daiji{既約分数} とは, それ以上約分できない分数のことを表す.}
+
+と表される. 分母を払って両辺を2乗すると\hspace{1em}$2n^2=m^2\ \cdots$\ajMaru{1}
+
+よって, $m^2$は偶数であるから, 例題20より, $m$も偶数である.
+
+したがって, 自然数$k$を用いて$m=2k$と表され, これを\ajMaru{1}に代入すると
+$$2n^2=4k^2\hspace{2em}\text{すなわち}\hspace{2em}n^2=2k^2$$
+
+同様にして, $n$も偶数である.
+
+これより, $m$と$n$はともに2を約数にもつが, これは, $\bunsuu{m}{n}$が既約分数であることに\dotuline{矛盾する}.
+
+したがって, $\sqrt{2}$は無理数である.\qed\\
+
+\noindent
+\name{練習34}
+$\sqrt{3}$が無理数であることを証明せよ. ただし, 練習33(1)の結果を用いてよい.
+
+\newpage
+\begin{boxnote}
+\name{例題22}
+$a,\, b$を有理数とする. $\sqrt{2}$が無理数であることを用いて, 「$a+b\sqrt{2}=0$ならば$a=b=0$である」ことを証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+まず, $b\neqq 0$と仮定して矛盾を導き, $b=0$を示す.\\
+\name{解答}
+
+$a+b\sqrt{2}=0$が成り立つとき, $b\neqq 0$と仮定すると
+$$\sqrt{2}=-\bunsuu{a}{b}$$
+
+$a,\, b$は有理数であるから, 右辺は有理数である. これは, $\sqrt{2}$が無理数であることに矛盾する.
+
+よって\hspace{1em}$b=0$
+
+これを$a+b\sqrt{2}=0$に代入すると\hspace{1em}$a=0$
+
+したがって, $a+b\sqrt{2}=0$ならば$a=b=0$である.\qed\\
+
+\noindent
+\name{練習35}
+$\sqrt{2}$が無理数であることを用いて, 次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $1+3\sqrt{2}$が無理数であることを証明せよ.
+\item $p(1+\sqrt{2})+q(3-\sqrt{2})=5+\sqrt{2}$を満たす有理数$p,\, q$の値を求めよ.
+\end{enumerate}
+
+\subsection*{補足}
+命題$p\implies q$を背理法で証明するときは, 命題が成り立たない, すなわち, $p\land\overline{q}$を満たすもの(反例)が存在すると仮定して, 矛盾を導く.
+
+対偶を利用した証明では, $\overline{q}$だけを仮定して$\overline{p}$を導くのに対して, 背理法では, \dotuline{$p$と$\overline{q}$の両方を仮定として使うことができる.} その代わり, どのような矛盾が導かれるかは, はじめからわかっているとは限らない.
