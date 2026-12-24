@@ -543,4 +543,68 @@ $\varnothing,\ \{a\},\ \{b\},\ \{c\},\ \{a,\, b\},\ \{a,\, c\},\ \{b,\, c\},\ \{
 \renshukai{3}{$x\leqq 0$または$5<x$}
 \renshukai{4}{$m,\, n$の少なくとも一方は奇数}
 
+\subsection*{2.3　論理記号}
+
+\name{練習19}\hspace{1em}
+\renshukai{1}{$x=1\lor x=-2$}
+\renshukai{2}{$-1\leqq x\land x<4$}
+\renshukai{3}{$x\leqq -2\lor 2\leqq x$}
+\renshukai{4}{$x\neqq 0\land y\neqq 0$}
+\renshukai{5}{$x=0\land y=1$}
+
+\name{練習20}\hspace{1em}
+真理値表をつくると, 次のようになる.
+\begin{center}
+\begin{tabular}{|c|c|c||c|c||c|c|c|}\hline
+$p$ & $q$ & $r$ & $q\land r$ & $p\lor(q\land r)$ & $p\lor q$ & $p\lor r$ & $(p\lor q)\land(p\lor r)$\\ \hline
+真 & 真 & 真 & 真 & 真 & 真 & 真 & 真\\ \hline
+真 & 真 & 偽 & 偽 & 真 & 真 & 真 & 真\\ \hline
+真 & 偽 & 真 & 偽 & 真 & 真 & 真 & 真\\ \hline
+真 & 偽 & 偽 & 偽 & 真 & 真 & 真 & 真\\ \hline
+偽 & 真 & 真 & 真 & 真 & 真 & 真 & 真\\ \hline
+偽 & 真 & 偽 & 偽 & 偽 & 真 & 偽 & 偽\\ \hline
+偽 & 偽 & 真 & 偽 & 偽 & 偽 & 真 & 偽\\ \hline
+偽 & 偽 & 偽 & 偽 & 偽 & 偽 & 偽 & 偽\\ \hline
+\end{tabular}
+\end{center}
+どの場合も, $p\lor(q\land r)$と$(p\lor q)\land(p\lor r)$の真偽は一致する. よって, $p\lor(q\land r)\iff(p\lor q)\land(p\lor r)$が成り立つ.
+
+\name{練習21}\hspace{1em}
+(1) $(x,\, y)=(0,\, 7),\ (2,\, 3)$
+
+(2) $(x,\, y)=(2,\, 2),\ (-2,\, 4)$
+
+\subsection*{2.4　「すべて」と「ある」}
+
+\name{練習22}\hspace{1em}
+\renshukai{1}{真}
+\renshukai{2}{偽\hspace{0.5em}($x=\bunsuu{1}{2}$のとき成り立たない)}
+\renshukai{3}{偽}
+\renshukai{4}{真\hspace{0.5em}($x=\bunsuu{5}{3}$)}
+
+\name{練習23}\hspace{1em}
+\renshukai{1}{真}
+\renshukai{2}{偽}
+\renshukai{3}{真}
+\renshukai{4}{偽}
+
+\name{練習24}\hspace{1em}
+$\exists x,\ (p(x)\land q(x))$が成り立つとすると, $p(a)\land q(a)$を満たす$a$が存在する.
+
+$p(a)$が成り立つから$\exists x,\ p(x)$が成り立ち, $q(a)$が成り立つから$\exists x,\ q(x)$が成り立つ.
+
+よって, $(\exists x,\ p(x))\land(\exists x,\ q(x))$が成り立つ.
+
+\name{練習25}\hspace{1em}
+(1) $x=t+2\iff t=x-2$であるから\hspace{0.5em}$y=3(x-2)-1$\hspace{1em}すなわち\hspace{0.5em}$y=3x-7$
+
+(2) $x=t-1\iff t=x+1$であるから\hspace{0.5em}$y=2(x+1)$かつ$x+1\geqq 0$\\
+すなわち\hspace{0.5em}$y=2x+2$かつ$x\geqq -1$
+
+\name{練習26}\hspace{1em}
+\renshukai{1}{真\hspace{0.5em}($y=x+1$とすればよい)}
+\renshukai{2}{偽\hspace{0.5em}($x=y$のとき成り立たない)}
+\renshukai{3}{偽\hspace{0.5em}($x=0$のとき, $xy=1$を満たす$y$は存在しない)}
+\renshukai{4}{真\hspace{0.5em}($y=0$とすればよい)}
+
 }

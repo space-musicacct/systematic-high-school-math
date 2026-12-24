@@ -1296,3 +1296,485 @@ $$(a\oplus b)\oplus b=a$$
 \end{enumerate}
 
 「どちらか一方だけ」という単純な考え方が, 足し算から暗号まで, 身の回りの情報技術を支えているのである.
+
+\newpage
+\section{論理記号}
+ここでは, 「かつ」「または」を記号で表し, 条件を式のように計算する方法について学習しよう.\\
+\dotfill
+\subsection{「かつ」と「または」の記号 (数学I 発展)}
+条件$p,\, q$について, 「$p$かつ$q$」を \daiji{$p\land q$}, 「$p$または$q$」を \daiji{$p\lor q$} と書く.
+
+条件$p,\, q$を満たすもの全体の集合を, それぞれ$P,\, Q$とすると
+$$P\cap Q=\{x\mid x\in P\land x\in Q\},\hspace{2em}P\cup Q=\{x\mid x\in P\lor x\in Q\}$$
+
+であり, $\land$と$\cap$, $\lor$と$\cup$は, 向きが同じである.
+
+第1章では, 「かつ」や「または」を, 次のような書き方で表してきた.
+$$\left\{
+\begin{array}{l}
+x<4\\
+x\geqq -3
+\end{array}
+\right.\ \text{は}\hspace{0.5em}x<4\land x\geqq -3,\hspace{2.5em}x<-3,\ 3<x\hspace{0.5em}\text{は}\hspace{0.5em}x<-3\lor 3<x$$
+
+ただし, 「,」は「かつ」の意味でも使われる. 例えば, 連立方程式の解「$x=1,\ y=2$」は$x=1\land y=2$という意味であるが, 方程式$(x-1)(x-2)=0$の解「$x=1,\ 2$」は$x=1\lor x=2$という意味である. 論理記号を用いると, このような違いをはっきりと表すことができる.
+
+特に, 方程式$(x-1)(y-2)=0$の解を「$x=1,\ y=2$」と書いてはならない. これでは$x=1\land y=2$という意味になり, 例えば「$x=1,\ y=5$」のような解が含まれなくなってしまう. この場合は, 「$x=1$または$y=2$」あるいは「$x=1\lor y=2$」のように, \dotuline{「または」であることを明示しなければならない.}
+
+\noindent
+\name{例14}
+$x,\, y$を実数とする.
+\begin{enumerate}[(1)]
+\item $|x|<3\iff -3<x\land x<3$
+\item $xy=0\iff x=0\lor y=0$
+\item $x^2+y^2=0\iff x=0\land y=0$
+\end{enumerate}
+
+\noindent
+\name{練習19}
+$x,\, y$を実数とする. 次の条件を, $\land$または$\lor$を用いて, 例14のように1次の等式や不等式などで表せ.
+\begin{edaenumerate}<3>[(1)]
+\item $(x-1)(x+2)=0$
+\item $-1\leqq x<4$
+\item $|x|\geqq 2$
+\item $xy\neqq 0$
+\item $x^2+(y-1)^2=0$
+\end{edaenumerate}
+
+\newpage
+\subsection{論理の演算法則 (数学I 発展)}
+$p,\, q$の真偽に対する, $p\land q,\ p\lor q,\ \overline{p}$の真偽を表にまとめると, 次のようになる. このように, 条件の真偽をまとめた表を \daiji{真理値表} という.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|c||c|c|}\hline
+$p$ & $q$ & $p\land q$ & $p\lor q$\\ \hline
+真 & 真 & 真 & 真\\ \hline
+真 & 偽 & 偽 & 真\\ \hline
+偽 & 真 & 偽 & 真\\ \hline
+偽 & 偽 & 偽 & 偽\\ \hline
+\end{tabular}\hspace{3em}
+\begin{tabular}{|c||c|}\hline
+$p$ & $\overline{p}$\\ \hline
+真 & 偽\\ \hline
+偽 & 真\\ \hline
+\end{tabular}
+\end{center}
+
+$p,\, q$などの真偽がどのような場合でも, 2つの条件の真偽が一致するとき, その2つの条件は同値である. $\land,\, \lor$について, 次の法則が成り立つ.
+\begin{itembox}[l]{\name{論理の演算法則}}
+\begin{enumerate}[(1)]
+\item 交換法則\hspace{1em}$p\land q\iff q\land p,\hspace{2em}p\lor q\iff q\lor p$
+\item 結合法則\hspace{1em}$(p\land q)\land r\iff p\land(q\land r)$
+
+\hspace{5em}$(p\lor q)\lor r\iff p\lor(q\lor r)$
+\item 分配法則\hspace{1em}\daiji{$p\land(q\lor r)\iff(p\land q)\lor(p\land r)$}
+
+\hspace{5em}\daiji{$p\lor(q\land r)\iff(p\lor q)\land(p\lor r)$}
+\item ド・モルガンの法則\hspace{1em}$\overline{p\land q}\iff\overline{p}\lor\overline{q},\hspace{2em}\overline{p\lor q}\iff\overline{p}\land\overline{q}$
+\item 二重否定\hspace{1em}$\overline{\overline{p}}\iff p$
+\end{enumerate}
+\end{itembox}
+
+(2)から, 括弧を省いて$p\land q\land r$や$p\lor q\lor r$と書くことができる. 一方, $\land$と$\lor$が混ざっているときは, $(p\land q)\lor r$と$p\land(q\lor r)$が同値であるとは限らないので, \dotuline{括弧を省いてはならない.}
+
+(3)の1つ目は, 数の計算の分配法則$a(b+c)=ab+ac$とよく似ている. 一方, 数の計算では$a+bc=(a+b)(a+c)$は一般に成り立たないが, 論理では2つ目も成り立つ.
+
+\newpage
+\begin{boxnote}
+\name{例題11}
+真理値表を用いて, $p\land(q\lor r)\iff(p\land q)\lor(p\land r)$が成り立つことを示せ.
+\end{boxnote}
+\noindent
+\name{Point}
+$p,\, q,\, r$の真偽の組は, 全部で8通りある. そのすべての場合について, 両辺の真偽が一致することを確かめる.\\
+\name{解答}
+
+真理値表をつくると, 次のようになる.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|c|c|c||c|c||c|c|c|}\hline
+$p$ & $q$ & $r$ & $q\lor r$ & $p\land(q\lor r)$ & $p\land q$ & $p\land r$ & $(p\land q)\lor(p\land r)$\\ \hline
+真 & 真 & 真 & 真 & 真 & 真 & 真 & 真\\ \hline
+真 & 真 & 偽 & 真 & 真 & 真 & 偽 & 真\\ \hline
+真 & 偽 & 真 & 真 & 真 & 偽 & 真 & 真\\ \hline
+真 & 偽 & 偽 & 偽 & 偽 & 偽 & 偽 & 偽\\ \hline
+偽 & 真 & 真 & 真 & 偽 & 偽 & 偽 & 偽\\ \hline
+偽 & 真 & 偽 & 真 & 偽 & 偽 & 偽 & 偽\\ \hline
+偽 & 偽 & 真 & 真 & 偽 & 偽 & 偽 & 偽\\ \hline
+偽 & 偽 & 偽 & 偽 & 偽 & 偽 & 偽 & 偽\\ \hline
+\end{tabular}
+\end{center}
+
+どの場合も, $p\land(q\lor r)$と$(p\land q)\lor(p\land r)$の真偽は一致する. よって
+$$p\land(q\lor r)\iff(p\land q)\lor(p\land r)$$
+
+が成り立つ.\qed\\
+
+\noindent
+\name{練習20}
+真理値表を用いて, $p\lor(q\land r)\iff(p\lor q)\land(p\lor r)$が成り立つことを示せ.
+
+\newpage
+\begin{boxnote}
+\name{例題12}
+連立方程式$\left\{
+\begin{array}{l}
+(x-1)(y-2)=0\\
+x+y=5
+\end{array}
+\right.$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+$(x-1)(y-2)=0\iff x=1\lor y=2$であることと, 分配法則を利用する.\\
+\name{解答}
+\begin{align*}
+&\left\{
+\begin{array}{l}
+(x-1)(y-2)=0\\
+x+y=5
+\end{array}
+\right.\\[0.4em]
+\iff\ &\left\{
+\begin{array}{l}
+x=1\lor y=2\\
+x+y=5
+\end{array}
+\right.\\[0.4em]
+\iff\ &\left\{
+\begin{array}{l}
+x=1\\
+x+y=5
+\end{array}
+\right.\ \lor\ \left\{
+\begin{array}{l}
+y=2\\
+x+y=5
+\end{array}
+\right.\\[0.4em]
+\iff\ &\left\{
+\begin{array}{l}
+x=1\\
+y=4
+\end{array}
+\right.\hspace{1.75em}\ \lor\ \left\{
+\begin{array}{l}
+x=3\\
+y=2
+\end{array}
+\right.
+\end{align*}
+
+よって\hspace{1em}$(x,\, y)=(1,\, 4),\ (3,\, 2)$\\
+
+このように, 「$x=1$の場合」と「$y=2$の場合」に分けて考えることは, \dotuline{分配法則を用いて, 「または」でつながれた条件に書き換えること}にほかならない.\\
+
+\noindent
+\name{練習21}
+次の連立方程式を解け.
+\begin{edaenumerate}[(1)]
+\item $\left\{
+\begin{array}{l}
+x(y-3)=0\\
+2x+y=7
+\end{array}
+\right.$
+\item $\left\{
+\begin{array}{l}
+(x-y)(x+2)=0\\
+x+2y=6
+\end{array}
+\right.$
+\end{edaenumerate}
+
+\newpage
+\section{「すべて」と「ある」}
+数学の命題には, 「すべての～について」や「ある～が存在して」という言葉が, はっきりと書かれていなくても隠れていることが多い. ここでは, これらを記号で表し, その性質について学習しよう.\\
+\dotfill
+\subsection{「すべて」と「ある」の記号 (数学I 発展)}
+文字$x$についての条件を, $p(x),\ q(x)$などと表す. 例えば, $p(x)$を「$x>3$」とすると, $p(5)$は真, $p(1)$は偽の命題である.
+
+条件$p(x)$から, 次の2種類の命題をつくることができる.
+\begin{itembox}[l]{\name{「すべて」と「ある」}}
+\begin{enumerate}[(1)]
+\item 「すべての$x$について$p(x)$である」を, \daiji{$\forall x,\ p(x)$} と書く.
+\item 「ある$x$について$p(x)$である」を, \daiji{$\exists x,\ p(x)$} や \daiji{$\exists x\text{ s.t. }p(x)$}\footnotemark[1] と書く.
+\end{enumerate}
+\end{itembox}
+\footnotetext[1]{s.t.は「～を満たすような」を意味する英語such thatを省略したもの.}
+
+「すべての$x$について」は「任意の$x$について」ともいい, 「ある$x$について」は「ある$x$が存在して」ともいう.
+
+また, 「ある$x$について$p(x)$である」とは, 「$p(x)$を満たす$x$が存在する」ということであり, そのような$x$は, \dotuline{少なくとも1つあればよく, いくつあってもよい.}
+
+$x$が属する集合を示すときは, $\forall x\in\mathbb{R},\ p(x)$や$\exists x\in\mathbb{R},\ p(x)$のように書く.
+
+全体集合を$U$とし, $p(x)$を満たす$x$全体の集合を$P$とすると, $\forall x,\ p(x)$が真であることは$P=U$と同じであり, $\exists x,\ p(x)$が真であることは$P\neqq\varnothing$と同じである.
+
+\noindent
+\name{例15}
+\begin{enumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ x^2\geqq 0$は, 「すべての実数$x$について$x^2\geqq 0$」という意味で, 真である.
+\item $\exists x\in\mathbb{R},\ x^2=2$は, 「$x^2=2$を満たす実数$x$が存在する」という意味であり, 真である. 実際, $x=\sqrt{2}$は$x^2=2$を満たす.
+\item $\exists x\in\mathbb{Q},\ x^2=2$は, 「$x^2=2$を満たす有理数$x$が存在する」という意味である. $x^2=2$を満たす実数は$\pm\sqrt{2}$だけであり, これらは無理数であるから, 偽である.
+\end{enumerate}
+
+(2), (3)のように, \dotuline{$x$が属する集合によって, 命題の真偽が変わる}ことがある.
+
+\newpage
+\begin{boxnote}
+\name{例題13}
+次の命題の真偽を答えよ.
+\begin{edaenumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ x^2+1>0$
+\item $\forall x\in\mathbb{R},\ |x|>0$
+\item $\exists x\in\mathbb{Z},\ 2x-1=5$
+\item $\exists x\in\mathbb{R},\ x^2+1=0$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+$\forall$を含む命題は, 成り立たない例が1つでもあれば偽である. $\exists$を含む命題は, 成り立つ例が1つでもあれば真である.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item すべての実数$x$について, $x^2\geqq 0$より$x^2+1\geqq 1>0$であるから\hspace{1em}真
+\item $x=0$のとき, $|x|=0$となり, $|x|>0$は成り立たないから\hspace{1em}偽
+\item $x=3$は整数であり, $2\cdot 3-1=5$を満たすから\hspace{1em}真
+\item (1)より, すべての実数$x$について$x^2+1>0$であり, $x^2+1=0$を満たす実数$x$は存在しないから\hspace{1em}偽
+\end{enumerate}
+
+\noindent
+\name{練習22}
+次の命題の真偽を答えよ.
+\begin{edaenumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ (x-1)^2\geqq 0$
+\item $\forall x\in\mathbb{R},\ x^2\geqq x$
+\item $\exists x\in\mathbb{Z},\ 3x=5$
+\item $\exists x\in\mathbb{Q},\ 3x=5$\\
+\end{edaenumerate}
+
+これまでに学習した事柄にも, 「すべて」や「ある」が隠れているものがある.
+
+\noindent
+\name{例16}
+\begin{enumerate}[(1)]
+\item 命題$p(x)\implies q(x)$は, $p(x)$を満たすものがすべて$q(x)$を満たすという意味であるから, $\forall x,\ (p(x)\implies q(x))$ということである.
+\item 「整数$n$は偶数である」は, 整数$k$を用いて$n=2k$と表されるという意味であるから, $\exists k\in\mathbb{Z},\ n=2k$と表される.
+\end{enumerate}
+
+\newpage
+\subsection{「すべて」「ある」と「かつ」「または」 (数学I 発展)}
+全体集合が$\{a,\, b,\, c\}$であるとき, 「すべての$x$について$p(x)$」とは, $p(a),\, p(b),\, p(c)$がすべて成り立つことであり, 「ある$x$について$p(x)$」とは, $p(a),\, p(b),\, p(c)$の少なくとも1つが成り立つことであるから
+$$\forall x,\ p(x)\iff p(a)\land p(b)\land p(c),\hspace{2em}\exists x,\ p(x)\iff p(a)\lor p(b)\lor p(c)$$
+
+このように, \dotuline{$\forall$は$\land$を, $\exists$は$\lor$を, 全体集合のすべての要素に広げたもの}とみることができる.
+
+一般に, 次のことが成り立つ.
+\begin{itembox}[l]{\name{$\forall,\, \exists$と$\land,\, \lor$}}
+\begin{enumerate}[(1)]
+\item \daiji{$\forall x,\ (p(x)\land q(x))\iff(\forall x,\ p(x))\land(\forall x,\ q(x))$}
+\item \daiji{$\exists x,\ (p(x)\lor q(x))\iff(\exists x,\ p(x))\lor(\exists x,\ q(x))$}
+\item $(\forall x,\ p(x))\lor(\forall x,\ q(x))\implies\forall x,\ (p(x)\lor q(x))$
+\item $\exists x,\ (p(x)\land q(x))\implies(\exists x,\ p(x))\land(\exists x,\ q(x))$
+\end{enumerate}
+\end{itembox}
+
+(3), (4)では, $\implies$の向きを逆にした命題は, 一般に成り立たないことに注意しよう.
+
+\noindent
+\name{例17}
+整数$n$について, $p(n)$を「$n$は偶数である」, $q(n)$を「$n$は奇数である」とする.
+\begin{enumerate}[(1)]
+\item どの整数も偶数または奇数であるから, $\forall n,\ (p(n)\lor q(n))$は真である. しかし, 「すべての整数は偶数である」も「すべての整数は奇数である」も偽であるから, $(\forall n,\ p(n))\lor(\forall n,\ q(n))$は偽である.
+\item 偶数も奇数も存在するから, $(\exists n,\ p(n))\land(\exists n,\ q(n))$は真である. しかし, 偶数であり奇数でもある整数は存在しないから, $\exists n,\ (p(n)\land q(n))$は偽である.
+\end{enumerate}
+
+\noindent
+\name{練習23}
+実数$x$について, $p(x)$を「$x>1$」, $q(x)$を「$x<3$」とする. 次の命題の真偽を答えよ.
+\begin{edaenumerate}[(1)]
+\item $\forall x,\ (p(x)\lor q(x))$
+\item $(\forall x,\ p(x))\lor(\forall x,\ q(x))$
+\item $\exists x,\ (p(x)\land q(x))$
+\item $\forall x,\ (p(x)\land q(x))$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題14}
+$\forall x,\ (p(x)\land q(x))\iff(\forall x,\ p(x))\land(\forall x,\ q(x))$が成り立つことを示せ.
+\end{boxnote}
+\noindent
+\name{Point}
+$\implies$と, その逆向きの両方を示す. 「すべての$x$について～である」ことを示すには, \daiji{$x$を任意に1つとり}, その$x$について成り立つことを示せばよい.\\
+\name{解答}
+
+[1]\hspace{0.5em}$\forall x,\ (p(x)\land q(x))$が成り立つとする.
+
+$x$を任意にとると, $p(x)\land q(x)$が成り立つから, $p(x)$が成り立つ. $x$は任意であるから, $\forall x,\ p(x)$が成り立つ. 同様に, $\forall x,\ q(x)$も成り立つ.
+
+よって, $(\forall x,\ p(x))\land(\forall x,\ q(x))$が成り立つ.
+
+[2]\hspace{0.5em}$(\forall x,\ p(x))\land(\forall x,\ q(x))$が成り立つとする.
+
+$x$を任意にとると, $\forall x,\ p(x)$より$p(x)$が成り立ち, $\forall x,\ q(x)$より$q(x)$が成り立つから, $p(x)\land q(x)$が成り立つ. $x$は任意であるから, $\forall x,\ (p(x)\land q(x))$が成り立つ.
+
+[1], [2]より, $\forall x,\ (p(x)\land q(x))\iff(\forall x,\ p(x))\land(\forall x,\ q(x))$が成り立つ.\qed\\
+
+\noindent
+\name{練習24}
+$\exists x,\ (p(x)\land q(x))\implies(\exists x,\ p(x))\land(\exists x,\ q(x))$が成り立つことを示せ.
+
+\newpage
+\subsection{「ある」と文字の消去 (数学I 発展)}
+$a$を全体集合の要素とし, 次の命題について考えてみよう.
+$$\exists x\ \left\{
+\begin{array}{l}
+x=a\\
+p(x)
+\end{array}
+\right.$$
+
+これは, 「$x=a$であり, $p(x)$を満たす$x$が存在する」という意味である. このような$x$は$a$以外にありえないから, これは$p(a)$が成り立つことと同じである.
+\begin{itembox}[l]{\name{$\exists$と文字の消去}}
+$a$を全体集合の要素とする.
+$$\daiji{\exists x\ \left\{
+\begin{array}{l}
+x=a\\
+p(x)
+\end{array}
+\right.\iff p(a)}$$
+\end{itembox}
+
+すなわち, 条件$x=a$があれば, $p(x)$の$x$に$a$を代入することによって, $\exists$を外し, \dotuline{文字$x$を消去することができる.}
+
+\noindent
+\name{例18}
+任意の$(x,\, y)\in\mathbb{R}^2$ (補足を参照)に対して
+\begin{align*}
+\exists t\in\mathbb{R}\ \left\{
+\begin{array}{l}
+x=t+1\\
+y=2t
+\end{array}
+\right.&\iff\exists t\in\mathbb{R}\ \left\{
+\begin{array}{l}
+t=x-1\\
+y=2t
+\end{array}
+\right.\\[0.4em]
+&\iff y=2(x-1)
+\end{align*}
+
+これは, 「ある実数$t$を用いて$x=t+1,\ y=2t$と表される」という条件が, $t$を含まない条件$y=2x-2$と同値であることを表している.
+
+\subsection*{補足}
+任意の自然数$n$に対して, $n$個の実数の組$(a_1,\, a_2,\, \dots,\, a_n)$全体の集合を \daiji{$\mathbb{R}^n$}と表す\footnote[1]{$\mathbb{R}^n$はアール$n$乗ではなく, ふつう, アールエヌと読む.}. 例えば, 次のような意味をもつ.
+
+$$(x,\, y)\in\mathbb{R}^2\iff \left\{
+\begin{array}{l}
+x\in\mathbb{R}\\
+y\in\mathbb{R}
+\end{array}
+\right.$$
+
+現時点では特にありがたみはないが, 座標平面や空間など, 点の座標を表すときなどに重要となる.
+
+\newpage
+\begin{boxnote}
+\name{例題15}
+実数$x,\, y$が, 0以上のある実数$t$を用いて$x=2t-1,\ y=t+3$と表されるための必要十分条件を, $x,\, y$だけを用いて表せ.
+\end{boxnote}
+\noindent
+\name{Point}
+条件を$\exists$を用いて表し, $t$を消去する. \daiji{$t\geqq 0$という条件にも代入する}ことを忘れないようにする.\\
+\name{解答}
+
+題意を満たす$(x,\, y)$全体の集合を$D$とすると, 任意の$(x,\, y)\in\mathbb{R}^2$に対して
+\begin{align*}
+(x,\, y)\in D&\iff\ \exists t\in\mathbb{R}\ \left\{
+\begin{array}{l}
+x=2t-1\\
+y=t+3\\
+t\geqq 0
+\end{array}
+\right.\\[0.4em]
+&\iff\ \exists t\in\mathbb{R}\ \left\{
+\begin{array}{l}
+x=2t-1\\
+t=y-3\\
+t\geqq 0
+\end{array}
+\right.\\[0.4em]
+&\iff\ \left\{
+\begin{array}{l}
+x=2(y-3)-1\\
+y-3\geqq 0
+\end{array}
+\right.\\[0.4em]
+&\iff\ \left\{
+\begin{array}{l}
+x=2y-7\\
+y\geqq 3
+\end{array}
+\right.
+\end{align*}
+
+よって, 求める条件は\hspace{1em}$x=2y-7$かつ$y\geqq 3$\\
+
+このような文字の消去は, 〔図形編〕で, 点の動く範囲を求めるときなどに重要となる.\\
+
+\noindent
+\name{練習25}
+$x,\, y$を実数とする. 次の条件を, $t$を用いずに表せ.
+\begin{edaenumerate}[(1)]
+\item $\exists t\in\mathbb{R}\ \left\{
+\begin{array}{l}
+x=t+2\\
+y=3t-1
+\end{array}
+\right.$\rule[-2.9em]{0pt}{6.2em}
+\item $\exists t\in\mathbb{R}\ \left\{
+\begin{array}{l}
+x=t-1\\
+y=2t\\
+t\geqq 0
+\end{array}
+\right.$
+\end{edaenumerate}
+
+\newpage
+\subsection{「すべて」と「ある」の順番 (数学I 発展)}
+$x$と$y$についての条件を$p(x,\, y)$などと表す. $\forall$や$\exists$を2つ以上含む命題では, それらの順番に注意しなければならない.
+
+例えば, 次の2つの命題を比べてみよう.
+\begin{enumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ \exists y\in\mathbb{R},\ x+y=0$
+\item $\exists y\in\mathbb{R},\ \forall x\in\mathbb{R},\ x+y=0$
+\end{enumerate}
+
+(1)は, 「どんな実数$x$に対しても, $x+y=0$を満たす実数$y$が存在する」という意味である. $x$に対して$y=-x$とすればよいので, 真である. このとき, $y$は$x$ごとに異なってよい.
+
+(2)は, 「ある実数$y$が存在して, その$y$が, すべての実数$x$について$x+y=0$を満たす」という意味である. 1つの$y$が, すべての$x$に対して共通でなければならない. ところが, $x=0$のとき$x+y=0$を満たすのは$y=0$だけであり, $x=1$のとき$x+y=0$を満たすのは$y=-1$だけであるから, そのような$y$は存在せず, 偽である.
+
+一般に, 次のことが成り立つ.
+\begin{itembox}[l]{\name{$\forall,\, \exists$の順番}}
+\begin{enumerate}[(1)]
+\item $\forall x,\ \forall y,\ p(x,\, y)\iff\forall y,\ \forall x,\ p(x,\, y)$
+\item $\exists x,\ \exists y,\ p(x,\, y)\iff\exists y,\ \exists x,\ p(x,\, y)$
+\item $\exists y,\ \forall x,\ p(x,\, y)\implies\forall x,\ \exists y,\ p(x,\, y)$
+\end{enumerate}
+\end{itembox}
+
+すなわち, 同じ記号どうしの順番は入れ替えてもよいが, \dotuline{$\forall$と$\exists$の順番は, 一般に入れ替えてはならない.}
+
+\noindent
+\name{練習26}
+次の命題の真偽を答えよ.
+\begin{edaenumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ \exists y\in\mathbb{R},\ x<y$
+\item $\exists y\in\mathbb{R},\ \forall x\in\mathbb{R},\ x<y$
+\item $\forall x\in\mathbb{R},\ \exists y\in\mathbb{R},\ xy=1$
+\item $\exists y\in\mathbb{R},\ \forall x\in\mathbb{R},\ xy=0$
+\end{edaenumerate}
