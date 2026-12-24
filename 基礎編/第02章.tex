@@ -1858,3 +1858,280 @@ $x=-1$とすると, すべての実数$y$について$y^2\geqq 0>-1$より$y^2\n
 \item このクラスのすべての生徒は, 朝食を食べた.
 \item このクラスには, 数学と英語の両方が好きな生徒がいる.
 \end{enumerate}
+
+\newpage
+\section{必要条件と十分条件の重要性}
+方程式を解くときや, 条件を満たす値を求めるときには, 必要条件と十分条件を意識することが重要である. ここでは, その考え方について学習しよう.\\
+\dotfill
+\subsection{同値変形 (数学I 発展)}
+2.2.3で学習したように, 方程式や不等式を解くことは, 同値な条件に書き換えることである. 同値な条件に書き換えていくことを \daiji{同値変形} という.
+
+ところが, 式変形の中には, 同値変形でないものもある. 例えば, 等式の両辺を2乗すると
+$$A=B\implies A^2=B^2$$
+
+は成り立つが, その逆は成り立たない. 実際, $A=1,\ B=-1$のとき, $A^2=B^2$であるが, $A\neqq B$である.
+
+\noindent
+\name{例20}
+方程式$\sqrt{x+2}=x$について, 両辺を2乗して変形すると
+\begin{align*}
+\sqrt{x+2}=x&\implies x+2=x^2\\
+&\iff (x+1)(x-2)=0\\
+&\iff x=-1\lor x=2
+\end{align*}
+
+ここからいえるのは, 「$\sqrt{x+2}=x$ならば, $x=-1$または$x=2$である」ということだけである. すなわち, \dotuline{$x=-1$と$x=2$は, 解の候補にすぎない.}
+
+実際, $x=2$のとき, 両辺はともに2となって成り立つが, $x=-1$のとき, 左辺は1, 右辺は$-1$となり, 成り立たない. よって, 解は$x=2$だけである.
+
+このように, $\implies$だけの変形で得られるのは必要条件であるから, \dotuline{十分条件でも}\hspace{0pt}\dotuline{あることを確認しなければならない.}
+
+両辺を2乗する変形では, 符号の条件を加えると, 同値変形になる.
+\begin{itembox}[l]{\name{2乗と同値変形}}
+$A,\, B$を実数とする.
+\begin{enumerate}[(1)]
+\item $A^2=B^2\iff A=B\lor A=-B$
+\item $A\geqq 0,\ B\geqq 0$のとき\hspace{1em}$A=B\iff A^2=B^2$
+\item $A\geqq 0$のとき\hspace{1em}\daiji{$\sqrt{A}=B\iff A=B^2\land B\geqq 0$}
+\end{enumerate}
+\end{itembox}
+
+\newpage
+\begin{boxnote}
+\name{例題17}
+方程式$\sqrt{2x+3}=x$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+[解1] 両辺を2乗して解の候補を求め, もとの方程式を満たすかどうかを確認する.\\
+\hspace{2.8em}[解2] $\sqrt{A}=B\iff A=B^2\land B\geqq 0$を用いて, 同値変形をする.\\
+\name{解答}
+
+[解1]\hspace{0.5em}両辺を2乗すると\hspace{1em}$2x+3=x^2$
+
+整理すると\hspace{1em}$(x+1)(x-3)=0$\hspace{2em}よって\hspace{1em}$x=-1,\ 3$
+
+$x=-1$のとき, もとの方程式の左辺は1, 右辺は$-1$となり, 成り立たない.
+
+$x=3$のとき, もとの方程式の両辺はともに3となり, 成り立つ.
+
+したがって\hspace{1em}$x=3$\\
+
+[解2]\hspace{0.5em}任意の$x\in\mathbb{R}$に対して
+\begin{align*}
+\sqrt{2x+3}=x&\iff \left\{
+\begin{array}{l}
+2x+3=x^2\\
+x\geqq 0
+\end{array}
+\right.\\[0.4em]
+&\iff \left\{
+\begin{array}{l}
+x=-1\lor x=3\\
+x\geqq 0
+\end{array}
+\right.\\[0.4em]
+&\iff x=3
+\end{align*}
+
+[解2]では, すべての変形が同値変形であるから, 最後に確認をする必要はない. なお, $2x+3=x^2$が成り立つとき, $2x+3\geqq 0$は自動的に成り立つ.\\
+
+\noindent
+\name{練習29}
+次の方程式を解け.
+\begin{edaenumerate}[(1)]
+\item $\sqrt{x+6}=x$
+\item $\sqrt{5-x}=x+1$
+\end{edaenumerate}
+
+\newpage
+\subsection{代入の原理 (数学I, 数学I\hspace{-1.2pt}I)}
+条件$y=a$が成り立っているとき, $p(y)$の$y$を$a$に置き換えた$p(a)$の真偽は, $p(y)$の真偽と一致する. したがって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{代入の原理}}
+$$\daiji{\left\{
+\begin{array}{l}
+y=a\\
+p(y)
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+y=a\\
+p(a)
+\end{array}
+\right.}$$
+\end{itembox}
+
+ここで, 右側にも\dotuline{$y=a$が残っている}ことに注意しよう. $p(a)$だけでは, もとの条件の必要条件ではあるが, 十分条件ではない.
+
+2.4.3で学習した$\exists$と文字の消去では, $y=a$を消すことができた. これは, 「$p(y)$を満たす$y$が存在するか」だけを考えていて, $y$の値そのものは問題にしていないからである. 一方, 連立方程式では, $y$の値も求めなければならないので, $y=a$を残しておく必要がある.
+
+中学校で学習した連立方程式の代入法は, この代入の原理に基づいている.
+
+\noindent
+\name{例21}
+連立方程式$\left\{
+\begin{array}{l}
+y=x-1\\
+2x+y=5
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}は, 次のように解くことができる.
+$$\left\{
+\begin{array}{l}
+y=x-1\\
+2x+y=5
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+y=x-1\\
+2x+(x-1)=5
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+y=x-1\\
+x=2
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+x=2\\
+y=1
+\end{array}
+\right.$$
+
+\newpage
+\begin{boxnote}
+\name{例題18}
+連立方程式$\left\{
+\begin{array}{l}
+2x+y=10\\
+x^2+y^2=25
+\end{array}
+\right.$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+1次方程式を$y=(x\text{の式})$の形に変形し, 代入の原理を用いる. \daiji{$y=(x\text{の式})$を最後まで残しておく}ことが重要である.\\
+\name{解答}
+
+任意の$(x,\, y)\in\mathbb{R}^2$に対して
+\begin{align*}
+\left\{
+\begin{array}{l}
+2x+y=10\\
+x^2+y^2=25
+\end{array}
+\right.&\iff \left\{
+\begin{array}{l}
+y=10-2x\\
+x^2+y^2=25
+\end{array}
+\right.\\[0.4em]
+&\iff \left\{
+\begin{array}{l}
+y=10-2x\\
+x^2+(10-2x)^2=25
+\end{array}
+\right.\\[0.4em]
+&\iff \left\{
+\begin{array}{l}
+y=10-2x\\
+(x-3)(x-5)=0
+\end{array}
+\right.\\[0.4em]
+&\iff \left\{
+\begin{array}{l}
+x=3\\
+y=4
+\end{array}
+\right.\ \lor\ \left\{
+\begin{array}{l}
+x=5\\
+y=0
+\end{array}
+\right.
+\end{align*}
+
+よって\hspace{1em}$(x,\, y)=(3,\, 4),\ (5,\, 0)$\\
+
+$x=3$が求まったあと, $y=10-2x$ではなく, $x^2+y^2=25$に代入すると, $y=\pm 4$となる. しかし, $(x,\, y)=(3,\, -4)$は$2x+y=10$を満たさないので, 解ではない. これは, $y=10-2x$を残さず, 同値でない条件に書き換えてしまったために起こる誤りである.
+
+\newpage
+\noindent
+\name{練習30}
+次の連立方程式を解け.
+\begin{edaenumerate}[(1)]
+\item $\left\{
+\begin{array}{l}
+x-y=1\\
+x^2+y^2=25
+\end{array}
+\right.$
+\item $\left\{
+\begin{array}{l}
+y=x^2\\
+y=x+6
+\end{array}
+\right.$\rule[-2.4em]{0pt}{5em}
+\end{edaenumerate}
+
+\subsection*{補足}
+連立方程式の加減法についても, 同じように考えることができる. 2つの等式を足すと
+$$\left\{
+\begin{array}{l}
+A=B\\
+C=D
+\end{array}
+\right.\implies A+C=B+D$$
+
+は成り立つが, その逆は成り立たない. もとの等式のうち1つを残しておけば, 次のように同値変形となる.
+$$\left\{
+\begin{array}{l}
+A=B\\
+C=D
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+A=B\\
+A+C=B+D
+\end{array}
+\right.$$
+
+\newpage
+\subsection{必要条件で絞り込む (数学I 発展)}
+条件を満たす値を求めるとき, 同値変形だけで進めることが難しい場合は, 次の手順で考えるとよい.
+\begin{shadebox}
+\begin{enumerate}[{[}1{]}]
+\item 必要条件を求めて, 値の候補を絞り込む.
+\item その候補が十分条件でもあること, すなわち, 実際に条件を満たすことを確認する.
+\end{enumerate}
+\end{shadebox}
+
+特に, 「すべての$x$について$p(x)$である」ならば, $x$にどのような値を代入しても成り立つはずなので, \dotuline{都合のよい値を代入すると, 必要条件が得られる.}
+
+1.4.1で学習した恒等式\footnote[1]{恒等式については, 第4章「式と証明」で詳しく学習する.}は, 「すべての$x$について成り立つ等式」であるから, この考え方を利用できる.
+\begin{boxnote}
+\name{例題19}
+等式$a(x-1)+b(x+1)=4x+2$が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$x-1$や$x+1$が0となるような$x$の値を代入して, $a,\, b$の値を絞り込む.\\
+\name{解答}
+
+この等式が$x$についての恒等式ならば, $x=1,\ x=-1$のときも成り立つ.
+
+$x=1$を代入すると\hspace{1em}$2b=6$\hspace{2em}$x=-1$を代入すると\hspace{1em}$-2a=-2$
+
+よって\hspace{1em}$a=1,\ b=3$\hspace{1em}であることが必要である.
+
+逆に, $a=1,\ b=3$のとき
+$$(\text{左辺})=(x-1)+3(x+1)=4x+2$$
+
+となり, 確かに恒等式である.
+
+したがって\hspace{1em}$a=1,\ b=3$\\
+
+「逆に」以降が, 十分条件であることの確認である. $x=1,\ -1$のときに成り立つだけでは, 恒等式であるとは限らないので, この確認を省いてはならない.\\
+
+\noindent
+\name{練習31}
+等式$a(x-2)+b(x+1)=5x-1$が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
