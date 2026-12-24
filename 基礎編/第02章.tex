@@ -1778,3 +1778,83 @@ $x$と$y$についての条件を$p(x,\, y)$などと表す. $\forall$や$\exist
 \item $\forall x\in\mathbb{R},\ \exists y\in\mathbb{R},\ xy=1$
 \item $\exists y\in\mathbb{R},\ \forall x\in\mathbb{R},\ xy=0$
 \end{edaenumerate}
+
+\newpage
+\subsection{「すべて」と「ある」の否定 (数学I 発展)}
+全体集合が$\{a,\, b,\, c\}$であるとき, ド・モルガンの法則から
+$$\overline{\forall x,\ p(x)}\iff\overline{p(a)\land p(b)\land p(c)}\iff\overline{p(a)}\lor\overline{p(b)}\lor\overline{p(c)}\iff\exists x,\ \overline{p(x)}$$
+
+となる. すなわち, 「すべての$x$について$p(x)$である」の否定は, 「$p(x)$でない$x$が存在する」である.
+
+一般に, 次のことが成り立つ. これは, ド・モルガンの法則を, 全体集合のすべての要素に広げたものとみることができる.
+\begin{itembox}[l]{\name{「すべて」と「ある」の否定}}
+\begin{enumerate}[(1)]
+\item \daiji{$\overline{\forall x,\ p(x)}\iff\exists x,\ \overline{p(x)}$}
+\item \daiji{$\overline{\exists x,\ p(x)}\iff\forall x,\ \overline{p(x)}$}
+\end{enumerate}
+\end{itembox}
+
+すなわち, 否定をとると, \dotuline{$\forall$と$\exists$が入れ替わる.}
+
+\noindent
+\name{例19}
+\begin{enumerate}[(1)]
+\item 「すべての素数は奇数である」の否定は, 「奇数でない素数が存在する」である. 実際, 2は奇数でない素数であるから, もとの命題は偽であり, その否定は真である.
+\item 「$x^2=2$を満たす有理数$x$が存在する」の否定は, 「すべての有理数$x$について$x^2\neqq 2$である」である.
+\end{enumerate}
+
+例19の(1)で, 否定を「すべての素数は奇数でない」としないように注意しよう. 「すべての～は…である」が成り立たないことは, 成り立たない例が\dotuline{少なくとも1つある}ことであり, すべてについて成り立たないことではない.\\
+
+命題$p(x)\implies q(x)$の否定についても考えてみよう. この命題は, $\forall x,\ (p(x)\implies q(x))$という意味であり, これが偽であるとは, 反例, すなわち, $p(x)$を満たすが$q(x)$を満たさない$x$が存在することであった. したがって, 次のことが成り立つ.
+\begin{shadebox}
+$$\overline{\forall x,\ (p(x)\implies q(x))}\iff\exists x,\ (p(x)\land\overline{q(x)})$$
+\end{shadebox}
+
+\newpage
+\begin{boxnote}
+\name{例題16}
+次の命題の否定を, $\forall$または$\exists$を用いて述べよ. また, もとの命題とその否定の真偽を答えよ.
+\begin{edaenumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ x^2>0$
+\item $\exists x\in\mathbb{R},\ x^2+2<0$
+\item $\forall x\in\mathbb{R},\ (x>2\implies x^2>4)$
+\item $\forall x\in\mathbb{R},\ \exists y\in\mathbb{R},\ y^2=x$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{もとの命題とその否定は, 一方が真ならば他方は偽}である. したがって, 真偽を調べやすい方を調べればよい. (4)は, $\forall$と$\exists$をそれぞれ入れ替え, 最後に$y^2=x$を否定する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 否定は\hspace{1em}$\exists x\in\mathbb{R},\ x^2\leqq 0$
+
+$x=0$は$x^2\leqq 0$を満たすから, もとの命題は偽, 否定は真である.
+\item 否定は\hspace{1em}$\forall x\in\mathbb{R},\ x^2+2\geqq 0$
+
+すべての実数$x$について$x^2+2\geqq 2>0$であるから, もとの命題は偽, 否定は真である.
+\item 否定は\hspace{1em}$\exists x\in\mathbb{R},\ (x>2\land x^2\leqq 4)$
+
+$x>2$のとき, $x^2>2x>4$であるから, もとの命題は真, 否定は偽である.
+\item 否定は\hspace{1em}$\exists x\in\mathbb{R},\ \forall y\in\mathbb{R},\ y^2\neqq x$
+
+$x=-1$とすると, すべての実数$y$について$y^2\geqq 0>-1$より$y^2\neqq -1$であるから, もとの命題は偽, 否定は真である.
+\end{enumerate}
+
+\noindent
+\name{練習27}
+次の命題の否定を, $\forall$または$\exists$を用いて述べよ. また, もとの命題とその否定の真偽を答えよ.
+\begin{edaenumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ |x|\geqq x$
+\item $\exists n\in\mathbb{Z},\ 2n=7$
+\item $\forall x\in\mathbb{R},\ (x^2=9\implies x=3)$
+\item $\exists y\in\mathbb{R},\ \forall x\in\mathbb{R},\ x\leqq y$\\
+\end{edaenumerate}
+
+\noindent
+\name{練習28}
+次の命題の否定を, 日本語で述べよ.
+\begin{enumerate}[(1)]
+\item このクラスのすべての生徒は, 朝食を食べた.
+\item このクラスには, 数学と英語の両方が好きな生徒がいる.
+\end{enumerate}
