@@ -1439,3 +1439,211 @@ $x=2$で最小値$2^2-2a\cdot 2+3a=-a+4$をとる. $-a+4=-4$を解くと\hspace{
 \noindent
 \name{練習24}
 関数$y=-x^2+2ax-a\ (0\leqq x\leqq 1)$の最大値が2であるように, 定数$a$の値を定めよ.
+
+\newpage
+\subsection{いろいろな最大・最小 (数学I)}
+ここでは, 2次関数の最大・最小を利用して解くことができる, いろいろな問題を扱う. どの問題でも, \dotuline{変数のとりうる値の範囲}に注意することが大切である.
+
+\begin{boxnote}
+\name{例題16}
+長さ12 mのロープを使って, 壁を1辺とする長方形の囲いを作る. 壁の部分にはロープを使わないとき, 囲いの面積の最大値を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+長さを$x$とおいて, 面積を$x$の式で表す. \daiji{辺の長さは正}であることから, $x$の範囲を求める.\\
+\name{解答}
+
+次の図のように, 壁に垂直な辺の長さを$x$ mとすると, 壁に平行な辺の長さは$(12-2x)$ mである.
+\begin{center}
+\unitlength=7mm
+\begin{picture}(8,4.4)(0,-0.8)
+{\thicklines
+\path(0,3)(8,3)
+\path(1.5,3)(1.5,0)(6.5,0)(6.5,3)}
+\multiput(0.2,3)(0.4,0){19}{\line(1,1){0.35}}
+\put(1.3,1.5){\makebox(0,0)[r]{$x$ m}}
+\put(6.7,1.5){\makebox(0,0)[l]{$x$ m}}
+\put(4,-0.2){\makebox(0,0)[t]{$(12-2x)$ m}}
+\end{picture}
+\end{center}
+
+辺の長さは正であるから, $x>0,\ 12-2x>0$より\hspace{1em}$0<x<6$
+
+囲いの面積を$y$ m${}^2$とすると
+$$y=x(12-2x)=-2x^2+12x=-2(x-3)^2+18$$
+
+$0<x<6$の範囲で, $y$は$x=3$で最大値18をとる.
+
+よって, 面積の最大値は\hspace{1em}18 m${}^2$\\
+
+\noindent
+\name{練習25}
+直角をはさむ2辺の長さの和が10である直角三角形の面積の最大値を求めよ. また, そのときの2辺の長さを求めよ.
+
+\newpage
+\begin{boxnote}
+\name{例題17}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $x+y=4$のとき, $x^2+y^2$の最小値を求めよ.
+\item $x\geqq 0,\ y\geqq 0,\ 2x+y=6$のとき, $xy$の最大値, 最小値を求めよ.
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+条件の等式を用いて, 1つの文字を消去する. (2)では, \daiji{消去する文字の条件を, 残す文字の条件に直す}.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x+y=4$より, $y=4-x$であるから
+$$x^2+y^2=x^2+(4-x)^2=2x^2-8x+16=2(x-2)^2+8$$
+
+$x$はすべての実数値をとるから, $x=2$で最小値8をとる. このとき$y=2$である.
+
+よって, $x=2,\ y=2$で最小値8をとる.
+\item $2x+y=6$より, $y=6-2x$である. $y\geqq 0$より, $6-2x\geqq 0$, すなわち, $x\leqq 3$である.
+
+これと$x\geqq 0$より\hspace{1em}$0\leqq x\leqq 3$
+
+また
+$$xy=x(6-2x)=-2x^2+6x=-2\left(x-\bunsuu{3}{2}\right)^2+\bunsuu{9}{2}$$
+
+$0\leqq x\leqq 3$の範囲で, $x=\bunsuu{3}{2}$で最大値$\bunsuu{9}{2}$, $x=0,\, 3$で最小値0をとる.
+
+$x=\bunsuu{3}{2}$のとき$y=3$, $x=0$のとき$y=6$, $x=3$のとき$y=0$である.\rule[-1.2em]{0pt}{3em}
+
+よって, $x=\bunsuu{3}{2},\ y=3$で最大値$\bunsuu{9}{2}$, $x=0,\ y=6$または$x=3,\ y=0$で最小値0をとる.
+\end{enumerate}
+
+(2)で, $y$を消去しても, $y\geqq 0$という条件は消えずに, $x\leqq 3$という条件として残ることに注意しよう.\\
+
+\noindent
+\name{練習26}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $2x-y=5$のとき, $x^2+y^2$の最小値を求めよ.
+\item $x\geqq 0,\ y\geqq 0,\ x+y=3$のとき, $x^2+2y^2$の最大値, 最小値を求めよ.
+\end{enumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題18}
+関数$y=(x^2-2x)^2+4(x^2-2x)+5$の最小値を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$x^2-2x=t$とおくと, $y$は$t$の2次関数になる. このとき, \daiji{$t$のとりうる値の範囲}を調べる.\\
+\name{解答}
+
+$x^2-2x=t$とおくと, $t=(x-1)^2-1$であるから\hspace{1em}$t\geqq -1$
+
+また, $y$を$t$で表すと
+$$y=t^2+4t+5=(t+2)^2+1$$
+
+$t\geqq -1$であるから, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}[yokozikukigou=$t$](-5.2,2)(-0.8,6.6)
+\houbutsutensen{1}{-2}{1}{-4.2}{-1}
+{\thicklines\houbutsusen{1}{-2}{1}{-1}{0.2}}
+\dashline{0.15}(-1,0)(-1,2)(0,2)
+\Put{(-1,-0.1)}[s]{$-1$}
+\Put{(0.1,2)}[e]{$2$}
+\Put{(0.15,4.8)}[e]{$5$}
+\Kuromaru[3pt]{(-1,2)}
+\end{zahyou}
+\end{center}
+
+よって, $t=-1$で最小値2をとる. このとき, $(x-1)^2-1=-1$より\hspace{1em}$x=1$
+
+したがって, $x=1$で最小値2をとる.\\
+
+$t$の範囲を調べずに, $t=-2$で最小値1をとると答えるのは誤りである.
+
+実際, ${x^2-2x}=-2$を満たす実数$x$は存在しないから, $y$は1という値をとらない.\\
+
+\noindent
+\name{練習27}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item 関数$y=(x^2+2x)^2-6(x^2+2x)+5$の最小値を求めよ.
+\item 関数$y=-(x^2-4x)^2-10(x^2-4x)-20$の最大値を求めよ.
+\end{enumerate}
+
+\newpage
+関数$f(x)$の最大・最小と, 関数$\{f(x)\}^2$の最大・最小の間には, 次の関係がある.
+\begin{itembox}[l]{\name{$f(x)$と$\{f(x)\}^2$の最大・最小}}
+関数$f(x)$が, 定義域で\daiji{常に$f(x)\geqq 0$}を満たすとする.
+\begin{enumerate}[(1)]
+\item $f(x)$が最大値をとる$x$の値と, $\{f(x)\}^2$が最大値をとる$x$の値は一致する.
+\item $f(x)$が最小値をとる$x$の値と, $\{f(x)\}^2$が最小値をとる$x$の値は一致する.
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{証明}
+
+まず, $A\geqq 0,\ B\geqq 0$のとき, $A\leqq B\iff A^2\leqq B^2$が成り立つことを示す.
+
+$A=B=0$のときは, どちらの不等式も成り立つ. それ以外のときは\mbox{$A+B>0$}であり, $B^2-A^2=(B+A)(B-A)$であるから, $B-A\geqq 0\iff B^2-A^2\geqq 0$が成り立つ.
+
+(1)\hspace{0.5em}$f(x)$の定義域を$D$とする. $f(x)$が$x=\alpha$で最大値をとることは, すべての$x\in D$について$f(x)\leqq f(\alpha)$が成り立つことと同じである. $f(x)\geqq 0,\ f(\alpha)\geqq 0$であるから
+$$\forall x\in D,\ f(x)\leqq f(\alpha)\iff \forall x\in D,\ \{f(x)\}^2\leqq \{f(\alpha)\}^2$$
+
+よって, $f(x)$が$x=\alpha$で最大値をとることと, $\{f(x)\}^2$が$x=\alpha$で最大値をとることは同値である.
+
+(2)も, 不等号の向きを逆にして, 同様に示される.\qed\\
+
+この関係は, $f(x)$の値が負になることがある場合は, 成り立つとは限らない.\\
+
+\noindent
+\name{例12}
+
+関数$f(x)=x\ (-2\leqq x\leqq 1)$は, $x=1$で最大値1をとる. 一方, $\{f(x)\}^2=x^2$は, $x=-2$で最大値4をとり, $x$の値は一致しない.\\
+
+線分の長さは常に0以上であるから, 長さの最大・最小を求めるときは, 長さの2乗の最大・最小を考えればよい.
+
+\newpage
+\begin{boxnote}
+\name{例題19}
+$\angle \mathrm{C}=90^{\circ}$, $\mathrm{BC}=10$ cm, $\mathrm{CA}=5$ cmの直角三角形ABCがある. 点Pは, 辺BC上をBからCまで毎秒2 cmの速さで動き, 点Qは, 辺CA上をCからAまで毎秒1 cmの速さで動く. P, Qが同時に出発するとき, 線分PQの長さの最小値を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+線分PQの長さは0以上であるから, \daiji{$\mathrm{PQ}^2$が最小となるとき}, PQも最小となる.\\
+\name{解答}
+
+出発してから$x$秒後について, $0\leqq x\leqq 5$であり, $\mathrm{BP}=2x$, $\mathrm{CQ}=x$であるから, $\mathrm{PC}=10-2x$である.
+\begin{center}
+\unitlength=6mm
+\begin{picture}(12,6.6)(-1,-0.8)
+{\thicklines\path(0,0)(10,0)(10,5)(0,0)}
+\path(4.4,0)(10,2.2)
+\path(9.6,0)(9.6,0.4)(10,0.4)
+\put(4.4,0){\circle*{0.25}}
+\put(10,2.2){\circle*{0.25}}
+\put(-0.2,0){\makebox(0,0)[r]{B}}
+\put(10.2,0){\makebox(0,0)[l]{C}}
+\put(10.2,5){\makebox(0,0)[l]{A}}
+\put(4.4,-0.2){\makebox(0,0)[t]{P}}
+\put(10.2,2.2){\makebox(0,0)[l]{Q}}
+\put(2.2,-0.2){\makebox(0,0)[t]{$2x$}}
+\put(7.2,-0.2){\makebox(0,0)[t]{$10-2x$}}
+\put(10.2,1.1){\makebox(0,0)[l]{$x$}}
+\end{picture}
+\end{center}
+
+$\angle \mathrm{C}=90^{\circ}$である直角三角形PCQにおいて, 三平方の定理により
+$$\mathrm{PQ}^2=(10-2x)^2+x^2=5x^2-40x+100=5(x-4)^2+20$$
+
+これは, $x=0,\, 5$のときも成り立つ.
+
+$0\leqq x\leqq 5$の範囲で, $\mathrm{PQ}^2$は$x=4$で最小値20をとる.
+
+$\mathrm{PQ}\geqq 0$であるから, このときPQも最小となる.
+
+よって, PQの長さの最小値は\hspace{1em}$\sqrt{20}=2\sqrt{5}$ (cm)\\
+
+\noindent
+\name{練習28}
+1辺の長さが6の正方形ABCDの辺AB, BC, CD, DA上に, それぞれ点E, F, G, Hを, $\mathrm{AE}=\mathrm{BF}=\mathrm{CG}=\mathrm{DH}$となるようにとる. 線分EFの長さの最小値を求めよ.
