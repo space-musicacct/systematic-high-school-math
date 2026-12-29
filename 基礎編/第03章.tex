@@ -49,7 +49,7 @@
 ここでは, 関数の表し方や, 関数の最大値・最小値, 座標平面上の点の移動について学習しよう.\\
 \dotfill
 \subsection{関数 (中学, 数学I)}
-中学校で学習したように, 2つの変数$x,\, y$があって, $x$の値を定めると, それに対応して$y$の値が\dotuline{ただ1つ}定まるとき, $y$は$x$の \daiji{関数} であるという.
+中学校で学習したように, 2つの変数$x,\, y$があって, $x$の値を定めると, それに対応して$y$の値が\dotuline{ただ1つ}定まるとき, $y$は$x$の \daiji{関数} であるという.\\
 
 \noindent
 \name{例1}
@@ -190,7 +190,11 @@ t=f(s)
 \end{enumerate}
 
 \newpage
-例題1の(2)で, $y$は3にいくらでも近い値をとるが, 3という値はとらない. したがって, 3は最大値ではない. このように, \dotuline{関数の最大値や最小値は, いつも存在するとは限らない.}\\
+例題1の(2)で, $y$は3にいくらでも近い値をとるが, 3という値はとらない. 
+
+したがって, 3は最大値ではない. 
+
+このように, \dotuline{関数の最大値や最小値は, いつも存在するとは限らない.}\\
 
 \noindent
 \name{練習3}
@@ -200,7 +204,6 @@ t=f(s)
 \item $y=-\bunsuu{1}{2}x+1\ (-2\leqq x<4)$
 \end{edaenumerate}
 
-\newpage
 \begin{boxnote}
 \name{例題2}
 関数$y=ax+b\ (-1\leqq x\leqq 3)$の値域が$-2\leqq y\leqq 6$となるように, 定数$a,\, b$の値を定めよ.
@@ -704,4 +707,179 @@ $x^2$の係数はともに2であるから, このとき2つの放物線は確�
 
 \noindent
 \name{練習10}
-放物線$y=-(x-2)^2+5$を, どのように平行移動すると, 放物線$y=-(x+1)^2+6$に重なるか.
+放物線$y=-(x-2)^2+5$を, どのように平行移動すると, 放物線\\$y=-(x+1)^2+6$に重なるか.
+
+\newpage
+\subsection{$y=ax^2+bx+c$のグラフ (数学I)}
+3.2.2で学習したように, $y=a(x-p)^2+q$の形の2次関数は, その式から, グラフの軸と頂点がすぐにわかる. そこで, 一般の2次関数$y=ax^2+bx+c$を, この形に変形することを考えよう.
+
+まず, $x^2$の係数が1である場合を考える. 展開の公式$(x+k)^2=x^2+2kx+k^2$において, $k^2$を移項すると
+$$x^2+2kx=(x+k)^2-k^2$$
+
+となる. すなわち, $x^2+(\text{$x$の係数})x$の形の式は, \dotuline{$x$の係数の半分}を$k$として, $(x+k)^2$から$k^2$を引いた形に変形できる.
+
+\noindent
+\name{例8}
+\begin{enumerate}[(1)]
+\item $x^2+6x$について, $x$の係数6の半分は3であるから
+$$x^2+6x=(x+3)^2-3^2=(x+3)^2-9$$
+\item $x^2-5x$について, $x$の係数$-5$の半分は$-\bunsuu{5}{2}$であるから
+$$x^2-5x=\left(x-\bunsuu{5}{2}\right)^2-\left(-\bunsuu{5}{2}\right)^2=\left(x-\bunsuu{5}{2}\right)^2-\bunsuu{25}{4}$$
+\end{enumerate}
+
+このようにして, $x$の2次式$ax^2+bx+c$を$a(x-p)^2+q$の形に変形することを \daiji{\ruby{平方完成}{へい|ほう|かん|せい}} という.\\
+
+\noindent
+\name{練習11}
+次の式を平方完成せよ.
+\begin{edaenumerate}<4>[(1)]
+\item $x^2+4x$
+\item $x^2-8x$
+\item $x^2+3x$
+\item $x^2-x$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題6}
+次の式を平方完成せよ.
+\begin{edaenumerate}[(1)]
+\item $2x^2-8x+3$
+\item $-x^2+3x-1$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+まず, \daiji{$x^2$の係数で, $x^2$の項と$x$の項だけをくくる}. 定数項はくくらずに, そのまま残しておく.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item
+$\begin{aligned}[t]
+2x^2-8x+3&=2(x^2-4x)+3\\
+&=2\{(x-2)^2-2^2\}+3\\
+&=2(x-2)^2-2\cdot 2^2+3\\
+&=2(x-2)^2-5
+\end{aligned}$\\
+\item
+$\begin{aligned}[t]
+-x^2+3x-1&=-(x^2-3x)-1\\
+&=-\left\{\left(x-\bunsuu{3}{2}\right)^2-\left(\bunsuu{3}{2}\right)^2\right\}-1\\
+&=-\left(x-\bunsuu{3}{2}\right)^2+\bunsuu{9}{4}-1\\
+&=-\left(x-\bunsuu{3}{2}\right)^2+\bunsuu{5}{4}
+\end{aligned}$\\
+\end{enumerate}
+
+中括弧$\{\hspace{1em}\}$を外すとき, 後ろの項にも\dotuline{くくった数を掛ける}ことを忘れないようにしよう. (1)では, $-2^2$にも2を掛けて, $-2\cdot 2^2=-8$となる.
+
+また, 平方完成した式を展開して, もとの式に戻ることを確認すると, 計算の誤りを防ぐことができる. 例えば, (1)では, $2(x-2)^2-5=2(x^2-4x+4)-5=2x^2-8x+3$となり, 確かにもとの式に戻る.
+
+\newpage
+\noindent
+\name{練習12}
+次の式を平方完成せよ.
+\begin{edaenumerate}[(1)]
+\item $x^2-6x+5$
+\item $3x^2+6x-1$
+\item $-2x^2+4x+1$
+\item $\bunsuu{1}{2}x^2-x+2$
+\item $-x^2-5x-4$
+\item $2x^2-3x+1$\\
+\end{edaenumerate}
+
+一般の2次関数$y=ax^2+bx+c$についても, 同じように平方完成すると
+\begin{align*}
+ax^2+bx+c&=a\left(x^2+\bunsuu{b}{a}x\right)+c\\
+&=a\left\{\left(x+\bunsuu{b}{2a}\right)^2-\left(\bunsuu{b}{2a}\right)^2\right\}+c\\
+&=a\left(x+\bunsuu{b}{2a}\right)^2-\bunsuu{b^2}{4a}+c\\
+&=a\left(x+\bunsuu{b}{2a}\right)^2-\bunsuu{b^2-4ac}{4a}
+\end{align*}
+
+となる. したがって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{2次関数$y=ax^2+bx+c$のグラフ}}
+2次関数$y=ax^2+bx+c$のグラフは, $y=ax^2$のグラフを平行移動した放物線で
+$$\text{軸は}\ \daiji{\text{直線}x=-\bunsuu{b}{2a}},\hspace{2em}\text{頂点は}\ \daiji{\text{点}\left(-\bunsuu{b}{2a},\, -\bunsuu{b^2-4ac}{4a}\right)}$$
+\end{itembox}
+
+特に, \dotuline{放物線の形は, $x^2$の係数$a$だけで決まり}, $b,\, c$は放物線の位置に関係する.
+
+頂点の座標は, この公式を覚えて代入するのではなく, 平方完成によって求められるようにしておこう.
+
+\newpage
+\begin{boxnote}
+\name{例題7}
+次の2次関数のグラフをかけ. また, その軸と頂点を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2-4x+3$
+\item $y=-2x^2-4x+1$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+平方完成して, 軸と頂点を求める. $y$軸との交点の$y$座標は, \daiji{もとの式の定数項}である.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x^2-4x+3=(x-2)^2-2^2+3=(x-2)^2-1$
+
+よって, 軸は直線$x=2$, 頂点は点$(2,\, -1)$である.
+
+また, $x=0$のとき$y=3$であるから, グラフは次の図のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-1.8,5.4)(-1.8,4.6)
+{\thicklines\houbutsusen{1}{2}{-1}{-0.23}{4.23}}
+\dashline{0.18}(2,0)(2,-1)(0,-1)
+\Put{(2,0.1)}[n]{$2$}
+\Put{(-0.1,-1.1)}[w]{$-1$}
+\Put{(-0.1,2.8)}[w]{$3$}
+\Kuromaru[3pt]{(2,-1)}
+\end{zahyou}
+\end{center}
+\item $-2x^2-4x+1=-2(x^2+2x)+1=-2\{(x+1)^2-1^2\}+1=-2(x+1)^2+3$
+
+よって, 軸は直線$x=-1$, 頂点は点$(-1,\, 3)$である.
+
+また, $x=0$のとき$y=1$であるから, グラフは次の図のようになる.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-4,2.6)(-3.4,4.2)
+{\thicklines\houbutsusen{-2}{-1}{3}{-2.7}{0.7}}
+\dashline{0.18}(-1,0)(-1,3)(0,3)
+\Put{(-1.15,-0.1)}[s]{$-1$}
+\Put{(0.1,3)}[e]{$3$}
+\Put{(0.1,1.2)}[e]{$1$}
+\Kuromaru[3pt]{(-1,3)}
+\end{zahyou}
+\end{center}
+\end{enumerate}
+
+\newpage
+\noindent
+\name{練習13}
+次の2次関数のグラフをかけ. また, その軸と頂点を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2+2x-3$
+\item $y=-x^2+6x-4$
+\item $y=2x^2-6x+3$
+\item $y=-\bunsuu{1}{2}x^2-2x$
+\end{edaenumerate}
+
+\begin{boxnote}
+\name{例題8}
+放物線$y=x^2-4x+1$を, どのように平行移動すると, 放物線$y=x^2+6x+4$に重なるか.
+\end{boxnote}
+\noindent
+\name{Point}
+それぞれの式を平方完成して, \daiji{頂点の移動}を考える.\\
+\name{解答}
+
+$x^2-4x+1=(x-2)^2-3$であるから, 放物線$y=x^2-4x+1$の頂点は点$(2,\, -3)$である.
+
+$x^2+6x+4=(x+3)^2-5$であるから, 放物線$y=x^2+6x+4$の頂点は点$(-3,\, -5)$である.
+
+$-3-2=-5,\ -5-(-3)=-2$であり, $x^2$の係数はともに1であるから, $x$軸方向に$-5$, $y$軸方向に$-2$だけ平行移動すればよい.\\
+
+\noindent
+\name{練習14}
+放物線$y=-2x^2+4x+1$を, どのように平行移動すると, 放物線\\$y=-2x^2-12x-13$に重なるか.
