@@ -1930,3 +1930,163 @@ $p=-2$のとき\hspace{1em}$y=(x+2)^2-5$
 \noindent
 \name{練習33}
 放物線$y=-x^2+x$を平行移動した放物線で, 頂点が直線$y=x+1$上にあり, 点$(1,\, 2)$を通るものの方程式を求めよ.
+
+\newpage
+\section{2次方程式}
+ここでは, 中学校で学習した2次方程式について理解を深め, 2次関数のグラフとの関係を学習しよう.\\
+\dotfill
+\subsection{2次方程式の解き方 (中学, 数学I)}
+中学校で学習したように, $a,\, b,\, c$を定数, $a\neqq 0$として, $ax^2+bx+c=0$の形で表される方程式を, $x$についての \daiji{2次方程式} という. 以下, 係数$a,\, b,\, c$は実数とする.
+
+まず, 因数分解による解き方を復習しよう. 実数$A,\, B$について
+$$AB=0\iff A=0\text{ または }B=0$$
+
+が成り立つので, 左辺を因数分解できれば, 2次方程式を解くことができる. 1.3.4で学習したたすき掛けも利用できる.\\
+
+\noindent
+\name{例14}
+\begin{enumerate}[(1)]
+\item $x^2-2x-15=0$の左辺を因数分解すると\hspace{1em}$(x+3)(x-5)=0$
+
+よって\hspace{1em}$x=-3,\, 5$
+\item $6x^2+x-2=0$の左辺を因数分解すると\hspace{1em}$(2x-1)(3x+2)=0$
+
+よって\hspace{1em}$x=\bunsuu{1}{2},\, -\bunsuu{2}{3}$
+\end{enumerate}
+
+\noindent
+\name{練習34}
+次の2次方程式を解け.
+\begin{edaenumerate}[(1)]
+\item $x^2+7x+12=0$
+\item $x^2-10x+25=0$
+\item $2x^2-7x+3=0$
+\item $6x^2-5x-6=0$
+\end{edaenumerate}
+
+\newpage
+左辺を簡単に因数分解できないときは, 中学校で学習した解の公式を用いる. ここでは, 3.2.3で学習した平方完成を用いて, \dotuline{実数の解が存在する条件}に注意しながら, 解の公式を導いてみよう. なお, 方程式における実数の解を, 単に \daiji{実数解} という.
+
+$ax^2+bx+c$を平方完成すると
+\begin{align*}
+ax^2+bx+c=0&\iff a\left(x+\bunsuu{b}{2a}\right)^2-\bunsuu{b^2-4ac}{4a}=0\\
+&\iff \left(x+\bunsuu{b}{2a}\right)^2=\bunsuu{b^2-4ac}{4a^2}\ \cdots\text{\ajMaru{1}}
+\end{align*}
+
+$x$が実数のとき, \ajMaru{1}の左辺は0以上である. また, $4a^2>0$であるから, \ajMaru{1}の右辺の符号は, $b^2-4ac$の符号と一致する.
+
+[1]\hspace{0.5em}$b^2-4ac<0$のとき
+
+\ajMaru{1}の右辺は負であるから, \ajMaru{1}を満たす実数$x$は存在しない.
+
+[2]\hspace{0.5em}$b^2-4ac\geqq 0$のとき
+
+\ajMaru{1}より\hspace{1em}$x+\bunsuu{b}{2a}=\pm\sqrt{\bunsuu{b^2-4ac}{4a^2}}=\pm\bunsuu{\sqrt{b^2-4ac}}{2|a|}$\rule[-1.6em]{0pt}{4em}
+
+$|a|$は$a$または$-a$であり, 右辺には$\pm$がついているから, $|a|$を$a$に置き換えてもよい.
+
+したがって\hspace{1em}$x=-\bunsuu{b}{2a}\pm\bunsuu{\sqrt{b^2-4ac}}{2a}=\bunsuu{-b\pm\sqrt{b^2-4ac}}{2a}$\rule[-1.6em]{0pt}{4em}
+
+以上をまとめると, 次のようになる.
+\begin{itembox}[l]{\name{2次方程式の解の公式}}
+2次方程式$ax^2+bx+c=0$は
+\begin{enumerate}[(1)]
+\item \daiji{$b^2-4ac\geqq 0$のとき}, 実数解をもち, その解は\hspace{1em}\daiji{$x=\bunsuu{-b\pm\sqrt{b^2-4ac}}{2a}$}\rule[-1.4em]{0pt}{3.6em}
+\item \daiji{$b^2-4ac<0$のとき}, 実数解をもたない.
+\end{enumerate}
+\end{itembox}
+
+このように, 解の公式で求められる$x$が実数となるのは, 根号の中の$b^2-4ac$が0以上のときだけであることに注意しよう.
+
+\newpage
+特に, $b=2b'$と表されるとき, $b^2-4ac=4(b'^2-ac)$であるから, 解の公式は次のようになる. $x$の係数が偶数のときは, この公式を用いると計算が簡単になる.
+\begin{itembox}[l]{\name{$x$の係数が$2b'$のときの解の公式}}
+2次方程式$ax^2+2b'x+c=0$は, \daiji{$b'^2-ac\geqq 0$のとき}, 実数解をもち, その解は
+$$\daiji{x=\bunsuu{-b'\pm\sqrt{b'^2-ac}}{a}}$$
+\end{itembox}
+
+\noindent
+\name{例15}
+\begin{enumerate}[(1)]
+\item $3x^2-5x+1=0$について\hspace{1em}$(-5)^2-4\cdot 3\cdot 1=13>0$
+
+よって\hspace{1em}$x=\bunsuu{-(-5)\pm\sqrt{13}}{2\cdot 3}=\bunsuu{5\pm\sqrt{13}}{6}$\rule[-1.3em]{0pt}{3.4em}
+\item $2x^2-6x+1=0$について, $b'=-3$であるから\hspace{1em}$(-3)^2-2\cdot 1=7>0$
+
+よって\hspace{1em}$x=\bunsuu{-(-3)\pm\sqrt{7}}{2}=\bunsuu{3\pm\sqrt{7}}{2}$\rule[-1.3em]{0pt}{3.4em}
+\item $x^2-2x+3=0$について, $b'=-1$であるから\hspace{1em}$(-1)^2-1\cdot 3=-2<0$
+
+よって, 実数解をもたない.
+\end{enumerate}
+
+\noindent
+\name{練習35}
+次の2次方程式を解け. ただし, 実数解をもたないときは, 「実数解をもたない」と答えよ.
+\begin{edaenumerate}[(1)]
+\item $x^2+5x+3=0$
+\item $2x^2-3x-1=0$
+\item $3x^2+4x-2=0$
+\item $x^2-6x+2=0$
+\item $2x^2+3x+2=0$
+\item $9x^2-12x+4=0$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題24}
+$a$を定数とする. $x$についての方程式$ax^2-(a+1)x+1=0$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+「2次方程式」とは書かれていないので, \daiji{$a=0$の場合と$a\neqq 0$の場合に分ける}.\\
+\name{解答}
+
+[1]\hspace{0.5em}$a=0$のとき
+
+方程式は$-x+1=0$となるから\hspace{1em}$x=1$
+
+[2]\hspace{0.5em}$a\neqq 0$のとき
+
+左辺を因数分解すると\hspace{1em}$(x-1)(ax-1)=0$
+
+よって\hspace{1em}$x=1,\, \bunsuu{1}{a}$
+
+[1], [2]より, $a=0$のとき$x=1$, $a\neqq 0$のとき$x=1,\, \bunsuu{1}{a}$\\
+
+$a\neqq 0$のとき, $ax=1$の両辺を$a$で割っていることに注意しよう. なお, $a=1$のとき, 2つの解1と$\bunsuu{1}{a}$は一致するから, 解は$x=1$だけである.\\
+
+\noindent
+\name{練習36}
+$a$を定数とする. $x$についての方程式$ax^2-(2a+1)x+2=0$を解け.
+
+\newpage
+\noindent
+\column
+
+\vspace{-1.8em}
+\section*{両辺に$4a$を掛けて解の公式を導く}
+\addcontentsline{toc}{subsection}{Column　両辺に$4a$を掛けて解の公式を導く}
+3.5.1では, $ax^2+bx+c$を平方完成して, 解の公式を導いた. この方法では, $x^2$の係数$a$でくくるため, 途中で分数が現れて, 計算が少し複雑になる.
+
+そこで, \dotuline{先に両辺に$4a$を掛けておく}という方法を紹介しよう. $a\neqq 0$より$4a\neqq 0$であるから, 両辺に$4a$を掛ける変形は同値変形であり
+\begin{align*}
+ax^2+bx+c=0&\iff 4a^2x^2+4abx+4ac=0\\
+&\iff (2ax)^2+2\cdot 2ax\cdot b+b^2=b^2-4ac\\
+&\iff \daiji{(2ax+b)^2=b^2-4ac}
+\end{align*}
+
+となる. したがって, $b^2-4ac<0$のとき, 実数解をもたない. また, $b^2-4ac\geqq 0$のとき
+\begin{align*}
+(2ax+b)^2=b^2-4ac&\iff 2ax+b=\pm\sqrt{b^2-4ac}\\
+&\iff 2ax=-b\pm\sqrt{b^2-4ac}\\
+&\iff x=\bunsuu{-b\pm\sqrt{b^2-4ac}}{2a}
+\end{align*}
+
+となり, 解の公式が得られる. この方法では, 最後に両辺を$2a$で割るまで分数が現れず, $\sqrt{4a^2}=2|a|$の絶対値について考える必要もない.
+
+では, なぜ$4a$を掛けるのだろうか. まず, $a$を掛けると, $a^2x^2=(ax)^2$となって, $x^2$の項が2乗の形になる. さらに, $4$を掛けると, $4a^2x^2=(2ax)^2$, $4abx=2\cdot 2ax\cdot b$となるので, $b$を2で割らなくても$(2ax+b)^2$の形を作ることができる.
+
+例えば, 例15の(1)の$3x^2-5x+1=0$では, 両辺に$4\cdot 3=12$を掛けると
+$$36x^2-60x+12=0\hspace{1em}\text{すなわち}\hspace{1em}(6x-5)^2=13$$
+
+となるから, $6x-5=\pm\sqrt{13}$より, $x=\bunsuu{5\pm\sqrt{13}}{6}$と求められる.
