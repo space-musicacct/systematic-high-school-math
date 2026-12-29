@@ -3245,3 +3245,355 @@ $f(x)=x^2-2x+a$, $g(x)=-x^2-2x+1$とする. 次の条件を満たすように, �
 \item $-1\leqq x_1\leqq 2,\ -1\leqq x_2\leqq 2$を満たすすべての$x_1,\, x_2$について\\$f(x_1)>g(x_2)$である.
 \item $-1\leqq x_1\leqq 2,\ -1\leqq x_2\leqq 2$を満たすある$x_1,\, x_2$について\\$f(x_1)>g(x_2)$である.
 \end{enumerate}
+
+\newpage
+\subsection{2次方程式の解の範囲 (数学I)}
+2次方程式の解が, ある値より大きい, ある範囲にあるなどの条件を考えよう. $f(x)=ax^2+bx+c$とすると, 2次方程式$f(x)=0$の実数解は, $y=f(x)$のグラフと$x$軸の共有点の$x$座標であるから, グラフの位置について調べればよい.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{ccc}
+\begin{picture}(6,4.6)(-3,-1.8)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{0.7}{-1}{-1.3}{2.7}}
+\dashline{0.15}(-1.3,0)(-1.3,2.6)
+\put(-1.3,2.6){\circle*{0.25}}
+\put(-1.3,-0.2){\makebox(0,0)[t]{$k$}}
+\put(-0.3541,0){\circle*{0.18}}
+\put(1.7541,0){\circle*{0.18}}
+\end{picture}
+&
+\begin{picture}(6,4.6)(-3,-1.8)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{-0.7}{-1}{-2.7}{1.3}}
+\dashline{0.15}(1.3,0)(1.3,2.6)
+\put(1.3,2.6){\circle*{0.25}}
+\put(1.3,-0.2){\makebox(0,0)[t]{$k$}}
+\put(-1.7541,0){\circle*{0.18}}
+\put(0.3541,0){\circle*{0.18}}
+\end{picture}
+&
+\begin{picture}(6,4.6)(-3,-1.8)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{0.2}{-1.2}{-1.8548}{2.2548}}
+\dashline{0.15}(-0.1,0)(-0.1,-1.119)
+\put(-0.1,-1.119){\circle*{0.25}}
+\put(-0.1,0.2){\makebox(0,0)[b]{$k$}}
+\put(-0.9547,0){\circle*{0.18}}
+\put(1.3547,0){\circle*{0.18}}
+\end{picture}
+\\
+{ともに$k$より大きい} & {ともに$k$より小さい} & {$k$より大きい解と小さい解}
+\end{tabular}
+\end{center}
+
+$a>0$のとき, 上の図のそれぞれの場合について, 次のことが成り立つ.
+\begin{itembox}[l]{\name{2次方程式の解と$k$の大小}}
+$a>0$とし, $f(x)=ax^2+bx+c$とする. 2次方程式$f(x)=0$の判別式を$D$とし, $y=f(x)$のグラフの軸を直線$x=p$とすると
+\begin{enumerate}[(1)]
+\item 異なる2つの実数解をもち, ともに$k$より大きい$\iff\daiji{\left\{
+\begin{array}{l}
+D>0\\
+p>k\\
+f(k)>0
+\end{array}
+\right.}$\rule[-2.8em]{0pt}{6.2em}
+\item 異なる2つの実数解をもち, ともに$k$より小さい$\iff\daiji{\left\{
+\begin{array}{l}
+D>0\\
+p<k\\
+f(k)>0
+\end{array}
+\right.}$\rule[-2.8em]{0pt}{6.2em}
+\item $k$より大きい解と$k$より小さい解をもつ$\iff$\daiji{$f(k)<0$}
+\end{enumerate}
+\end{itembox}
+
+すなわち, \daiji{判別式の符号}, \daiji{軸の位置}, \daiji{端における値の符号}の3つに注目すればよい.
+
+\newpage
+\noindent
+\name{証明}
+
+$f(x)=0$が異なる2つの実数解$\alpha,\, \beta\ (\alpha<\beta)$をもつとき, 3.4.2で学習したように, $f(x)=a(x-\alpha)(x-\beta)$, $p=\bunsuu{\alpha+\beta}{2}$と表される. \rule[-1.3em]{0pt}{3.2em}
+
+(1)\hspace{0.5em}$\alpha,\, \beta$がともに$k$より大きいとき, $D>0$, $p=\bunsuu{\alpha+\beta}{2}>k$である. また, \mbox{$k-\alpha<0$}, $k-\beta<0$, $a>0$より, $f(k)=a(k-\alpha)(k-\beta)>0$である.
+
+逆に, $D>0,\ p>k,\ f(k)>0$とする. $\alpha<\beta$より$\beta>p$であり, $p>k$であるから, $\beta>k$である. また, $f(k)=a(k-\alpha)(k-\beta)>0$, $a>0$, $k-\beta<0$より, $k-\alpha<0$, すなわち, $\alpha>k$である.
+
+(2)も, 同様に示される.
+
+(3)\hspace{0.5em}$\alpha<k<\beta$のとき, $k-\alpha>0,\ k-\beta<0$, $a>0$より, $f(k)<0$である.
+
+逆に, $f(k)<0$とする. グラフは下に凸で, 頂点の$y$座標$-\bunsuu{D}{4a}$は$f(x)$の最小値であるから, $-\bunsuu{D}{4a}\leqq f(k)<0$より, $D>0$である. さらに, $a>0$, \mbox{$f(k)=a(k-\alpha)(k-\beta)<0$}より, $\alpha<k<\beta$である.\qed\\
+
+(3)では, $f(k)<0$であれば, \dotuline{$D>0$は自動的に成り立つ}ので, 判別式を調べる必要はない. また, どちらの解が$k$に近いかはわからないので, 軸の位置についての条件も必要ない.
+
+一方, (1)では, 次の図のように, 3つの条件のうち1つでも欠けると, 正しくない場合が含まれてしまう.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{ccc}
+\begin{picture}(6,4.6)(-3,-1.8)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{0.8}{0.5}{-0.7275}{2.3275}}
+\dashline{0.15}(-0.7,0)(-0.7,2.525)
+\put(-0.7,2.525){\circle*{0.25}}
+\put(-0.7,-0.2){\makebox(0,0)[t]{$k$}}
+\end{picture}
+&
+\begin{picture}(6,4.6)(-3,-1.8)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{-0.7}{-1}{-2.7}{1.3}}
+\dashline{0.15}(1.3,0)(1.3,2.6)
+\put(1.3,2.6){\circle*{0.25}}
+\put(1.3,-0.2){\makebox(0,0)[t]{$k$}}
+\put(-1.7541,0){\circle*{0.18}}
+\put(0.3541,0){\circle*{0.18}}
+\end{picture}
+&
+\begin{picture}(6,4.6)(-3,-1.8)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{0.6}{-1.2}{-1.4548}{2.6548}}
+\dashline{0.15}(0,0)(0,-0.876)
+\put(0,-0.876){\circle*{0.25}}
+\put(0,0.2){\makebox(0,0)[b]{$k$}}
+\put(-0.5547,0){\circle*{0.18}}
+\put(1.7547,0){\circle*{0.18}}
+\end{picture}
+\\
+{$D>0$でない} & {$p>k$でない} & {$f(k)>0$でない}
+\end{tabular}
+\end{center}
+
+\newpage
+\begin{boxnote}
+\name{例題44}
+2次方程式$x^2-2mx+m+6=0$が次の条件を満たすように, 定数$m$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item 異なる2つの実数解をもち, それらがともに1より大きい.
+\item 1より大きい解と1より小さい解をもつ.
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+(1)は, \daiji{判別式, 軸, $f(1)$の符号}を調べる. (2)は, \daiji{$f(1)<0$}だけでよい.\\
+\name{解答}
+
+$f(x)=x^2-2mx+m+6$とおくと, $y=f(x)$のグラフは下に凸の放物線で, 軸は直線$x=m$である. $f(x)=0$の判別式を$D$とする.
+\begin{enumerate}[(1)]
+\item 求める条件は, $D>0$, $m>1$, $f(1)>0$がすべて成り立つことである.
+
+ここで\hspace{1em}$\bunsuu{D}{4}=m^2-(m+6)=(m+2)(m-3)$\rule[-1.3em]{0pt}{3.2em}
+
+$D>0$であるから\hspace{1em}$m<-2,\ 3<m\ \cdots$\ajMaru{1}
+
+軸の位置について\hspace{1em}$m>1\ \cdots$\ajMaru{2}
+
+$f(1)=7-m$であるから, $f(1)>0$より\hspace{1em}$m<7\ \cdots$\ajMaru{3}
+
+\ajMaru{1}, \ajMaru{2}, \ajMaru{3}の共通範囲を求めて\hspace{1em}$3<m<7$
+\item 求める条件は$f(1)<0$であるから, $7-m<0$より\hspace{1em}$m>7$
+\end{enumerate}
+
+\noindent
+\name{練習58}
+2次方程式$x^2-2mx+2m+3=0$が次の条件を満たすように, 定数$m$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item 異なる2つの正の解をもつ.
+\item 異なる2つの負の解をもつ.
+\item 正の解と負の解をもつ.
+\end{enumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題45}
+2次方程式$x^2-2mx+m+2=0$が, $0<x<4$の範囲に異なる2つの実数解をもつように, 定数$m$の値の範囲を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+範囲の両端があるので, \daiji{$f(0)$と$f(4)$の両方の符号}を調べる. 軸も$0<x<4$の範囲になければならない.\\
+\name{解答}
+
+$f(x)=x^2-2mx+m+2$とおくと, $y=f(x)$のグラフは下に凸の放物線で, 軸は直線$x=m$である. $f(x)=0$の判別式を$D$とすると, 求める条件は, 次の図から, $D>0$, $0<m<4$, $f(0)>0$, $f(4)>0$がすべて成り立つことである.
+\begin{center}
+\unitlength=6mm
+\begin{picture}(6,4)(-3,-1.2)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{0}{-1}{-2}{2}}
+\dashline{0.15}(-1.7,0)(-1.7,1.601)
+\put(-1.7,1.601){\circle*{0.25}}
+\put(-1.7,-0.2){\makebox(0,0)[t]{$0$}}
+\dashline{0.15}(1.6,0)(1.6,1.304)
+\put(1.6,1.304){\circle*{0.25}}
+\put(1.6,-0.2){\makebox(0,0)[t]{$4$}}
+\put(-1.0541,0){\circle*{0.18}}
+\put(1.0541,0){\circle*{0.18}}
+\end{picture}
+\end{center}
+
+ここで\hspace{1em}$\bunsuu{D}{4}=m^2-(m+2)=(m+1)(m-2)$
+
+$D>0$であるから\hspace{1em}$m<-1,\ 2<m\ \cdots$\ajMaru{1}
+
+軸の位置について\hspace{1em}$0<m<4\ \cdots$\ajMaru{2}
+
+$f(0)=m+2$であるから, $f(0)>0$より\hspace{1em}$m>-2\ \cdots$\ajMaru{3}
+
+$f(4)=18-7m$であるから, $f(4)>0$より\hspace{1em}$m<\bunsuu{18}{7}\ \cdots$\ajMaru{4}\rule[-1.3em]{0pt}{3.2em}
+
+\ajMaru{1}, \ajMaru{2}, \ajMaru{3}, \ajMaru{4}の共通範囲を求めて\hspace{1em}$2<m<\bunsuu{18}{7}$\\
+
+\noindent
+\name{練習59}
+2次方程式$x^2-2mx+4=0$が, $1<x<5$の範囲に異なる2つの実数解をもつように, 定数$m$の値の範囲を定めよ.
+
+\newpage
+\begin{boxnote}
+\name{例題46}
+2次方程式$x^2-mx+m-2=0$が, $-1<x<0$の範囲と$1<x<2$の範囲に1つずつ実数解をもつように, 定数$m$の値の範囲を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+グラフをかくと, \daiji{範囲の端における値の符号だけ}で条件を表せることがわかる.\\
+\name{解答}
+
+$f(x)=x^2-mx+m-2$とおくと, $y=f(x)$のグラフは下に凸の放物線であるから, 求める条件は, 次の図から, $f(-1)>0$, $f(0)<0$, $f(1)<0$, $f(2)>0$がすべて成り立つことである.
+\begin{center}
+\unitlength=6mm
+\begin{picture}(6,4)(-3,-1.2)
+\put(-3,0){\vector(1,0){6}}
+{\thicklines\houbutsusen{0.9}{0.1}{-1.3}{-1.9817}{2.1817}}
+\dashline{0.15}(-1.6,0)(-1.6,1.301)
+\put(-1.6,1.301){\circle*{0.25}}
+\put(-1.6,-0.2){\makebox(0,0)[t]{$-1$}}
+\dashline{0.15}(-0.6,0)(-0.6,-0.859)
+\put(-0.6,-0.859){\circle*{0.25}}
+\put(-0.6,0.2){\makebox(0,0)[b]{$0$}}
+\dashline{0.15}(0.8,0)(0.8,-0.859)
+\put(0.8,-0.859){\circle*{0.25}}
+\put(0.8,0.2){\makebox(0,0)[b]{$1$}}
+\dashline{0.15}(1.8,0)(1.8,1.301)
+\put(1.8,1.301){\circle*{0.25}}
+\put(1.8,-0.2){\makebox(0,0)[t]{$2$}}
+\put(-1.1019,0){\circle*{0.18}}
+\put(1.3019,0){\circle*{0.18}}
+\end{picture}
+\end{center}
+
+$f(-1)=2m-1$であるから, $f(-1)>0$より\hspace{1em}$m>\bunsuu{1}{2}\ \cdots$\ajMaru{1}\rule[-1.3em]{0pt}{3.2em}
+
+$f(0)=m-2$であるから, $f(0)<0$より\hspace{1em}$m<2\ \cdots$\ajMaru{2}
+
+$f(1)=-1$であるから, $f(1)<0$は常に成り立つ.
+
+$f(2)=2-m$であるから, $f(2)>0$より\hspace{1em}$m<2\ \cdots$\ajMaru{3}
+
+\ajMaru{1}, \ajMaru{2}, \ajMaru{3}の共通範囲を求めて\hspace{1em}$\bunsuu{1}{2}<m<2$\\
+
+\noindent
+\name{練習60}
+2次方程式$x^2-2mx+3m-2=0$が, $0<x<1$の範囲と$1<x<3$の範囲に1つずつ実数解をもつように, 定数$m$の値の範囲を定めよ.
+
+\newpage
+最後に, ある範囲に\dotuline{少なくとも1つ}の実数解をもつ条件を考えよう. $f(x)$を2次関数とし, $p\leqq x\leqq q$における$f(x)$の最大値を$M$, 最小値を$m$とする. $y=f(x)$のグラフは切れ目なくつながっているから, $f(x)$は$m$から$M$までのすべての値をとる (次のColumnも参照). したがって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{ある範囲に少なくとも1つの実数解をもつ条件}}
+方程式$f(x)=0$が$p\leqq x\leqq q$の範囲に少なくとも1つの実数解をもつための必要十分条件は
+$$\daiji{m\leqq 0\leqq M}$$
+\end{itembox}
+
+\begin{boxnote}
+\name{例題47}
+2次方程式$x^2-2ax+a+2=0$が, $0\leqq x\leqq 2$の範囲に少なくとも1つの実数解をもつように, 定数$a$の値の範囲を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$0\leqq x\leqq 2$における \daiji{$(\text{最小値})\leqq 0\leqq(\text{最大値})$} が条件である.\\
+\name{解答}
+
+$f(x)=x^2-2ax+a+2$とおき, $0\leqq x\leqq 2$における最大値を$M$, 最小値を$m$とすると, 求める条件は, $m\leqq 0$かつ$M\geqq 0$である.
+
+例題42で調べたように, $m>0$となるのは$-2<a<2$のときであるから, $m\leqq 0$となるのは$a\leqq -2,\ 2\leqq a$のときである.
+
+また, グラフは下に凸であるから, $M$は$f(0),\, f(2)$のうち小さくない方であり, $f(0)=a+2$, $f(2)=-3a+6$である.
+
+$a\geqq -2$のとき$f(0)\geqq 0$, $a\leqq 2$のとき$f(2)\geqq 0$であるから, $M\geqq 0$は常に成り立つ.
+
+よって\hspace{1em}$a\leqq -2,\ 2\leqq a$\\
+
+例題47の答えは, 例題42の答え$-2<a<2$を除いた範囲になっている. これは, 「すべての$x$について$f(x)>0$」の否定が「ある$x$について$f(x)\leqq 0$」であり, この例題では$M\geqq 0$が常に成り立つからである.\\
+
+\noindent
+\name{練習61}
+2次方程式$x^2-2ax+4=0$が, $1\leqq x\leqq 3$の範囲に少なくとも1つの実数解をもつように, 定数$a$の値の範囲を定めよ.
+
+\newpage
+\noindent
+\column
+
+\vspace{-1.8em}
+\section*{中間値の定理 (数学I 発展, 数学I\hspace{-1.2pt}I\hspace{-1.2pt}I)}
+\addcontentsline{toc}{subsection}{Column　中間値の定理 (数学I 発展, 数学I\hspace{-1.2pt}I\hspace{-1.2pt}I)}
+
+3.6.4では, 「$y=f(x)$のグラフは切れ目なくつながっているから, $f(x)$は$m$から$M$までのすべての値をとる」と述べた. この根拠となるのが, 微分積分編で学習する, 次の定理である.
+\begin{itembox}[l]{\name{中間値の定理}}
+関数$f(x)$が$a\leqq x\leqq b$で \daiji{連続} であり, $f(a)\neqq f(b)$ならば\\
+\centerline{$f(a)$と$f(b)$の間の任意の実数$k$に対して\hspace{1em}$f(c)=k,\ a<c<b$}\\
+を満たす実数$c$が\dotuline{少なくとも1つ存在する.}
+\end{itembox}
+
+関数が \daiji{連続} であるとは, 直感的には, グラフが切れ目なくつながっていることである. 2次関数のように, 多項式で表される関数は, 実数全体で連続である.
+\begin{center}
+\unitlength=8mm
+\begin{tabular}{c@{\hspace{2em}}c}
+\begin{picture}(7,5)(-1.2,-0.9)
+\put(-0.4,0){\vector(1,0){6}}
+\put(0,-0.4){\vector(0,1){4.4}}
+\put(5.5,-0.15){\makebox(0,0)[t]{$x$}}
+\put(-0.15,3.9){\makebox(0,0)[r]{$y$}}
+\put(-0.1,-0.1){\makebox(0,0)[rt]{O}}
+{\thicklines\path(0.9,0.7)(0.967,0.82)(1.033,0.94)(1.1,1.058)(1.167,1.173)(1.233,1.285)(1.3,1.393)(1.367,1.495)(1.433,1.592)(1.5,1.683)(1.567,1.767)(1.633,1.843)(1.7,1.912)(1.767,1.973)(1.833,2.026)(1.9,2.07)(1.967,2.106)(2.033,2.133)(2.1,2.152)(2.167,2.163)(2.233,2.167)(2.3,2.163)(2.367,2.152)(2.433,2.135)(2.5,2.113)(2.567,2.085)(2.633,2.053)(2.7,2.018)(2.767,1.98)(2.833,1.94)(2.9,1.9)(2.967,1.86)(3.033,1.82)(3.1,1.782)(3.167,1.747)(3.233,1.715)(3.3,1.687)(3.367,1.665)(3.433,1.648)(3.5,1.637)(3.567,1.633)(3.633,1.637)(3.7,1.648)(3.767,1.667)(3.833,1.694)(3.9,1.73)(3.967,1.774)(4.033,1.827)(4.1,1.888)(4.167,1.957)(4.233,2.033)(4.3,2.117)(4.367,2.208)(4.433,2.305)(4.5,2.407)(4.567,2.515)(4.633,2.627)(4.7,2.742)(4.767,2.86)(4.833,2.98)(4.9,3.1)}
+\path(0,1.9)(5.4,1.9)
+\put(-0.1,1.9){\makebox(0,0)[r]{$k$}}
+\dashline{0.12}(0.9,0)(0.9,0.7)(0,0.7)
+\dashline{0.12}(4.9,0)(4.9,3.1)(0,3.1)
+\put(-0.1,0.7){\makebox(0,0)[r]{$f(a)$}}
+\put(-0.1,3.1){\makebox(0,0)[r]{$f(b)$}}
+\put(0.9,-0.15){\makebox(0,0)[t]{$a$}}
+\put(4.9,-0.15){\makebox(0,0)[t]{$b$}}
+\put(0.9,0.7){\circle*{0.18}}
+\put(4.9,3.1){\circle*{0.18}}
+\dashline{0.12}(1.688,0)(1.688,1.9)
+\put(1.688,1.9){\circle*{0.18}}
+\dashline{0.12}(2.9,0)(2.9,1.9)
+\put(2.9,1.9){\circle*{0.18}}
+\dashline{0.12}(4.112,0)(4.112,1.9)
+\put(4.112,1.9){\circle*{0.18}}
+\put(2.9,-0.15){\makebox(0,0)[t]{$c$}}
+\end{picture}
+&
+\begin{picture}(5.4,5)(-2.7,-2.6)
+\put(-2.5,0){\vector(1,0){5}}
+\put(0,-2){\vector(0,1){4.2}}
+\put(2.4,-0.15){\makebox(0,0)[t]{$x$}}
+\put(-0.15,2.1){\makebox(0,0)[r]{$y$}}
+\put(-0.1,-0.1){\makebox(0,0)[rt]{O}}
+{\thicklines\path(0,1.2)(2.3,1.2)
+\path(-2.3,-1.2)(-0.09,-1.2)}
+\put(0,1.2){\circle*{0.18}}
+\put(0,-1.2){\circle{0.18}}
+\put(-0.15,1.2){\makebox(0,0)[r]{$1$}}
+\put(0.15,-1.2){\makebox(0,0)[l]{$-1$}}
+\end{picture}
+\\
+連続な関数 & 連続でない関数
+\end{tabular}
+\end{center}
+
+連続でない関数では, この定理は成り立つとは限らない. 例えば, 上の右の図の関数は, $x=-1$のとき$-1$, $x=1$のとき1という値をとるが, その間の0という値はとらない.
+
+中間値の定理で, 特に$k=0$とすると, \daiji{$f(a)$と$f(b)$の符号が異なるとき, 方程式$f(x)=0$は, $a<x<b$の範囲に少なくとも1つの実数解をもつ} ことがわかる.
+
+例えば, $f(x)=x^3-3x+1$とすると
+$$f(-2)=-1,\hspace{1em}f(-1)=3,\hspace{1em}f(0)=1,\hspace{1em}f(1)=-1,\hspace{1em}f(2)=3$$
+であるから, 3次方程式$x^3-3x+1=0$は, $-2<x<-1,\ 0<x<1,\ 1<x<2$の範囲に, それぞれ少なくとも1つの実数解をもつ. 
+
+このように, \dotuline{方程式を解かなくても, 解が存在することを示せる}のが, この定理のよさである.
