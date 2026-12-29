@@ -3807,3 +3807,259 @@ $x<0$のとき\hspace{1em}$y=x^2+4x+3=(x+2)^2-1$
 \noindent
 \name{練習64}
 関数$y=|x^2-2x-3|\ (0\leqq x\leqq 4)$の最大値, 最小値を求めよ. また, そのときの$x$の値を求めよ.
+
+\newpage
+\subsection{絶対値を含む方程式・不等式 (数学I)}
+絶対値を含む2次方程式や2次不等式も, 1.6.2で学習したように, 場合を分けて絶対値の記号をはずせば解くことができる.
+
+\begin{boxnote}
+\name{例題51}
+方程式$|x^2-4|=3x$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+$x^2-4$の符号によって場合を分ける. 得られた$x$の値が, \daiji{場合分けの条件を満たすかどうか}を必ず確認する.\\
+\name{解答}
+
+[1]\hspace{0.5em}$x^2-4\geqq 0$, すなわち, $x\leqq -2,\ 2\leqq x$のとき
+
+方程式は$x^2-4=3x$となるから, $x^2-3x-4=0$より\hspace{1em}$(x+1)(x-4)=0$
+
+これを解くと\hspace{1em}$x=-1,\, 4$\hspace{2em}$x\leqq -2,\ 2\leqq x$を満たすのは\hspace{1em}$x=4$
+
+[2]\hspace{0.5em}$x^2-4<0$, すなわち, $-2<x<2$のとき
+
+方程式は$-(x^2-4)=3x$となるから, $x^2+3x-4=0$より\hspace{1em}$(x+4)(x-1)=0$
+
+これを解くと\hspace{1em}$x=-4,\, 1$\hspace{2em}$-2<x<2$を満たすのは\hspace{1em}$x=1$
+
+[1], [2]より\hspace{1em}$x=1,\, 4$
+
+\newpage
+例題51は, $|x^2-4|\geqq 0$であることに注目すると, 次のように解くこともできる.\\
+
+\noindent
+\name{別解}
+
+$|A|=B$が成り立つことは, $B\geqq 0$であり, かつ, $A=B\lor A=-B$が成り立つことと同値である. したがって, 2.3.2で学習した分配法則により
+$$|A|=B\iff\left\{
+\begin{array}{l}
+B\geqq 0\\
+A=B\lor A=-B
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+B\geqq 0\\
+A=B
+\end{array}
+\right.\ \lor\ \left\{
+\begin{array}{l}
+B\geqq 0\\
+A=-B
+\end{array}
+\right.$$
+
+が成り立つ. これを用いると
+\begin{align*}
+|x^2-4|=3x&\iff \left\{
+\begin{array}{l}
+3x\geqq 0\\
+x^2-4=3x
+\end{array}
+\right.\ \lor\ \left\{
+\begin{array}{l}
+3x\geqq 0\\
+x^2-4=-3x
+\end{array}
+\right.\\[0.4em]
+&\iff \left\{
+\begin{array}{l}
+x\geqq 0\\
+(x+1)(x-4)=0
+\end{array}
+\right.\ \lor\ \left\{
+\begin{array}{l}
+x\geqq 0\\
+(x+4)(x-1)=0
+\end{array}
+\right.\\[0.4em]
+&\iff \left\{
+\begin{array}{l}
+x\geqq 0\\
+x=-1\lor x=4
+\end{array}
+\right.\ \lor\ \left\{
+\begin{array}{l}
+x\geqq 0\\
+x=-4\lor x=1
+\end{array}
+\right.\\[0.4em]
+&\iff x=4\lor x=1
+\end{align*}
+
+よって\hspace{1em}$x=1,\, 4$\\
+
+この方法では, $x^2-4$の符号を調べる必要はなく, \daiji{右辺が0以上}であることを確かめるだけでよい.\\
+
+\noindent
+\name{練習65}
+次の方程式を解け.
+\begin{edaenumerate}<3>[(1)]
+\item $|x^2-2x-3|=x+1$
+\item $x^2-3|x|+2=0$
+\item $x^2-1=2|x-1|$
+\end{edaenumerate}
+
+\newpage
+次に, 不等式について考えよう. 不等式$f(x)>g(x)$の解は, $y=f(x)$のグラフが$y=g(x)$のグラフより\dotuline{上側}にあるような$x$の値の範囲である. 絶対値を含む不等式は, グラフを利用すると, 見通しよく解くことができる.
+
+\begin{boxnote}
+\name{例題52}
+不等式$|x^2-4x+3|>x-1$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+$y=|x^2-4x+3|$と$y=x-1$のグラフをかいて, \daiji{共有点の$x$座標とグラフの上下関係}を調べる.\\
+\name{解答}
+
+$y=|x^2-4x+3|$と$y=x-1$のグラフの共有点の$x$座標を求める.
+
+$x\leqq 1,\ 3\leqq x$のとき, $x^2-4x+3=x-1$より, $x^2-5x+4=0$となるから\hspace{1em}$x=1,\, 4$
+
+これらは, ともに$x\leqq 1,\ 3\leqq x$を満たす.
+
+$1<x<3$のとき, $-(x^2-4x+3)=x-1$より, $x^2-3x+2=0$となるから\hspace{1em}$x=1,\, 2$
+
+$1<x<3$を満たすのは\hspace{1em}$x=2$
+
+よって, 2つのグラフは次の図のようになる.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-1.4,6.6)(-1.3,5)
+{\thicklines\houbutsusen{1}{2}{-1}{-0.3}{1}
+\houbutsusen{-1}{2}{1}{1}{3}
+\houbutsusen{1}{2}{-1}{3}{4.3}}
+\path(-0.1,-1.1)(5.2,4.2)
+\dashline{0.15}(2,0)(2,1)
+\dashline{0.15}(4,0)(4,3)
+\Put{(1.2,-0.1)}[s]{$1$}
+\Put{(2,-0.1)}[s]{$2$}
+\Put{(4,-0.1)}[s]{$4$}
+\Put{(5.2,4)}[e]{$y=x-1$}
+\Put{(4.3,4.35)}[n]{$y=|x^2-4x+3|$}
+\Kuromaru[3pt]{(1,0)}
+\Kuromaru[3pt]{(2,1)}
+\Kuromaru[3pt]{(4,3)}
+\end{zahyou}
+\end{center}
+
+求める解は, $y=|x^2-4x+3|$のグラフが$y=x-1$のグラフより上側にあるような$x$の値の範囲であるから\hspace{1em}$x<1,\ 1<x<2,\ 4<x$\\
+
+$x=1$のとき, 両辺はともに0で等しいから, $x=1$は解に含まれないことに注意しよう.\\
+
+\noindent
+\name{練習66}
+次の不等式を解け.
+\begin{edaenumerate}<3>[(1)]
+\item $|x^2-4|<3x$
+\item $|x^2-2x-3|\geqq x+1$
+\item $x^2-1>2|x-1|$
+\end{edaenumerate}
+
+\newpage
+方程式$f(x)=g(x)$の異なる実数解の個数は, $y=f(x)$と$y=g(x)$のグラフの共有点の個数と一致する. 特に, 方程式$f(x)=k$ ($k$は定数)の場合は, $y=f(x)$のグラフと, \dotuline{$x$軸に平行な直線$y=k$}の共有点を調べればよい.
+
+\begin{boxnote}
+\name{例題53}
+$k$を定数とする. 方程式$|x^2-4x+3|=k$の異なる実数解の個数を調べよ.
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{直線$y=k$を上下に動かして}, $y=|x^2-4x+3|$のグラフとの共有点の個数を調べる.\\
+\name{解答}
+
+求める個数は, $y=|x^2-4x+3|$のグラフと直線$y=k$の共有点の個数と一致する. 例題48の(2)より, グラフは次の図のようになる.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-1.4,5.8)(-0.9,4.2)
+{\thicklines\houbutsusen{1}{2}{-1}{-0.15}{1}
+\houbutsusen{-1}{2}{1}{1}{3}
+\houbutsusen{1}{2}{-1}{3}{4.15}}
+\path(-1.1,0.55)(5.1,0.55)
+\dashline{0.15}(2,1)(0,1)
+\Put{(1,-0.1)}[s]{$1$}
+\Put{(3,-0.1)}[s]{$3$}
+\Put{(-0.15,1.15)}[w]{$1$}
+\Put{(-0.15,2.9)}[w]{$3$}
+\Put{(5.1,0.6)}[e]{$y=k$}
+\end{zahyou}
+\end{center}
+
+よって, 異なる実数解の個数は
+
+$k<0$のとき0個, $k=0$のとき2個, $0<k<1$のとき4個,
+
+$k=1$のとき3個, $k>1$のとき2個\\
+
+\noindent
+\name{練習67}
+$k$を定数とする. 次の方程式の異なる実数解の個数を調べよ.
+\begin{edaenumerate}[(1)]
+\item $x^2-4|x|+3=k$
+\item $x|x-2|=k$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題54}
+$k$を定数とする. $y=|x^2-4x+3|$のグラフと直線$y=x+k$の共有点の個数を調べよ.
+\end{boxnote}
+\noindent
+\name{Point}
+直線$y=x+k$は, 傾きが1で, $k$の値によって平行に動く. \daiji{グラフに接するとき}と, \daiji{グラフの折れ曲がる点を通るとき}を境にして, 共有点の個数が変わる.\\
+\name{解答}
+
+共有点の個数が変わるのは, 次の図の\ajMaru{1}, \ajMaru{2}, \ajMaru{3}の場合である.
+\begin{center}
+\unitlength=8mm
+\begin{zahyou}(-1.4,8)(-1.4,4.8)
+{\thicklines\houbutsusen{1}{2}{-1}{-0.2}{1}
+\houbutsusen{-1}{2}{1}{1}{3}
+\houbutsusen{1}{2}{-1}{3}{4.2}}
+\path(-0.35,-1.1)(4.95,4.2)
+\path(-0.1,-1.1)(5.2,4.2)
+\path(1.9,-1.1)(7.2,4.2)
+\Put{(1.3,-0.1)}[s]{$1$}
+\Put{(3.25,-0.1)}[s]{$3$}
+\Put{(4.9,4.2)}[n]{\ajMaru{1}}
+\Put{(5.2,4.1)}[e]{\ajMaru{2}}
+\Put{(7.2,4.1)}[e]{\ajMaru{3}}
+\Kuromaru[3pt]{(1.5,0.75)}
+\Kuromaru[3pt]{(1,0)}
+\Kuromaru[3pt]{(3,0)}
+\end{zahyou}
+\end{center}
+
+\ajMaru{1}\hspace{0.5em}直線が, $y=-(x^2-4x+3)$のグラフの$1<x<3$の部分に接するとき
+
+$-(x^2-4x+3)=x+k$を整理すると\hspace{1em}$x^2-3x+k+3=0$
+
+この2次方程式の判別式を$D$とすると, $D=9-4(k+3)=-4k-3$であるから, $D=0$より\hspace{1em}$k=-\bunsuu{3}{4}$
+
+このとき, 重解は$x=\bunsuu{3}{2}$であり, 確かに$1<x<3$を満たす.\rule[-1.3em]{0pt}{3.2em}
+
+\ajMaru{2}\hspace{0.5em}直線が点$(1,\, 0)$を通るとき, $0=1+k$より\hspace{1em}$k=-1$
+
+\ajMaru{3}\hspace{0.5em}直線が点$(3,\, 0)$を通るとき, $0=3+k$より\hspace{1em}$k=-3$
+
+よって, 共有点の個数は
+
+$k<-3$のとき0個, $k=-3$のとき1個, $-3<k<-1$のとき2個,
+
+$k=-1$のとき3個, $-1<k<-\bunsuu{3}{4}$のとき4個,\rule[-1.3em]{0pt}{3.2em}
+
+$k=-\bunsuu{3}{4}$のとき3個, $k>-\bunsuu{3}{4}$のとき2個\\
+
+\noindent
+\name{練習68}
+$k$を定数とする. $y=|x^2-4|$のグラフと直線$y=2x+k$の共有点の個数を調べよ.
