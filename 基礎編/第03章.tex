@@ -2493,7 +2493,7 @@ $m$を定数とする. 放物線$y=x^2-3x$と直線$y=x+m$の共有点の個数�
 \end{boxnote}
 \noindent
 \name{Point}
-$y$軸に平行な直線は接線ではないから, 傾きを$m$とおくことができる. \daiji{接する$\iff D=0$}を利用する.\\
+$y$軸に平行な直線は接線ではないから, 傾きを$m$とおくことができる. このとき, \daiji{接する$\iff D=0$}を利用する.\\
 \name{解答}
 
 $y$軸に平行な直線は, 放物線$y=x^2$に接しないから, 求める直線の傾きを$m$とおくと, 点$(1,\, -3)$を通ることから, その方程式は
@@ -2516,3 +2516,293 @@ $m=6$のとき\hspace{1em}$y=6(x-1)-3$\hspace{1em}すなわち\hspace{1em}$y=6x-
 \noindent
 \name{練習45}
 点$(0,\, -3)$を通り, 放物線$y=x^2+1$に接する直線の方程式を求めよ.
+
+\newpage
+\section{2次不等式}
+ここでは, 2次関数のグラフを利用して, 2次不等式を解く方法を学習しよう.\\
+\dotfill
+\subsection{2次不等式 (数学I)}
+不等式のすべての項を左辺に移項して整理したとき, $ax^2+bx+c>0$や\mbox{$ax^2+bx+c\leqq 0$}のように, 左辺が$x$の2次式になる不等式を, $x$についての \daiji{2次不等式} という. ただし, $a,\, b,\, c$は定数で, $a\neqq 0$とする.
+
+2次不等式は, 2次関数のグラフを利用して解くことができる.\\
+
+\noindent
+\name{例18}
+
+2次不等式$x^2-2x-3>0$, $x^2-2x-3<0$を解く.
+
+$x^2-2x-3=0$を解くと, $(x+1)(x-3)=0$より\hspace{1em}$x=-1,\, 3$
+
+よって, $y=x^2-2x-3$のグラフは, 次の図のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-3.4,5.6)(-4.6,3.6)
+{\thicklines\houbutsusen{1}{1}{-4}{-1.65}{3.65}}
+\Put{(-1.4,-0.1)}[s]{$-1$}
+\Put{(3.3,-0.1)}[s]{$3$}
+\Put{(-2.6,1.6)}[c]{$y>0$}
+\Put{(4.7,1.6)}[c]{$y>0$}
+\Put{(1.1,-1.6)}[c]{$y<0$}
+\Kuromaru[3pt]{(-1,0)}
+\Kuromaru[3pt]{(3,0)}
+\end{zahyou}
+\end{center}
+
+$x^2-2x-3>0$の解は, グラフが$x$軸より\dotuline{上側}にあるような$x$の値の範囲であるから
+$$x<-1,\ 3<x$$
+
+$x^2-2x-3<0$の解は, グラフが$x$軸より\dotuline{下側}にあるような$x$の値の範囲であるから
+$$-1<x<3$$
+
+なお, $x^2-2x-3\geqq 0$の解は, $x$軸との共有点も含むから, $x\leqq -1,\ 3\leqq x$である.
+
+\newpage
+一般に, $\alpha<\beta$のとき, $y=(x-\alpha)(x-\beta)$のグラフは, 下に凸の放物線で, $x$軸と2点$(\alpha,\, 0),\ (\beta,\, 0)$で交わるから, 次のことが成り立つ.
+\begin{itembox}[l]{\name{2次不等式の解}}
+$\alpha<\beta$のとき
+\begin{enumerate}[(1)]
+\item $(x-\alpha)(x-\beta)>0\iff$\daiji{$x<\alpha,\ \beta<x$}
+\item $(x-\alpha)(x-\beta)<0\iff$\daiji{$\alpha<x<\beta$}
+\end{enumerate}
+\end{itembox}
+
+$x^2$の係数が負のときは, \daiji{両辺に$-1$を掛けて}, $x^2$の係数を正にしてから解くとよい. このとき, \dotuline{不等号の向きが変わる}ことに注意しよう.
+
+\begin{boxnote}
+\name{例題32}
+次の2次不等式を解け.
+\begin{edaenumerate}[(1)]
+\item $x^2-x-6<0$
+\item $2x^2+5x-3\geqq 0$
+\item $x^2-2x-1>0$
+\item $-x^2+4x-1\geqq 0$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{左辺$=0$とした2次方程式}を, 因数分解や解の公式で解いて, グラフと$x$軸の共有点を求める.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 左辺を因数分解すると\hspace{1em}$(x+2)(x-3)<0$
+
+よって\hspace{1em}$-2<x<3$
+\item 左辺を因数分解すると\hspace{1em}$(x+3)(2x-1)\geqq 0$
+
+よって\hspace{1em}$x\leqq -3,\ \bunsuu{1}{2}\leqq x$\rule[-1.3em]{0pt}{3.2em}
+\item $x^2-2x-1=0$を解くと\hspace{1em}$x=1\pm\sqrt{2}$
+
+よって\hspace{1em}$x<1-\sqrt{2},\ 1+\sqrt{2}<x$
+\item 両辺に$-1$を掛けると\hspace{1em}$x^2-4x+1\leqq 0$
+
+$x^2-4x+1=0$を解くと\hspace{1em}$x=2\pm\sqrt{3}$
+
+よって\hspace{1em}$2-\sqrt{3}\leqq x\leqq 2+\sqrt{3}$
+\end{enumerate}
+
+\newpage
+\noindent
+\name{練習46}
+次の2次不等式を解け.
+\begin{edaenumerate}[(1)]
+\item $x^2-7x+10>0$
+\item $x^2+3x-4\leqq 0$
+\item $3x^2-5x-2<0$
+\item $x^2-4x\geqq 0$
+\item $x^2-3x+1<0$
+\item $-2x^2+x+3<0$\\
+\end{edaenumerate}
+
+次に, グラフが$x$軸と異なる2点で交わらない場合を考えよう. この場合も, グラフと$x$軸の位置関係をみればよい.\\
+
+\noindent
+\name{例19}
+\begin{enumerate}[(1)]
+\item $x^2-4x+4=(x-2)^2$であるから, $y=x^2-4x+4$のグラフは, $x$軸と点$(2,\, 0)$で接する. したがって, $x=2$のとき$y=0$, それ以外のとき$y>0$である. よって
+
+$x^2-4x+4>0$の解は\hspace{1em}2以外のすべての実数
+
+$x^2-4x+4\geqq 0$の解は\hspace{1em}すべての実数
+
+$x^2-4x+4<0$の解はない.
+
+$x^2-4x+4\leqq 0$の解は\hspace{1em}$x=2$
+\item $x^2-2x+3=(x-1)^2+2$であるから, $y=x^2-2x+3$のグラフは, $x$軸より上側にある. したがって, 常に$y>0$である. よって
+
+$x^2-2x+3>0$, $x^2-2x+3\geqq 0$の解は\hspace{1em}すべての実数
+
+$x^2-2x+3<0$, $x^2-2x+3\leqq 0$の解はない.
+\end{enumerate}
+
+\newpage
+以上のことをまとめると, 次の表のようになる. ただし, $a>0$とし, $D$は2次方程式$ax^2+bx+c=0$の判別式とする.
+\begin{center}
+\small
+\unitlength=5mm
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c||c|c|c|}\hline
+$D$の符号 & $D>0$ & $D=0$ & $D<0$\\ \hline
+\raisebox{8mm}{グラフ} &
+\begin{picture}(5.6,4)(-2.8,-1.6)
+\put(-2.8,0){\vector(1,0){5.6}}
+\put(2.7,-0.2){\makebox(0,0)[t]{$x$}}
+{\thicklines\houbutsusen{0.9}{0}{-1}{-1.9}{1.9}}
+\put(-1.054,0){\circle*{0.25}}
+\put(1.054,0){\circle*{0.25}}
+\put(-1.4,-0.2){\makebox(0,0)[t]{$\alpha$}}
+\put(1.4,-0.2){\makebox(0,0)[t]{$\beta$}}
+\end{picture}
+&
+\begin{picture}(5.6,4)(-2.8,-1.6)
+\put(-2.8,0){\vector(1,0){5.6}}
+\put(2.7,-0.2){\makebox(0,0)[t]{$x$}}
+{\thicklines\houbutsusen{0.9}{0}{0}{-1.6}{1.6}}
+\put(0,0){\circle*{0.25}}
+\put(0,-0.25){\makebox(0,0)[t]{$\alpha$}}
+\end{picture}
+&
+\begin{picture}(5.6,4)(-2.8,-1.6)
+\put(-2.8,0){\vector(1,0){5.6}}
+\put(2.7,-0.2){\makebox(0,0)[t]{$x$}}
+{\thicklines\houbutsusen{0.9}{0}{0.7}{-1.33}{1.33}}
+\end{picture}
+\\ \hline
+$ax^2+bx+c>0$の解 & $x<\alpha,\ \beta<x$ & $\alpha$以外のすべての実数 & すべての実数\\ \hline
+$ax^2+bx+c\geqq 0$の解 & $x\leqq\alpha,\ \beta\leqq x$ & すべての実数 & すべての実数\\ \hline
+$ax^2+bx+c<0$の解 & $\alpha<x<\beta$ & ない & ない\\ \hline
+$ax^2+bx+c\leqq 0$の解 & $\alpha\leqq x\leqq\beta$ & $x=\alpha$ & ない\\ \hline
+\end{tabular}
+\end{center}
+
+この表は, 丸暗記するのではなく, \dotuline{グラフをかいて判断できる}ようにしておこう.
+
+\begin{boxnote}
+\name{例題33}
+次の2次不等式を解け.
+\begin{edaenumerate}[(1)]
+\item $x^2-6x+9>0$
+\item $4x^2-4x+1\leqq 0$
+\item $2x^2-4x+3>0$
+\item $-x^2+3x-4\geqq 0$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+左辺を因数分解できないときは, \daiji{平方完成するか, 判別式の符号を調べる}.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 左辺を変形すると\hspace{1em}$(x-3)^2>0$
+
+よって, 解は\hspace{1em}3以外のすべての実数
+\item 左辺を変形すると\hspace{1em}$(2x-1)^2\leqq 0$\hspace{2em}よって\hspace{1em}$x=\bunsuu{1}{2}$\rule[-1.3em]{0pt}{3.2em}
+\item 左辺を変形すると\hspace{1em}$2(x-1)^2+1>0$
+
+よって, 解は\hspace{1em}すべての実数
+\item 両辺に$-1$を掛けると\hspace{1em}$x^2-3x+4\leqq 0$
+
+$x^2-3x+4=0$の判別式を$D$とすると, $D=(-3)^2-4\cdot 1\cdot 4=-7<0$であるから, 常に$x^2-3x+4>0$である.
+
+よって, 解はない.
+\end{enumerate}
+
+\newpage
+\noindent
+\name{練習47}
+次の2次不等式を解け.
+\begin{edaenumerate}[(1)]
+\item $x^2+8x+16\geqq 0$
+\item $9x^2-6x+1>0$
+\item $x^2-10x+25<0$
+\item $2x^2-4x+5>0$
+\item $x^2+x+1\leqq 0$
+\item $-x^2+4x-4\geqq 0$
+\end{edaenumerate}
+
+\begin{boxnote}
+\name{例題34}
+2次不等式$ax^2+bx+6>0$の解が$-2<x<3$であるように, 定数$a,\, b$の値を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$y=ax^2+bx+6$のグラフが, \daiji{$-2<x<3$の範囲だけで$x$軸より上側}にあると考える.\\
+\name{解答}
+
+$y=ax^2+bx+6$のグラフが, $-2<x<3$の範囲だけで$x$軸より上側にあるから, グラフは上に凸の放物線で, $x$軸と2点$(-2,\, 0),\ (3,\, 0)$で交わる. すなわち
+$$a<0\ \cdots\text{\ajMaru{1}},\hspace{1em}ax^2+bx+6=a(x+2)(x-3)$$
+
+右辺を展開すると, $ax^2+bx+6=ax^2-ax-6a$となるから, 両辺の係数を比べると\hspace{1em}$b=-a,\ 6=-6a$
+
+これを解くと\hspace{1em}$a=-1,\ b=1$\hspace{2em}これは\ajMaru{1}を満たす.\\
+
+\noindent
+\name{練習48}
+2次不等式$ax^2+bx-3\geqq 0$の解が$x\leqq -\bunsuu{1}{2},\ 3\leqq x$であるように, 定数$a,\, b$の値を定めよ.
+
+\newpage
+2次不等式を利用すると, 判別式が文字の2次式で表される問題も解くことができる.
+
+\begin{boxnote}
+\name{例題35}
+2次方程式$x^2+mx+m+8=0$が実数解をもたないように, 定数$m$の値の範囲を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+実数解をもたないための条件$D<0$は, \daiji{$m$についての2次不等式}になる.\\
+\name{解答}
+
+判別式を$D$とすると
+$$D=m^2-4\cdot 1\cdot(m+8)=m^2-4m-32=(m+4)(m-8)$$
+
+実数解をもたないための条件は$D<0$であるから\hspace{1em}$(m+4)(m-8)<0$
+
+よって\hspace{1em}$-4<m<8$\\
+
+\noindent
+\name{練習49}
+次の条件を満たすように, 定数$m$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item 2次方程式$x^2-2mx+3m+4=0$が実数解をもつ.
+\item 放物線$y=x^2+mx+9$が$x$軸と異なる2点で交わる.
+\end{enumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題36}
+$a$を定数とする. $x$についての2次不等式$x^2-(a+2)x+2a<0$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+左辺を因数分解すると$(x-2)(x-a)$となる. \daiji{2と$a$の大小}によって場合を分ける.\\
+\name{解答}
+
+左辺を因数分解すると\hspace{1em}$(x-2)(x-a)<0$
+
+[1]\hspace{0.5em}$a<2$のとき\hspace{1em}$a<x<2$
+
+[2]\hspace{0.5em}$a=2$のとき
+
+不等式は$(x-2)^2<0$となるから, 解はない.
+
+[3]\hspace{0.5em}$a>2$のとき\hspace{1em}$2<x<a$
+
+よって\hspace{1em}$a<2$のとき$a<x<2$, $a=2$のとき解はない, $a>2$のとき$2<x<a$\\
+
+\noindent
+\name{練習50}
+$a$を定数とする. $x$についての2次不等式$x^2-(a-1)x-a\leqq 0$を解け.
+
+\subsection*{補足}
+1.6.1で学習した, 絶対値を含む不等式の解は, 2次不等式を利用して確かめることもできる.
+
+3.3.3で示したように, $A\geqq 0,\ B\geqq 0$のとき, $B\leqq A\iff B^2\leqq A^2$が成り立つ. この両辺の否定を考えると, $A<B\iff A^2<B^2$も成り立つ.
+
+$c>0$のとき, $|x|\geqq 0$, $|x|^2=x^2$であるから
+\begin{align*}
+|x|<c&\iff |x|^2<c^2\iff x^2<c^2\\
+&\iff (x+c)(x-c)<0\iff \daiji{-c<x<c}\\[0.4em]
+|x|>c&\iff |x|^2>c^2\iff x^2>c^2\\
+&\iff (x+c)(x-c)>0\iff \daiji{x<-c,\ c<x}
+\end{align*}
+
+となり, 1.6.1で学習した結果と一致する.
