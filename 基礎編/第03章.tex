@@ -1022,3 +1022,195 @@ $x$軸に関する対称移動は, 2回続けて行うともとに戻るから, 
 \noindent
 \name{練習17}
 放物線$C$を, $x$軸方向に$-2$, $y$軸方向に1だけ平行移動し, さらに原点に関して対称移動すると, 放物線$y=x^2-6x+5$に移る. $C$の方程式を求めよ.
+
+\newpage
+\section{2次関数の最大・最小}
+ここでは, 2次関数のグラフを利用して, 2次関数の最大値・最小値を求める方法を学習しよう.\\
+\dotfill
+\subsection{2次関数の最大・最小 (数学I)}
+2次関数$y=a(x-p)^2+q$の最大値, 最小値について考えよう. グラフは, 次の図のようになる.
+\begin{center}
+\unitlength=7mm
+\begin{tabular}{c@{\hspace{3em}}c}
+\begin{zahyou}(-1,4.4)(-0.8,4.2)
+{\thicklines\houbutsusen{1}{2}{1}{0.35}{3.65}}
+\dashline{0.15}(2,0)(2,1)(0,1)
+\Put{(2,-0.15)}[s]{$p$}
+\Put{(-0.1,1)}[w]{$q$}
+\Put{(2,1.65)}[n]{最小}
+\Kuromaru[3pt]{(2,1)}
+\end{zahyou}
+&
+\begin{zahyou}(-1,4.4)(-0.8,4.2)
+{\thicklines\houbutsusen{-1}{2}{3}{0.15}{3.85}}
+\dashline{0.15}(2,0)(2,3)(0,3)
+\Put{(2,-0.15)}[s]{$p$}
+\Put{(-0.1,3)}[w]{$q$}
+\Put{(2,3.2)}[n]{最大}
+\Kuromaru[3pt]{(2,3)}
+\end{zahyou}
+\\
+$a>0$ (下に凸) & $a<0$ (上に凸)
+\end{tabular}
+\end{center}
+
+$a>0$のとき, すべての実数$x$に対して$a(x-p)^2\geqq 0$であるから, $y\geqq q$が成り立つ. また, $x=p$のとき$y=q$となる. したがって, 3.1で学習した最小値の定義から, $q$は最小値である. 一方, $x$の値を$p$から離していくと, $y$の値はいくらでも大きくなるから, 最大値はない.
+
+$a<0$のときも同様に考えると, 次のことが成り立つ.
+\begin{itembox}[l]{\name{2次関数の最大値と最小値}}
+2次関数$y=a(x-p)^2+q$は
+\begin{enumerate}[(1)]
+\item $a>0$のとき, \daiji{$x=p$で最小値$q$をとり}, 最大値はない.
+\item $a<0$のとき, \daiji{$x=p$で最大値$q$をとり}, 最小値はない.
+\end{enumerate}
+\end{itembox}
+
+\newpage
+\noindent
+\name{例10}
+\begin{enumerate}[(1)]
+\item $y=x^2-6x+4$について, $x^2-6x+4=(x-3)^2-5$であるから, $x=3$で最小値$-5$をとり, 最大値はない.
+\item $y=-2x^2+8x-3$について, $-2x^2+8x-3=-2(x-2)^2+5$であるから, $x=2$で最大値5をとり, 最小値はない.
+\end{enumerate}
+
+\noindent
+\name{練習18}
+次の2次関数の最大値, 最小値があれば, それらを求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2+4x-1$
+\item $y=-x^2+2x+5$
+\item $y=2x^2-6x+1$
+\item $y=-\bunsuu{1}{2}x^2-3x$\\
+\end{edaenumerate}
+
+次に, 定義域が限られている場合を考えよう. 3.2.1で学習したように, 放物線では, 頂点を境にして増加と減少が入れ替わる. そのため, 頂点が\dotuline{定義域に含まれるかどうか}を, グラフをかいて確かめることが大切である.
+
+\newpage
+\begin{boxnote}
+\name{例題11}
+次の関数の最大値, 最小値を求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2-4x+1\ (0\leqq x\leqq 3)$
+\item $y=-x^2+2x+1\ (2\leqq x\leqq 3)$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+平方完成してグラフをかき, \daiji{頂点と定義域の端}における$y$の値を調べる.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x^2-4x+1=(x-2)^2-3$であり, $x=0$のとき$y=1$, $x=3$のとき$y=-2$であるから, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-1.8,5.2)(-3.6,2.4)
+\houbutsutensen[4]{1}{2}{-3}{-0.2}{0}
+\houbutsutensen[24]{1}{2}{-3}{3}{4.2}
+{\thicklines\houbutsusen{1}{2}{-3}{0}{3}}
+\dashline{0.18}(2,0)(2,-3)(0,-3)
+\dashline{0.18}(3,0)(3,-2)(0,-2)
+\Put{(2,0.1)}[n]{$2$}
+\Put{(3,0.1)}[n]{$3$}
+\Put{(-0.15,0.9)}[w]{$1$}
+\Put{(-0.1,-2)}[w]{$-2$}
+\Put{(-0.1,-3)}[w]{$-3$}
+\Kuromaru[3pt]{(0,1)}
+\Kuromaru[3pt]{(3,-2)}
+\Kuromaru[3pt]{(2,-3)}
+\end{zahyou}
+\end{center}
+
+よって, $x=0$で最大値1, $x=2$で最小値$-3$をとる.
+\item $-x^2+2x+1=-(x-1)^2+2$であり, $x=2$のとき$y=1$, $x=3$のとき$y=-2$であるから, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-1.8,4.6)(-3,3)
+\houbutsutensen[16]{-1}{1}{2}{0}{2}
+\houbutsutensen[4]{-1}{1}{2}{3}{3.2}
+{\thicklines\houbutsusen{-1}{1}{2}{2}{3}}
+\dashline{0.18}(2,0)(2,1)(0,1)
+\dashline{0.18}(3,0)(3,-2)(0,-2)
+\Put{(2,-0.1)}[s]{$2$}
+\Put{(3,0.1)}[n]{$3$}
+\Put{(-0.1,1)}[w]{$1$}
+\Put{(-0.1,-2)}[w]{$-2$}
+\Kuromaru[3pt]{(2,1)}
+\Kuromaru[3pt]{(3,-2)}
+\end{zahyou}
+\end{center}
+
+よって, $x=2$で最大値1, $x=3$で最小値$-2$をとる.
+\end{enumerate}
+
+\newpage
+例題11の(1)では, 頂点が定義域に含まれるので, 頂点で最小となる. 一方, (2)では, 頂点が定義域に含まれないので, 頂点における値2は最大値ではない.
+
+また, (1)の最大値は, 定義域の両端のうち, 軸から遠い方の端$x=0$でとっている. $y=a(x-p)^2+q$において, $(x-p)^2=|x-p|^2$であり, $|x-p|$は数直線上の$x$と$p$の距離を表すから, 一般に, 次のことがいえる.
+\begin{itembox}[l]{\name{軸からの距離と$y$の値}}
+\begin{enumerate}[(1)]
+\item 下に凸の放物線では, \daiji{軸から遠い点ほど}, $y$の値は大きい.
+\item 上に凸の放物線では, \daiji{軸から遠い点ほど}, $y$の値は小さい.
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{例11}
+
+関数$y=x^2-4x+2\ (1\leqq x<4)$について, $x^2-4x+2=(x-2)^2-2$であり, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-1.8,5.4)(-2.8,3)
+\houbutsutensen[20]{1}{2}{-2}{0}{1}
+\houbutsutensen[4]{1}{2}{-2}{4}{4.15}
+{\thicklines\houbutsusen{1}{2}{-2}{1}{4}}
+\dashline{0.18}(1,0)(1,-1)(0,-1)
+\dashline{0.18}(2,0)(2,-2)(0,-2)
+\dashline{0.18}(4,0)(4,2)(0,2)
+\Put{(1,0.1)}[n]{$1$}
+\Put{(2,0.1)}[n]{$2$}
+\Put{(4,-0.1)}[s]{$4$}
+\Put{(-0.1,2)}[w]{$2$}
+\Put{(-0.1,-1)}[w]{$-1$}
+\Put{(-0.1,-2)}[w]{$-2$}
+\Kuromaru[3pt]{(1,-1)}
+\Kuromaru[3pt]{(2,-2)}
+\Siromaru[3pt]{(4,2)}
+\end{zahyou}
+\end{center}
+
+よって, $x=2$で最小値$-2$をとる. 軸から遠い方の端$x=4$は定義域に含まれないので, 最大値はない.
+
+\newpage
+\noindent
+\name{練習19}
+次の関数の最大値, 最小値があれば, それらを求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2+2x-2\ (-2\leqq x\leqq 1)$
+\item $y=-2x^2+4x+1\ (-1\leqq x\leqq 2)$
+\item $y=x^2-6x+7\ (0\leqq x\leqq 2)$
+\item $y=-x^2-4x\ (-3\leqq x<0)$
+\end{edaenumerate}
+
+\begin{boxnote}
+\name{例題12}
+関数$y=-x^2+6x+c\ (1\leqq x\leqq 4)$の最小値が$-2$であるように, 定数$c$の値を定めよ. また, このときの最大値を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+グラフは上に凸であるから, 定義域の両端のうち, \daiji{軸から遠い方の端}で最小となる.\\
+\name{解答}
+
+$-x^2+6x+c=-(x-3)^2+c+9$であるから, グラフは上に凸の放物線で, 軸は直線$x=3$である.
+
+$1\leqq x\leqq 4$の範囲で, 軸から最も遠いのは$x=1$であるから, $x=1$で最小となる.
+
+$x=1$のとき$y=-1^2+6\cdot 1+c=c+5$であるから, 最小値が$-2$となるための条件は
+$$c+5=-2\hspace{1em}\text{すなわち}\hspace{1em}c=-7$$
+
+また, $x=3$は定義域に含まれるから, $x=3$で最大となり, 最大値は$-7+9=2$である.
+
+よって\hspace{1em}$c=-7$, 最大値は2 ($x=3$のとき)\\
+
+\noindent
+\name{練習20}
+関数$y=2x^2-4x+c\ (0\leqq x\leqq 3)$の最大値が4であるように, 定数$c$の値を定めよ. また, このときの最小値を求めよ.
