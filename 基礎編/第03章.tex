@@ -3597,3 +3597,213 @@ $$f(-2)=-1,\hspace{1em}f(-1)=3,\hspace{1em}f(0)=1,\hspace{1em}f(1)=-1,\hspace{1e
 であるから, 3次方程式$x^3-3x+1=0$は, $-2<x<-1,\ 0<x<1,\ 1<x<2$の範囲に, それぞれ少なくとも1つの実数解をもつ. 
 
 このように, \dotuline{方程式を解かなくても, 解が存在することを示せる}のが, この定理のよさである.
+
+\newpage
+\section{絶対値を含む関数・方程式・不等式}
+ここでは, 絶対値を含む関数のグラフと, それを利用した方程式・不等式の解き方を学習しよう.\\
+\dotfill
+\subsection{絶対値を含む関数のグラフ (数学I)}
+1.6.2で学習したように, 絶対値は, \dotuline{記号の中の式の符号}によって場合を分けると, 絶対値の記号をはずすことができる.
+$$|A|=\left\{
+\begin{array}{ll}
+A & (A\geqq 0)\\
+-A & (A<0)
+\end{array}
+\right.$$
+
+絶対値を含む関数のグラフも, このように場合を分けてかくことができる.\\
+
+\noindent
+\name{例20}
+
+関数$y=|x-3|$について
+
+$x-3\geqq 0$, すなわち, $x\geqq 3$のとき\hspace{1em}$y=x-3$
+
+$x-3<0$, すなわち, $x<3$のとき\hspace{1em}$y=-(x-3)=-x+3$
+
+よって, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-1.6,6.6)(-1.6,4.2)
+\dashline{0.2}(3,0)(1.8,-1.2)
+{\thicklines\Drawline{(-0.7,3.7)(3,0)(6.2,3.2)}}
+\Put{(3.1,-0.1)}[s]{$3$}
+\Put{(-0.15,2.8)}[w]{$3$}
+\end{zahyou}
+\end{center}
+
+例20のグラフは, 直線$y=x-3$の$x$軸より下側の部分を, $x$軸に関して対称移動したものになっている.
+
+\newpage
+一般に, $f(x)\geqq 0$のとき$|f(x)|=f(x)$, $f(x)<0$のとき$|f(x)|=-f(x)$である. 3.2.4で学習したように, $y=-f(x)$のグラフは, $y=f(x)$のグラフを$x$軸に関して対称移動したものであるから, 次のことが成り立つ.
+\begin{itembox}[l]{\name{$y=|f(x)|$のグラフ}}
+$y=|f(x)|$のグラフは, $y=f(x)$のグラフの \daiji{$x$軸より下側の部分を, $x$軸に関して対称移動} したものである. $x$軸より上側の部分と$x$軸上の点は, そのままである.
+\end{itembox}
+
+このように, 図形の一部分を, 直線に関して対称移動することを, その直線で \daiji{折り返す} ということがある.
+
+\begin{boxnote}
+\name{例題48}
+次の関数のグラフをかけ.
+\begin{edaenumerate}[(1)]
+\item $y=|x^2-4|$
+\item $y=|x^2-4x+3|$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+絶対値の記号をはずした関数のグラフをかいて, \daiji{$x$軸より下側の部分を折り返す}.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $y=x^2-4$のグラフは, $x$軸と2点$(-2,\, 0),\ (2,\, 0)$で交わり, 頂点は点$(0,\, -4)$である.
+
+$x$軸より下側の部分を折り返して, グラフは下の図(1)の実線部分のようになる.
+\item $x^2-4x+3=(x-1)(x-3)=(x-2)^2-1$であるから, $y=x^2-4x+3$のグラフは, $x$軸と2点$(1,\, 0),\ (3,\, 0)$で交わり, 頂点は点$(2,\, -1)$である.
+
+$x$軸より下側の部分を折り返して, グラフは下の図(2)の実線部分のようになる.
+\end{enumerate}
+\begin{center}
+\unitlength=5.5mm
+\begin{tabular}{c@{\hspace{3em}}c}
+\begin{zahyou}(-4,4)(-4.8,5)
+\houbutsutensen{1}{0}{-4}{-2}{2}
+{\thicklines\houbutsusen{1}{0}{-4}{-2.9}{-2}
+\houbutsusen{-1}{0}{4}{-2}{2}
+\houbutsusen{1}{0}{-4}{2}{2.9}}
+\Put{(-2.6,-0.1)}[s]{$-2$}
+\Put{(2.35,-0.1)}[s]{$2$}
+\Put{(0.1,4.4)}[e]{$4$}
+\Put{(0.1,-4.4)}[e]{$-4$}
+\end{zahyou}
+&
+\begin{zahyou}(-1.4,5.4)(-1.6,4.2)
+\houbutsutensen[20]{1}{2}{-1}{1}{3}
+{\thicklines\houbutsusen{1}{2}{-1}{-0.2}{1}
+\houbutsusen{-1}{2}{1}{1}{3}
+\houbutsusen{1}{2}{-1}{3}{4.2}}
+\dashline{0.15}(2,0)(2,1)(0,1)
+\Put{(0.85,-0.1)}[s]{$1$}
+\Put{(2,-0.1)}[s]{$2$}
+\Put{(3.2,-0.1)}[s]{$3$}
+\Put{(-0.1,1)}[w]{$1$}
+\Put{(-0.2,2.8)}[w]{$3$}
+\end{zahyou}
+\\
+(1) & (2)
+\end{tabular}
+\end{center}
+
+\newpage
+\noindent
+\name{練習62}
+次の関数のグラフをかけ.
+\begin{edaenumerate}<3>[(1)]
+\item $y=|2x+4|$
+\item $y=|x^2-2x-3|$
+\item $y=|x^2-4x+5|$\\
+\end{edaenumerate}
+
+絶対値の記号が式の一部分だけについているときや, 2つ以上あるときは, 折り返す方法をそのまま用いることはできない. このときは, 例20のように, 場合を分けて考える.
+
+\begin{boxnote}
+\name{例題49}
+次の関数のグラフをかけ.
+\begin{edaenumerate}[(1)]
+\item $y=|x+1|+|x-2|$
+\item $y=x^2-4|x|+3$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{絶対値の記号の中の式の符号が変わる$x$の値}を境にして, 場合を分ける.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x<-1$のとき\hspace{1em}$y=-(x+1)-(x-2)=-2x+1$
+
+$-1\leqq x<2$のとき\hspace{1em}$y=(x+1)-(x-2)=3$
+
+$x\geqq 2$のとき\hspace{1em}$y=(x+1)+(x-2)=2x-1$
+
+よって, グラフは次の図のようになる.
+\begin{center}
+\unitlength=5mm
+\begin{zahyou}(-3.6,4.6)(-1,6)
+{\thicklines\Drawline{(-2.2,5.4)(-1,3)(2,3)(3.2,5.4)}}
+\dashline{0.2}(-1,0)(-1,3)
+\dashline{0.2}(2,0)(2,3)
+\Put{(-1.45,-0.1)}[s]{$-1$}
+\Put{(2,-0.1)}[s]{$2$}
+\Put{(0.1,3.5)}[e]{$3$}
+\end{zahyou}
+\end{center}
+\item $x\geqq 0$のとき\hspace{1em}$y=x^2-4x+3=(x-2)^2-1$
+
+$x<0$のとき\hspace{1em}$y=x^2+4x+3=(x+2)^2-1$
+
+よって, グラフは次の図のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-5,5)(-1.8,4.2)
+{\thicklines\houbutsusen{1}{2}{-1}{0}{4.2}
+\houbutsusen{1}{-2}{-1}{-4.2}{0}}
+\dashline{0.15}(2,0)(2,-1)(-2,-1)(-2,0)
+\Put{(2,0.1)}[n]{$2$}
+\Put{(-2,0.1)}[n]{$-2$}
+\Put{(0.15,3.2)}[e]{$3$}
+\Put{(0.1,-1.35)}[e]{$-1$}
+\end{zahyou}
+\end{center}
+\end{enumerate}
+
+\newpage
+例題49の(2)のグラフは, $y$軸に関して対称である. これは, $x$を$-x$に置き換えても, $|-x|=|x|$より, 式が変わらないからである. 例題48の(2)の$y=|x^2-4x+3|$と式は似ているが, グラフは異なることに注意しよう.
+
+一般に, $y=f(|x|)$のグラフは, $y=f(x)$のグラフの\dotuline{$x\geqq 0$の部分}と, それを\dotuline{$y$軸に関して対称移動}したものを合わせたものである.\\
+
+\noindent
+\name{練習63}
+次の関数のグラフをかけ.
+\begin{edaenumerate}<3>[(1)]
+\item $y=|x|+|x-2|$
+\item $y=x^2-2|x|$
+\item $y=x|x-2|$
+\end{edaenumerate}
+
+\begin{boxnote}
+\name{例題50}
+関数$y=x^2-4|x|+3\ (-1\leqq x\leqq 3)$の最大値, 最小値を求めよ. また, そのときの$x$の値を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{グラフをかいて}判断する. 頂点や定義域の端のほかに, 場合分けの境目にも注意する.\\
+\name{解答}
+
+例題49の(2)より, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{zahyou}(-3,5)(-1.8,4)
+\houbutsutensen[12]{1}{-2}{-1}{-2}{-1}
+\houbutsutensen[16]{1}{2}{-1}{3}{4.1}
+{\thicklines\houbutsusen{1}{-2}{-1}{-1}{0}
+\houbutsusen{1}{2}{-1}{0}{3}}
+\dashline{0.15}(2,0)(2,-1)(0,-1)
+\Put{(-1.5,0.1)}[n]{$-1$}
+\Put{(2,0.1)}[n]{$2$}
+\Put{(3.2,-0.1)}[s]{$3$}
+\Put{(0.15,3.2)}[e]{$3$}
+\Put{(-0.1,-1)}[w]{$-1$}
+\Kuromaru[3pt]{(-1,0)}
+\Kuromaru[3pt]{(0,3)}
+\Kuromaru[3pt]{(2,-1)}
+\Kuromaru[3pt]{(3,0)}
+\end{zahyou}
+\end{center}
+
+よって, $x=0$で最大値3, $x=2$で最小値$-1$をとる.\\
+
+\noindent
+\name{練習64}
+関数$y=|x^2-2x-3|\ (0\leqq x\leqq 4)$の最大値, 最小値を求めよ. また, そのときの$x$の値を求めよ.
