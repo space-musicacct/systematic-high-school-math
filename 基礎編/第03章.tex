@@ -3033,3 +3033,215 @@ $D_2\geqq 0$を解くと\hspace{1em}$m\leqq 1,\ 8\leqq m\ \cdots$\ajMaru{2}
 \item 少なくとも一方が実数解をもつ.
 \item どちらか一方だけが実数解をもつ.
 \end{enumerate}
+
+\newpage
+\subsection{「すべて」「ある」と2次不等式 (数学I)}
+ここでは, 2.4で学習した「すべて」と「ある」の考え方を用いて, 不等式が成り立つ条件を調べよう.
+
+3.6.1で学習したように, $a\neqq 0$のとき, 2次不等式$ax^2+bx+c>0$の解がすべての実数となるのは, $y=ax^2+bx+c$のグラフが下に凸で, $x$軸より上側にあるときである. したがって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{すべての実数で成り立つ2次不等式}}
+$a\neqq 0$とし, 2次方程式$ax^2+bx+c=0$の判別式を$D$とすると
+\begin{enumerate}[(1)]
+\item $\forall x\in\mathbb{R},\ ax^2+bx+c>0\iff\daiji{\left\{
+\begin{array}{l}
+a>0\\
+D<0
+\end{array}
+\right.}$\rule[-2em]{0pt}{4.6em}
+\item $\forall x\in\mathbb{R},\ ax^2+bx+c<0\iff\daiji{\left\{
+\begin{array}{l}
+a<0\\
+D<0
+\end{array}
+\right.}$\rule[-2em]{0pt}{4.6em}
+\end{enumerate}
+\end{itembox}
+
+$\geqq 0$, $\leqq 0$の場合は, グラフが$x$軸に接してもよいから, $D<0$を$D\leqq 0$に置き換えればよい.
+
+「すべての実数$x$について$ax^2+bx+c>0$である」ことを, 「\daiji{常に}\mbox{$ax^2+bx+c>0$}である」ということもある.
+
+\newpage
+\begin{boxnote}
+\name{例題40}
+すべての実数$x$について, 不等式$ax^2-4x+a+3>0$が成り立つように, 定数$a$の値の範囲を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+「2次不等式」とは書かれていないので, \daiji{$a=0$の場合を分けて考える}.\\
+\name{解答}
+
+[1]\hspace{0.5em}$a=0$のとき
+
+不等式は$-4x+3>0$となる. $x=1$のとき, これは成り立たないから, 適さない.
+
+[2]\hspace{0.5em}$a\neqq 0$のとき
+
+$ax^2-4x+a+3=0$の判別式を$D$とすると, 求める条件は\hspace{1em}$\left\{
+\begin{array}{l}
+a>0\\
+D<0
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}
+
+ここで
+$$\bunsuu{D}{4}=(-2)^2-a(a+3)=-(a^2+3a-4)=-(a+4)(a-1)$$
+
+$D<0$より, $(a+4)(a-1)>0$となるから\hspace{1em}$a<-4,\ 1<a$
+
+これと$a>0$の共通範囲を求めて\hspace{1em}$a>1$
+
+[1], [2]より\hspace{1em}$a>1$\\
+
+\noindent
+\name{練習54}
+次の条件を満たすように, 定数$m$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item すべての実数$x$について, 不等式$x^2+2mx+m+6\geqq 0$が成り立つ.
+\item すべての実数$x$について, 不等式$mx^2-2mx-3<0$が成り立つ.
+\end{enumerate}
+
+\newpage
+次に, 定義域が限られている場合を考えよう. この場合は, 判別式だけでは判断できないので, \dotuline{最大値や最小値}に注目する.
+
+関数$f(x)$の定義域を$D$とする (ここでの$D$は, 判別式ではない). 例えば, $f(x)$が最小値$m$をもつとき, 「すべての$x\in D$について$f(x)>0$」は, 「$m>0$」と言い換えることができる. 一般に, 次のことが成り立つ.
+\begin{itembox}[l]{\name{「すべて」「ある」と最大値・最小値}}
+関数$f(x)$が, 定義域$D$で最大値$M$と最小値$m$をもつとする.
+\begin{enumerate}[(1)]
+\item $\forall x\in D,\ f(x)>0\iff\daiji{m>0}$
+\item $\exists x\in D,\ f(x)>0\iff\daiji{M>0}$
+\item $\forall x\in D,\ f(x)<0\iff\daiji{M<0}$
+\item $\exists x\in D,\ f(x)<0\iff\daiji{m<0}$
+\end{enumerate}
+\end{itembox}
+
+$\geqq 0$, $\leqq 0$の場合も同様である.\\
+
+\noindent
+\name{証明}
+
+(1), (2)を示す. 3.1で学習した最大値, 最小値の定義から, すべての$x\in D$について$m\leqq f(x)\leqq M$であり, $f(\alpha)=m,\ f(\beta)=M$となる$\alpha,\, \beta\in D$が存在する.
+
+(1)\hspace{0.5em}すべての$x\in D$について$f(x)>0$ならば, 特に$f(\alpha)>0$であるから, $m>0$である. 逆に, $m>0$ならば, すべての$x\in D$について$f(x)\geqq m>0$である.
+
+(2)\hspace{0.5em}ある$x\in D$について$f(x)>0$ならば, $M\geqq f(x)>0$である. 逆に, $M>0$ならば, $f(\beta)=M>0$であるから, $x=\beta$が$f(x)>0$を満たす.
+
+(3), (4)も同様に示される.\qed
+
+\newpage
+\begin{boxnote}
+\name{例題41}
+$f(x)=x^2-4x+a$とする. 次の条件を満たすように, 定数$a$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item $0\leqq x\leqq 3$を満たすすべての$x$について, $f(x)>0$である.
+\item $0\leqq x\leqq 3$を満たすある$x$について, $f(x)>0$である.
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+(1)は \daiji{最小値$>0$}, (2)は \daiji{最大値$>0$} と言い換える.\\
+\name{解答}
+
+$f(x)=(x-2)^2+a-4$であるから, $0\leqq x\leqq 3$において, $f(x)$は
+
+$x=2$で最小値$a-4$, $x=0$で最大値$a$をとる.
+\begin{enumerate}[(1)]
+\item 求める条件は, $(\text{最小値})>0$であるから, $a-4>0$より\hspace{1em}$a>4$
+\item 求める条件は, $(\text{最大値})>0$であるから\hspace{1em}$a>0$
+\end{enumerate}
+
+\noindent
+\name{練習55}
+$f(x)=-x^2+2x+a$とする. 次の条件を満たすように, 定数$a$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item $-1\leqq x\leqq 2$を満たすすべての$x$について, $f(x)<0$である.
+\item $-1\leqq x\leqq 2$を満たすある$x$について, $f(x)<0$である.
+\item $-1\leqq x\leqq 2$を満たすすべての$x$について, $f(x)\geqq 0$である.
+\end{enumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題42}
+$0\leqq x\leqq 2$を満たすすべての$x$について, 不等式$x^2-2ax+a+2>0$が成り立つように, 定数$a$の値の範囲を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{最小値$>0$}が条件である. 3.3.2で学習したように, 軸の位置によって場合を分けて, 最小値を求める.\\
+\name{解答}
+
+$f(x)=x^2-2ax+a+2$とおくと, $f(x)=(x-a)^2-a^2+a+2$であるから, $y=f(x)$のグラフは下に凸の放物線で, 軸は直線$x=a$である.
+
+$0\leqq x\leqq 2$における$f(x)$の最小値を$m$とすると, 求める条件は$m>0$である.
+
+[1]\hspace{0.5em}$a<0$のとき
+
+$m=f(0)=a+2$であるから, $a+2>0$より\hspace{1em}$a>-2$
+
+これと$a<0$の共通範囲を求めて\hspace{1em}$-2<a<0$
+
+[2]\hspace{0.5em}$0\leqq a\leqq 2$のとき
+
+$m=f(a)=-a^2+a+2$であるから, $-a^2+a+2>0$, すなわち, $(a+1)(a-2)<0$より\hspace{1em}$-1<a<2$
+
+これと$0\leqq a\leqq 2$の共通範囲を求めて\hspace{1em}$0\leqq a<2$
+
+[3]\hspace{0.5em}$a>2$のとき
+
+$m=f(2)=-3a+6$であるから, $-3a+6>0$より\hspace{1em}$a<2$
+
+これは$a>2$を満たさない.
+
+[1]～[3]より\hspace{1em}$-2<a<2$\\
+
+最後は, [1], [2], [3]の\dotuline{いずれかが成り立てばよい}ので, それぞれの範囲を合わせていることに注意しよう.\\
+
+\noindent
+\name{練習56}
+$1\leqq x\leqq 3$を満たすすべての$x$について, 不等式$x^2-2ax+4\geqq 0$が成り立つように, 定数$a$の値の範囲を定めよ.
+
+\newpage
+2つの関数の値の大小についても, 「すべて」と「ある」の違いや, 何と何を比べているのかに注意しなければならない.
+
+\begin{boxnote}
+\name{例題43}
+$f(x)=x^2-2x+a$, $g(x)=-x^2+4x$とする. 次の条件を満たすように, 定数$a$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item $0\leqq x\leqq 3$を満たすすべての$x$について, $f(x)>g(x)$である.
+\item $0\leqq x\leqq 3$を満たすある$x$について, $f(x)>g(x)$である.
+\item $0\leqq x_1\leqq 3,\ 0\leqq x_2\leqq 3$を満たすすべての$x_1,\, x_2$について\\$f(x_1)>g(x_2)$である.
+\item $0\leqq x_1\leqq 3,\ 0\leqq x_2\leqq 3$を満たすある$x_1,\, x_2$について\\$f(x_1)>g(x_2)$である.
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+(1), (2)は, \daiji{同じ$x$}における値を比べるので, 差$f(x)-g(x)$を考える. (3), (4)は, \daiji{別々の$x_1,\, x_2$}における値を比べるので, $f(x),\, g(x)$の最大値, 最小値を考える.\\
+\name{解答}
+
+$h(x)=f(x)-g(x)$とおくと\hspace{1em}$h(x)=2x^2-6x+a=2\left(x-\bunsuu{3}{2}\right)^2+a-\bunsuu{9}{2}$\rule[-1.4em]{0pt}{3.4em}
+
+$0\leqq x\leqq 3$において, $h(x)$は$x=\bunsuu{3}{2}$で最小値$a-\bunsuu{9}{2}$, $x=0,\, 3$で最大値$a$をとる.\rule[-1.3em]{0pt}{3.2em}
+
+また, $f(x)=(x-1)^2+a-1$, $g(x)=-(x-2)^2+4$であるから, $0\leqq x\leqq 3$において
+
+$f(x)$は, $x=1$で最小値$a-1$, $x=3$で最大値$a+3$をとる.
+
+$g(x)$は, $x=0$で最小値0, $x=2$で最大値4をとる.
+\begin{enumerate}[(1)]
+\item $(h(x)\text{の最小値})>0$であるから, $a-\bunsuu{9}{2}>0$より\hspace{1em}$a>\bunsuu{9}{2}$\rule[-1.3em]{0pt}{3.2em}
+\item $(h(x)\text{の最大値})>0$であるから\hspace{1em}$a>0$
+\item $(f(x)\text{の最小値})>(g(x)\text{の最大値})$であるから, $a-1>4$より\hspace{1em}$a>5$
+\item $(f(x)\text{の最大値})>(g(x)\text{の最小値})$であるから, $a+3>0$より\hspace{1em}$a>-3$
+\end{enumerate}
+
+\newpage
+例題43で, (3)が成り立てば, $x_1=x_2$の場合を考えることにより, (1)も成り立つ. しかし, 逆は成り立たない. 例えば, $a=5$のとき, (1)は成り立つが, $f(1)=4,\ g(2)=4$であるから, $x_1=1,\ x_2=2$のとき$f(x_1)>g(x_2)$とならず, (3)は成り立たない.\\
+
+\noindent
+\name{練習57}
+$f(x)=x^2-2x+a$, $g(x)=-x^2-2x+1$とする. 次の条件を満たすように, 定数$a$の値の範囲を定めよ.
+\begin{enumerate}[(1)]
+\item $-1\leqq x\leqq 2$を満たすすべての$x$について, $f(x)>g(x)$である.
+\item $-1\leqq x\leqq 2$を満たすある$x$について, $f(x)>g(x)$である.
+\item $-1\leqq x_1\leqq 2,\ -1\leqq x_2\leqq 2$を満たすすべての$x_1,\, x_2$について\\$f(x_1)>g(x_2)$である.
+\item $-1\leqq x_1\leqq 2,\ -1\leqq x_2\leqq 2$を満たすある$x_1,\, x_2$について\\$f(x_1)>g(x_2)$である.
+\end{enumerate}
