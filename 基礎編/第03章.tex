@@ -33,6 +33,33 @@
         \exp_last_unbraced:NV \path \l_houbutsu_tl
       }
   }
+
+%場合分けの図 (下に凸の放物線と定義域の位置関係. 数値は図の中の位置で, 実際の値と異なってよい)
+%\bawakezu[中央の文字]{軸}{左端}{右端}{軸の文字}{左端の文字}{右端の文字}{黒丸をかくxの値 (コンマ区切り)}
+\cs_new:Npn \bawake_ten:nn #1#2 { ( \fp_eval:n { #2 } , \fp_eval:n { round( 0.35*((#2)-(#1))^2+0.7 , 4 ) } ) }
+\cs_new_protected:Npn \bawake_moji:nn #1#2
+  { \use:e { \exp_not:N \put ( \fp_eval:n {#1} , -0.12 ) } { \makebox(0,0)[t]{\strut #2} } }
+\NewDocumentCommand \bawakezu { o m m m m m m m }
+  {
+    \use:e { \exp_not:N \begin{picture}(6,5.2)( \fp_eval:n { #2-3 } , -1.2 ) }
+    \use:e { \exp_not:N \put ( \fp_eval:n { #2-3 } , 0 ) } { \vector(1,0){6} }
+    \houbutsutensen[36]{0.35}{#2}{0.7}{#2-2.9}{#2+2.9}
+    {\thicklines\houbutsusen{0.35}{#2}{0.7}{#3}{#4}}
+    \use:e { \exp_not:N \dashline{0.08} ( #2 , 0 ) ( #2 , 3.8 ) }
+    \use:e { \exp_not:N \dashline{0.2} ( #3 , 0 ) \bawake_ten:nn {#2}{#3} }
+    \use:e { \exp_not:N \dashline{0.2} ( #4 , 0 ) \bawake_ten:nn {#2}{#4} }
+    \bawake_moji:nn {#2}{#5}
+    \bawake_moji:nn {#3}{#6}
+    \bawake_moji:nn {#4}{#7}
+    \IfValueT {#1}
+      {
+        \use:e { \exp_not:N \path ( \fp_eval:n { (#3+#4)/2 } , -0.12 ) ( \fp_eval:n { (#3+#4)/2 } , 0.12 ) }
+        \bawake_moji:nn { (#3+#4)/2 }{#1}
+      }
+    \clist_map_inline:nn {#8}
+      { \use:e { \exp_not:N \put \bawake_ten:nn {#2}{##1} } { \circle*{0.25} } }
+    \end{picture}
+  }
 \ExplSyntaxOff
 
 \chapter{2次関数}
@@ -1214,3 +1241,201 @@ $$c+5=-2\hspace{1em}\text{すなわち}\hspace{1em}c=-7$$
 \noindent
 \name{練習20}
 関数$y=2x^2-4x+c\ (0\leqq x\leqq 3)$の最大値が4であるように, 定数$c$の値を定めよ. また, このときの最小値を求めよ.
+
+\newpage
+\subsection{文字を含む場合 (数学I)}
+関数の式や定義域に文字が含まれている場合, その文字の値によって, 軸と定義域の位置関係が変わり, 最大値や最小値をとる$x$の値も変わる. そこで, 位置関係によって場合を分けて考える.
+
+グラフが下に凸の放物線であるとき, 3.3.1で学習したように, 軸から遠い点ほど$y$の値は大きい. すなわち, \dotuline{軸に最も近い点}で最小, \dotuline{軸から最も遠い点}で最大となる. したがって, 場合の分け方は次のようになる.
+\begin{itembox}[l]{\name{場合の分け方 (下に凸の場合)}}
+定義域を$l\leqq x\leqq r$とする.
+\begin{enumerate}[(1)]
+\item 最小値は, \daiji{軸が定義域に含まれるかどうか}で場合を分ける. 含まれないときは, 軸に近い方の端で最小となる.
+\item 最大値は, \daiji{軸が定義域の中央より左にあるか右にあるか}で場合を分ける. 軸から遠い方の端で最大となる.
+\end{enumerate}
+\end{itembox}
+
+ここで, 定義域の中央とは, $x=\bunsuu{l+r}{2}$のことである. 例えば, 軸が中央より左にあれば, 遠い方の端は右端$x=r$である. 軸がちょうど中央にあるときは, 両端が軸から等しい距離にあるので, 両端で最大となる.
+
+このように, \dotuline{最小値と最大値では, 場合分けの境目が異なる}ことに注意しよう.
+
+なお, グラフが上に凸の放物線であるときは, 最大と最小が入れ替わる.
+
+\newpage
+\begin{boxnote}
+\name{例題13}
+$a>0$とする. 関数$y=x^2-4x+3\ (0\leqq x\leqq a)$について, 次の値を求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item 最小値
+\item 最大値
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+軸は直線$x=2$で動かず, 定義域の右端$x=a$が動く.\\
+\name{解答}
+
+$x^2-4x+3=(x-2)^2-1$であるから, グラフは下に凸の放物線で, 軸は直線$x=2$である.
+\begin{enumerate}[(1)]
+\item 軸が定義域に含まれるかどうかで場合を分ける.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{cc}
+\bawakezu{2}{0}{1.2}{$2$}{$0$}{$a$}{1.2}
+&
+\bawakezu{1.6}{0}{2.8}{$2$}{$0$}{$a$}{1.6}
+\\
+{[1]} & {[2]}
+\end{tabular}
+\end{center}
+
+[1]\hspace{0.5em}$0<a<2$のとき\hspace{1em}$x=a$で最小値$a^2-4a+3$をとる.
+
+[2]\hspace{0.5em}$a\geqq 2$のとき\hspace{1em}$x=2$で最小値$-1$をとる.
+\item 定義域の中央は$x=\bunsuu{a}{2}$である. これが軸$x=2$と一致するのは$a=4$のときであるから, 次のように場合を分ける.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{ccc}
+\bawakezu[$\frac{a}{2}$]{2.2}{0}{3.2}{$2$}{$0$}{$a$}{0}
+&
+\bawakezu{2}{0}{4}{$2$}{$0$}{$4$}{0,4}
+&
+\bawakezu[$\frac{a}{2}$]{1.6}{0}{4.4}{$2$}{$0$}{$a$}{4.4}
+\\
+{[1]} & {[2]} & {[3]}
+\end{tabular}
+\end{center}
+
+[1]\hspace{0.5em}$0<a<4$のとき\hspace{1em}$x=0$で最大値3をとる.
+
+[2]\hspace{0.5em}$a=4$のとき\hspace{1em}$x=0,\, 4$で最大値3をとる.
+
+[3]\hspace{0.5em}$a>4$のとき\hspace{1em}$x=a$で最大値$a^2-4a+3$をとる.
+\end{enumerate}
+
+\newpage
+例題13で, 場合分けの境目は, 最小値では$a=2$, 最大値では$a=4$であった. $a=2$は, 軸が定義域の右端に重なるときであり, $a=4$は, 軸が定義域の中央に重なるときである.
+
+なお, 最大値の値だけをみると, [1]と[2]はともに3であるが, 最大値をとる$x$の値が異なるので, 場合を分けて答えている.\\
+
+\noindent
+\name{練習21}
+$a>0$とする. 関数$y=x^2-2x-1\ (0\leqq x\leqq a)$について, 次の値を求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item 最小値
+\item 最大値\\
+\end{edaenumerate}
+
+次に, 定義域は動かず, 軸が動く場合を考えよう. この場合も, 軸と定義域の位置関係に注目すればよい.
+
+\newpage
+\begin{boxnote}
+\name{例題14}
+$a$を定数とする. 関数$y=x^2-2ax+1\ (0\leqq x\leqq 2)$について, 次の値を求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item 最小値
+\item 最大値
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+定義域は動かず, 軸である直線$x=a$が動く.\\
+\name{解答}
+
+$x^2-2ax+1=(x-a)^2-a^2+1$であるから, グラフは下に凸の放物線で, 軸は直線$x=a$である. また, $x=0$のとき$y=1$, $x=2$のとき$y=-4a+5$である.
+\begin{enumerate}[(1)]
+\item 軸が定義域に含まれるかどうかで場合を分ける.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{ccc}
+\bawakezu{-0.7}{0}{2}{$a$}{$0$}{$2$}{0}
+&
+\bawakezu{0.8}{0}{2}{$a$}{$0$}{$2$}{0.8}
+&
+\bawakezu{2.7}{0}{2}{$a$}{$0$}{$2$}{2}
+\\
+{[1]} & {[2]} & {[3]}
+\end{tabular}
+\end{center}
+
+[1]\hspace{0.5em}$a<0$のとき\hspace{1em}$x=0$で最小値1をとる.
+
+[2]\hspace{0.5em}$0\leqq a\leqq 2$のとき\hspace{1em}$x=a$で最小値$-a^2+1$をとる.
+
+[3]\hspace{0.5em}$a>2$のとき\hspace{1em}$x=2$で最小値$-4a+5$をとる.
+\item 定義域の中央は$x=1$である. これと軸の位置を比べて, 場合を分ける.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{ccc}
+\bawakezu[$1$]{0.7}{0}{2.6}{$a$}{$0$}{$2$}{2.6}
+&
+\bawakezu{1.3}{0}{2.6}{$1$}{$0$}{$2$}{0,2.6}
+&
+\bawakezu[$1$]{1.9}{0}{2.6}{$a$}{$0$}{$2$}{0}
+\\
+{[1]} & {[2]} & {[3]}
+\end{tabular}
+\end{center}
+
+[1]\hspace{0.5em}$a<1$のとき\hspace{1em}$x=2$で最大値$-4a+5$をとる.
+
+[2]\hspace{0.5em}$a=1$のとき\hspace{1em}$x=0,\, 2$で最大値1をとる.
+
+[3]\hspace{0.5em}$a>1$のとき\hspace{1em}$x=0$で最大値1をとる.
+\end{enumerate}
+
+\newpage
+\noindent
+\name{練習22}
+$a$を定数とする. 関数$y=-x^2+2ax\ (-1\leqq x\leqq 1)$について, 次の値を求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item 最大値
+\item 最小値\\
+\end{edaenumerate}
+
+次の練習23のように, 定義域の両端がともに動く場合も, 場合の分け方は同じである.\\
+
+\noindent
+\name{練習23}
+$a$を定数とする. 関数$y=x^2-4x+5\ (a\leqq x\leqq a+2)$について, 次の値を求めよ. また, そのときの$x$の値を求めよ.
+\begin{edaenumerate}[(1)]
+\item 最小値
+\item 最大値
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題15}
+関数$y=x^2-2ax+3a\ (0\leqq x\leqq 2)$の最小値が$-4$であるように, 定数$a$の値を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+場合を分けて最小値を$a$で表し, 方程式を解く. 求めた$a$の値が, \daiji{場合分けの条件を満たすかどうか}を必ず確かめる.\\
+\name{解答}
+
+$x^2-2ax+3a=(x-a)^2-a^2+3a$であるから, グラフは下に凸の放物線で, 軸は直線$x=a$である.
+
+[1]\hspace{0.5em}$a<0$のとき
+
+$x=0$で最小値$3a$をとる. $3a=-4$を解くと\hspace{1em}$a=-\bunsuu{4}{3}$
+
+これは$a<0$を満たす.
+
+[2]\hspace{0.5em}$0\leqq a\leqq 2$のとき
+
+$x=a$で最小値$-a^2+3a$をとる. $-a^2+3a=-4$を変形すると
+$$a^2-3a-4=0\hspace{1em}\text{すなわち}\hspace{1em}(a+1)(a-4)=0$$
+
+これを解くと\hspace{1em}$a=-1,\, 4$\hspace{2em}これらは, ともに$0\leqq a\leqq 2$を満たさない.
+
+[3]\hspace{0.5em}$a>2$のとき
+
+$x=2$で最小値$2^2-2a\cdot 2+3a=-a+4$をとる. $-a+4=-4$を解くと\hspace{1em}$a=8$
+
+これは$a>2$を満たす.
+
+[1]～[3]より\hspace{1em}$a=-\bunsuu{4}{3},\, 8$\\
+
+\noindent
+\name{練習24}
+関数$y=-x^2+2ax-a\ (0\leqq x\leqq 1)$の最大値が2であるように, 定数$a$の値を定めよ.
