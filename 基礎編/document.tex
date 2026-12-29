@@ -27,6 +27,59 @@
 %参考文献："\refname"
 %斜体太字："\bm"
 %「:=」：\coloneqq
+%PDFのリンクとしおり (ほかのパッケージより後に読み込む)
+%emathはhyperrefとの併用を原則として想定していない. 組版が崩れたときは, 「リンクの設定ここまで」までを外せば, リンクなしに戻せる
+\usepackage[dvipdfmx,setpagesize=false,hidelinks,linktoc=all,bookmarksnumbered=true,hyperfootnotes=false]{hyperref}
+\usepackage{pxjahyper}
+\pdfstringdefDisableCommands{\def\hspace#1{}} %しおりでは「数学II」などの字間の調整を無視する
+
+%小問 (enumerate, edaenumerate) にはリンクの着地点を作らない (edaenumerateの前によぶんな1行が入るのを防ぐ)
+\makeatletter
+\AddToHook{env/enumerate/begin}{\let\refstepcounter\H@refstepcounter}
+\AddToHook{env/edaenumerate/begin}{\let\refstepcounter\H@refstepcounter}
+\makeatother
+
+%\name{練習12}, \name{問題3}の形のとき, 本文と巻末の解答を自動で相互リンクにする
+%巻末の解答では, 各章のはじめに \kaitousyou{章の番号} を書いておく
+\makeatletter
+\let\name@plain\name
+\newif\if@kaitou
+\newcommand{\kaitousyou}[1]{\@kaitoutrue\def\name@syou{#1}}
+\def\name@syou{\arabic{chapter}}
+\def\name@rensyu{練習}
+\def\name@mondai{問題}
+\def\name@bangou#1#2#3\@nil{#3}
+\DeclareRobustCommand{\name}[1]{\name@check#1\relax\relax\@nil{#1}}
+\def\name@check#1#2#3\@nil#4{%
+  \def\name@a{#1#2}%
+  \ifx\name@a\name@rensyu \name@link{r}{#4}%
+  \else\ifx\name@a\name@mondai \name@link{m}{#4}%
+  \else \name@plain{#4}\fi\fi}
+\def\name@link#1#2{%
+  \edef\name@key{#1\name@syou.\name@bangou#2\@nil}%
+  \if@kaitou \name@pair{kaitou.\name@key}{honbun.\name@key}{#2}%
+  \else \name@pair{honbun.\name@key}{kaitou.\name@key}{#2}\fi}
+\def\name@pair#1#2#3{%
+  \raisebox{1.2\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}%
+  \hyperlink{#2}{\name@plain{#3}}}
+\makeatother
+
+%しおりに書名 (\titleの内容) と「目次」を加える (「はじめに」は, その見出しに直接書いてある)
+\makeatletter
+\let\title@honrai\@title
+\def\@title{\pdfbookmark[0]{\title@honrai}{title}\title@honrai}
+\newif\if@mokujizumi
+\DeclareRobustCommand{\mokuji@siori}{\if@mokujizumi\else\pdfbookmark[0]{目次}{mokuji}\global\@mokujizumitrue\fi}
+\let\contentsname@honrai\contentsname
+\def\contentsname{\mokuji@siori\contentsname@honrai}
+\makeatother
+%リンクの設定ここまで
+
+%リンクの設定を外したときのための予備の定義 (リンクの設定があるときは何もしない)
+\providecommand{\texorpdfstring}[2]{#1}
+\providecommand{\kaitousyou}[1]{}
+\providecommand{\pdfbookmark}[3][]{}
+
 \begin{document}
 
 
@@ -55,7 +108,7 @@ ${}$
 \newpage
 
 
-\section*{はじめに}
+\section*{\pdfbookmark[0]{はじめに}{hajimeni}はじめに}
 「体系的に学ぶ高校数学」シリーズは, 高校数学を素早く学ぶ必要性がある人や, 高校数学を素早く学びたい人, また, 体系的に学びなおしたい人などに向けて, 「体系的に効率よく, かつ, 論理的に学習できる高校数学の教科書」をモットーとした高校数学の参考書です.
  
 \subsection*{体系的な構成}
