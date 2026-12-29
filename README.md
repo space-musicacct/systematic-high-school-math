@@ -6,7 +6,7 @@
 
 **[〔基礎編〕の PDF をダウンロード](https://github.com/space-musicacct/systematic-high-school-math/releases/latest/download/systematic-high-school-math-1-kiso.pdf)**
 
-〔基礎編〕の第1章「数と式」と第2章「集合と命題」を公開中です. 練習と章末問題の解答は巻末にあります. 第3章以降は執筆中です.
+〔基礎編〕の第1章「数と式」, 第2章「集合と命題」, 第3章「2次関数」を公開中です. 練習と章末問題の解答は巻末にあります. 第4章以降は執筆中です.
 
 中学校数学の学習指導要領の範囲を前提としています. 誤植や内容の誤りを見つけた方は, [Issues](https://github.com/space-musicacct/systematic-high-school-math/issues) でお知らせいただけると助かります.
 
