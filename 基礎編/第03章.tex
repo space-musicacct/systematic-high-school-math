@@ -5,3 +5,371 @@
 %コラム　\column \\
 
 \chapter{2次関数}
+\vfill
+中学校では, 1次関数$y=ax+b$や, $x$の2乗に比例する関数$y=ax^2$について学習した.
+
+この章では, これらを発展させて, $y=ax^2+bx+c$の形で表される「2次関数」を学習する. グラフを平行移動の考え方で捉え, それを利用して, 最大値・最小値を求めたり, 2次方程式や2次不等式を解いたりする.
+
+その際, 第2章で学習した「同値変形」や, 「すべて」「ある」の考え方が活躍する. グラフを用いて直感的に捉えることと, 論理的に正しく考えることの両方を大切にしよう.
+\vfill
+
+\newpage
+\section{関数とグラフ}
+ここでは, 関数の表し方や, 関数の最大値・最小値, 座標平面上の点の移動について学習しよう.\\
+\dotfill
+\subsection{関数 (中学, 数学I)}
+中学校で学習したように, 2つの変数$x,\, y$があって, $x$の値を定めると, それに対応して$y$の値が\dotuline{ただ1つ}定まるとき, $y$は$x$の \daiji{関数} であるという.
+
+\noindent
+\name{例1}
+\begin{enumerate}[(1)]
+\item 1辺の長さが$x$ cmの正方形の周の長さを$y$ cmとすると, $y=4x$であり, $x$の値を定めると$y$の値がただ1つ定まるから, $y$は$x$の関数である.
+\item 正の数$x$の平方根を$y$とすると, 例えば$x=4$のとき, $y=2,\ -2$となり, $y$の値がただ1つに定まらないから, $y$は$x$の関数でない.
+\end{enumerate}
+
+\noindent
+\name{練習1}
+次のうち, $y$が$x$の関数であるものをすべて選べ.
+\begin{enumerate}[(1)]
+\item 1本80円の鉛筆を$x$本買うときの代金$y$円
+\item 自然数$x$の正の約数$y$
+\item 実数$x$の絶対値$y$
+\item 絶対値が$x$である実数$y$\\
+\end{enumerate}
+
+$y$が$x$の関数であることを, 文字$f,\ g$などを用いて \daiji{$y=f(x)$} や $y=g(x)$ のように表す. また, 関数$y=f(x)$を, 単に \daiji{関数$f(x)$}, \daiji{関数$y$}, \daiji{関数$f$} ともいう.
+
+関数$y=f(x)$において, $x=a$のときの$y$の値を \daiji{$f(a)$} と書き, これを, $x=a$のときの関数$f(x)$の \daiji{値} という.
+
+$y=2x+1$や$y=x^2-3x+1$のように, $x$の$n$次式で表される関数$y$を \daiji{$n$次関数} という. また, $y=2$のように, $y$の値が$x$の値によらず常に一定である関数$y$を \daiji{定数関数} という.
+
+\newpage
+\noindent
+\name{例2}
+$f(x)=x^2-3x+1$のとき
+\begin{align*}
+f(2)&=2^2-3\cdot 2+1=-1\\
+f(-1)&=(-1)^2-3\cdot (-1)+1=5\\
+f(a+1)&=(a+1)^2-3(a+1)+1=a^2-a-1
+\end{align*}
+
+\noindent
+\name{練習2}
+$f(x)=-2x+3,\ g(x)=2x^2-x-1$のとき, 次の値を求めよ.
+\begin{edaenumerate}<4>[(1)]
+\item $f(4)$
+\item $f\left(-\bunsuu{1}{2}\right)$
+\item $g(-2)$
+\item $g(a-1)$\\
+\end{edaenumerate}
+
+関数$y=f(x)$において, 変数$x$のとりうる値の範囲を, この関数の \daiji{\ruby{定義域}{てい|ぎ|いき}} という. また, $x$が定義域全体を動くとき, $y$のとりうる値の範囲を, この関数の \daiji{\ruby{値域}{ち|いき}} という.
+
+定義域が$a\leqq x\leqq b$である関数$y=f(x)$を, $y=f(x)\ (a\leqq x\leqq b)$のように書く.
+
+特に断りがない場合は, $f(x)$の値が定まるような実数$x$全体を定義域とする. 例えば, 関数$y=2x-1$の定義域は実数全体であり, 関数$y=\bunsuu{1}{x}$の定義域は$x\neqq 0$である.\\
+
+関数$y=f(x)$の定義域を$D$とする. $x\in D$と$y=f(x)$をともに満たす点$(x,\, y)$全体の集合を, 関数$y=f(x)$の \daiji{グラフ} という. すなわち, 次のことが成り立つ.
+\begin{shadebox}
+$$\text{点}(s,\, t)\text{が関数}y=f(x)\text{のグラフ上にある}\iff \left\{
+\begin{array}{l}
+s\in D\\
+t=f(s)
+\end{array}
+\right.$$
+\end{shadebox}
+
+このように, 点がグラフ上にあるかどうかは, 座標を代入した等式が成り立つかどうかで判断できる. この考え方は, 3.2で, グラフの移動を考えるときに重要となる.
+
+\newpage
+関数の値域に最も大きい値があるとき, その値をこの関数の \daiji{最大値} といい, 最も小さい値があるとき, その値をこの関数の \daiji{最小値} という. これは, 2.4で学習した記号を用いると, 次のように表すことができる.
+\begin{itembox}[l]{\name{最大値と最小値}}
+関数$f(x)$の定義域を$D$とする.
+\begin{enumerate}[(1)]
+\item $M$が$f(x)$の最大値である$\iff \left\{
+\begin{array}{l}
+\forall x\in D,\ f(x)\leqq M\\
+\exists x\in D,\ f(x)=M
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}
+\item $m$が$f(x)$の最小値である$\iff \left\{
+\begin{array}{l}
+\forall x\in D,\ f(x)\geqq m\\
+\exists x\in D,\ f(x)=m
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}
+\end{enumerate}
+\end{itembox}
+
+(1)の「$\exists x\in D,\ f(x)=M$」は, \dotuline{値$M$を実際にとる}ことを表している. 例えば, すべての実数$x$について$x^2\geqq -1$が成り立つが, $x^2=-1$を満たす実数$x$は存在しないから, $-1$は関数$y=x^2$の最小値ではない.
+
+\newpage
+\begin{boxnote}
+\name{例題1}
+次の関数のグラフをかき, 値域を求めよ. また, 最大値, 最小値があれば, それらを求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=2x-1\ (-1\leqq x\leqq 2)$
+\item $y=-x+2\ (-1<x\leqq 3)$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+定義域の端における$y$の値を調べて, グラフをかく. \daiji{端の点を含むかどうか}に注意する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $x=-1$のとき$y=-3$, $x=2$のとき$y=3$であるから, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=5mm
+\begin{zahyou}(-3,4)(-4,4)
+\dashline{0.2}(-1,0)(-1,-3)(0,-3)
+\dashline{0.2}(2,0)(2,3)(0,3)
+{\thicklines\Drawline{(-1,-3)(2,3)}}
+\Put{(-1,0.1)}[n]{$-1$}
+\Put{(2,-0.1)}[s]{$2$}
+\Put{(-0.1,3)}[w]{$3$}
+\Put{(0.1,-3)}[e]{$-3$}
+\Kuromaru[3pt]{(-1,-3)}
+\Kuromaru[3pt]{(2,3)}
+\end{zahyou}
+\end{center}
+
+よって, 値域は\hspace{1em}$-3\leqq y\leqq 3$
+
+また, $x=2$で最大値3をとり, $x=-1$で最小値$-3$をとる.
+\item $x=-1$のとき$y=3$, $x=3$のとき$y=-1$であるから, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-3,5)(-2,4.5)
+\dashline{0.2}(-1,0)(-1,3)(0,3)
+\dashline{0.2}(3,0)(3,-1)(0,-1)
+{\thicklines\Drawline{(-1,3)(3,-1)}}
+\Put{(-1,-0.1)}[s]{$-1$}
+\Put{(3,0.1)}[n]{$3$}
+\Put{(0.1,3)}[e]{$3$}
+\Put{(-0.1,-1)}[w]{$-1$}
+\Siromaru[3pt]{(-1,3)}
+\Kuromaru[3pt]{(3,-1)}
+\end{zahyou}
+\end{center}
+
+よって, 値域は\hspace{1em}$-1\leqq y<3$
+
+また, $x=3$で最小値$-1$をとり, 最大値はない.
+\end{enumerate}
+
+\newpage
+例題1の(2)で, $y$は3にいくらでも近い値をとるが, 3という値はとらない. したがって, 3は最大値ではない. このように, \dotuline{関数の最大値や最小値は, いつも存在するとは限らない.}\\
+
+\noindent
+\name{練習3}
+次の関数のグラフをかき, 値域を求めよ. また, 最大値, 最小値があれば, それらを求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=3x-2\ (0\leqq x\leqq 2)$
+\item $y=-\bunsuu{1}{2}x+1\ (-2\leqq x<4)$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題2}
+関数$y=ax+b\ (-1\leqq x\leqq 3)$の値域が$-2\leqq y\leqq 6$となるように, 定数$a,\, b$の値を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$a$の符号によって, グラフが右上がりか右下がりかが変わるので, \daiji{$a$が正, 0, 負の場合に分ける}. 「1次関数」とは書かれていないので, $a=0$の場合も忘れずに調べる.\\
+\name{解答}
+
+[1]\hspace{0.5em}$a>0$のとき
+
+$x$の値が増加すると$y$の値も増加するから, 値域は\hspace{1em}$-a+b\leqq y\leqq 3a+b$
+
+これが$-2\leqq y\leqq 6$と一致するための条件は\hspace{1em}$\left\{
+\begin{array}{l}
+-a+b=-2\\
+3a+b=6
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}
+
+これを解くと\hspace{1em}$a=2,\ b=0$\hspace{2em}これは$a>0$を満たす.
+
+[2]\hspace{0.5em}$a=0$のとき
+
+$y$の値はつねに$b$であるから, 値域が$-2\leqq y\leqq 6$となることはない.
+
+[3]\hspace{0.5em}$a<0$のとき
+
+$x$の値が増加すると$y$の値は減少するから, 値域は\hspace{1em}$3a+b\leqq y\leqq -a+b$
+
+これが$-2\leqq y\leqq 6$と一致するための条件は\hspace{1em}$\left\{
+\begin{array}{l}
+3a+b=-2\\
+-a+b=6
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}
+
+これを解くと\hspace{1em}$a=-2,\ b=4$\hspace{2em}これは$a<0$を満たす.
+
+[1]～[3]より\hspace{1em}$(a,\, b)=(2,\, 0),\ (-2,\, 4)$\\
+
+\noindent
+\name{練習4}
+関数$y=ax+b\ (1\leqq x\leqq 4)$の値域が$-1\leqq y\leqq 5$となるように, 定数$a,\, b$の値を定めよ.
+
+\newpage
+\subsection{点の移動 (数学I)}
+中学校で学習したように, 座標軸を定めて, 点の位置を座標で表すことができる平面を \daiji{座標平面} という. 一般に, 座標軸は横軸を$x$軸, 縦軸を$y$軸とすることが多く, このときの座標平面を \daiji{$xy$平面} ともいう. 特に断りがない限り, 単に座標平面といえば, $xy$平面を指すこととする.
+
+
+座標平面は, 座標軸によって4つの部分に分けられる. これらを, 次の図のように, それぞれ \daiji{第1\ruby{象限}{しょう|げん}}, \daiji{第2象限}, \daiji{第3象限}, \daiji{第4象限} という. ただし, 座標軸上の点は, どの象限にも属さないものとする.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-3.6,3.6)(-2.6,2.6)
+\put(1.9,1.6){\makebox(0,0){第1象限}}
+\put(1.9,0.8){\makebox(0,0){$(+,\, +)$}}
+\put(-1.9,1.6){\makebox(0,0){第2象限}}
+\put(-1.9,0.8){\makebox(0,0){$(-,\, +)$}}
+\put(-1.9,-1.0){\makebox(0,0){第3象限}}
+\put(-1.9,-1.8){\makebox(0,0){$(-,\, -)$}}
+\put(1.9,-1.0){\makebox(0,0){第4象限}}
+\put(1.9,-1.8){\makebox(0,0){$(+,\, -)$}}
+\end{zahyou}
+\end{center}
+
+\noindent
+\name{練習5}
+次の点は第何象限にあるか.
+\begin{edaenumerate}<4>[(1)]
+\item $(2,\, -5)$
+\item $(-3,\, -1)$
+\item $(-4,\, 6)$
+\item $\left(\bunsuu{1}{2},\, \sqrt{3}\right)$\\
+\end{edaenumerate}
+
+平面上で, 図形上の各点を, 一定の向きに, 一定の距離だけ動かすことを \daiji{平行移動} という. $x$軸方向に$p$, $y$軸方向に$q$だけ平行移動するとは, $x$座標を$p$, $y$座標を$q$だけ増やすことである.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-1,7)(-0.8,3.6)
+\put(1.5,1){\vector(1,0){3}}
+\put(4.5,1){\vector(0,1){1.5}}
+\dashline{0.15}(1.5,1)(4.5,2.5)
+\Put{(3,0.9)}[s]{$p$}
+\Put{(4.6,1.7)}[e]{$q$}
+\Put{(1.5,0.8)}[s]{$(a,\, b)$}
+\Put{(4.5,2.6)}[n]{$(a+p,\, b+q)$}
+\Kuromaru[3pt]{(1.5,1)}
+\Kuromaru[3pt]{(4.5,2.5)}
+\end{zahyou}
+\end{center}
+
+$p,\, q$は負の数でもよい. 例えば, $x$軸方向に$-2$だけ平行移動するとは, $x$軸の負の向きに2だけ動かすことである.
+
+\newpage
+また, 平面上で, 図形上の各点を, 直線$\ell$や点Aに関して対称な位置に移すことを \daiji{対称移動} という. 特に, $x$軸, $y$軸, 原点に関する対称移動では, 点$(a,\, b)$は, それぞれ次の図のような点に移る.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-5,5)(-3.2,3.2)
+\dashline{0.15}(3,1.8)(-3,1.8)
+\dashline{0.15}(3,1.8)(3,-1.8)
+\dashline{0.15}(3,1.8)(0,0)
+\dashline{0.15}(-0.8,-0.48)(-3,-1.8)
+\Put{(3,2)}[n]{$(a,\, b)$}
+\Put{(-3,2)}[n]{$(-a,\, b)$}
+\Put{(3,-2)}[s]{$(a,\, -b)$}
+\Put{(-3,-2)}[s]{$(-a,\, -b)$}
+\Kuromaru[3pt]{(3,1.8)}
+\Kuromaru[3pt]{(-3,1.8)}
+\Kuromaru[3pt]{(3,-1.8)}
+\Kuromaru[3pt]{(-3,-1.8)}
+\end{zahyou}
+\end{center}
+
+以上をまとめると, 次のようになる.
+\begin{itembox}[l]{\name{点の移動}}
+点$(a,\, b)$は, 次の移動によって, それぞれ次の点に移る.
+\begin{enumerate}[(1)]
+\item \makebox[19em][l]{$x$軸方向に$p$, $y$軸方向に$q$だけ平行移動}\daiji{$(a+p,\, b+q)$}
+\item \makebox[19em][l]{$x$軸に関して対称移動}\daiji{$(a,\, -b)$}
+\item \makebox[19em][l]{$y$軸に関して対称移動}\daiji{$(-a,\, b)$}
+\item \makebox[19em][l]{原点に関して対称移動}\daiji{$(-a,\, -b)$}
+\end{enumerate}
+\end{itembox}
+
+(2)では, $x$軸に関する対称移動で符号が変わるのは, $x$座標ではなく$y$座標であることに注意しよう.
+
+\noindent
+\name{例3}
+点$(3,\, -2)$を, $x$軸方向に$-4$, $y$軸方向に5だけ平行移動した点の座標は
+$$(3+(-4),\, -2+5)\hspace{1em}\text{すなわち}\hspace{1em}(-1,\, 3)$$
+
+また, 点$(3,\, -2)$を, $x$軸, $y$軸, 原点に関して対称移動した点の座標は, それぞれ$(3,\, 2),\ (-3,\, -2),\ (-3,\, 2)$である.
+
+\newpage
+\noindent
+\name{練習6}
+点$(-2,\, 5)$を, 次のように移動した点の座標を求めよ.
+\begin{enumerate}[(1)]
+\item $x$軸方向に3, $y$軸方向に$-4$だけ平行移動
+\item $x$軸に関して対称移動
+\item $y$軸に関して対称移動
+\item 原点に関して対称移動
+\end{enumerate}
+
+\begin{boxnote}
+\name{例題3}
+次の点の座標を求めよ.
+\begin{enumerate}[(1)]
+\item $x$軸方向に2, $y$軸方向に$-3$だけ平行移動すると, 点$(5,\, 1)$に移る点P
+\item $x$軸に関して対称移動し, さらに$x$軸方向に$-1$, $y$軸方向に4だけ平行移動すると, 点$(2,\, 3)$に移る点Q
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{移動前の点の座標を文字でおき}, 移動後の点の座標をその文字で表す.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item P$(s,\, t)$とすると, 移動後の点の座標は$(s+2,\, t-3)$であるから
+$$\left\{
+\begin{array}{l}
+s+2=5\\
+t-3=1
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+s=3\\
+t=4
+\end{array}
+\right.$$
+
+よって\hspace{1em}P$(3,\, 4)$
+\item Q$(s,\, t)$とすると, $x$軸に関して対称移動した点の座標は$(s,\, -t)$であり, これをさらに平行移動した点の座標は$(s-1,\, -t+4)$であるから
+$$\left\{
+\begin{array}{l}
+s-1=2\\
+-t+4=3
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+s=3\\
+t=1
+\end{array}
+\right.$$
+
+よって\hspace{1em}Q$(3,\, 1)$
+\end{enumerate}
+
+\newpage
+例題3の(1)のように, 移動後の点から移動前の点を求めるには, 逆向きに移動すればよい. すなわち, $x$軸方向に$p$, $y$軸方向に$q$だけ平行移動して点$(x,\, y)$に移る点は, 点$(x-p,\, y-q)$である. \dotuline{符号が逆になる}ことに注意しよう.\\
+
+\noindent
+\name{練習7}
+次の点の座標を求めよ.
+\begin{enumerate}[(1)]
+\item $x$軸方向に$-3$, $y$軸方向に4だけ平行移動すると, 点$(-1,\, 2)$に移る点P
+\item 原点に関して対称移動し, さらに$x$軸方向に5, $y$軸方向に1だけ平行移動すると, 点$(3,\, -2)$に移る点Q
+\end{enumerate}
+
+\subsection*{補足}
+点$(a,\, b)$を$x$軸に関して対称移動すると, 点$(a,\, -b)$に移り, これをさらに$y$軸に関して対称移動すると, 点$(-a,\, -b)$に移る. これは, 点$(a,\, b)$を原点に関して対称移動した点と一致する. すなわち, 原点に関する対称移動は, $x$軸に関する対称移動と$y$軸に関する対称移動を続けて行うことと同じである.
+
+一方, 例題3の(2)で, 対称移動と平行移動の順番を入れ替えると, 点Q$(3,\, 1)$は, 平行移動によって点$(2,\, 5)$に移り, さらに$x$軸に関する対称移動によって点$(2,\, -5)$に移るので, 点$(2,\, 3)$には移らない. このように, \dotuline{移動の順番を入れ替えると, 移動後の点が変わることがある.}
