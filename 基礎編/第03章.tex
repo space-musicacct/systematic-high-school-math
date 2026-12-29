@@ -2247,3 +2247,272 @@ $m=0$のとき, 方程式は1次方程式になるので, 実数解は1個であ
 \noindent
 \name{練習40}
 $x$についての方程式$mx^2+6x+m-8=0$がただ1つの実数解をもつように, 定数$m$の値を定めよ.
+
+\newpage
+\subsection{グラフの共有点 (数学I)}
+2つの図形の両方に含まれる点を, それらの図形の \daiji{\ruby{共有点}{きょう|ゆう|てん}} という\footnote[1]{例えば, 平行でない2直線の交点や, 円と直線が接するときの接点などは共有点である.}. ここでは, まず, 2次関数$y=ax^2+bx+c$のグラフと$x$軸の共有点について考えよう.
+
+$x$軸上の点の$y$座標は0であるから, 共有点の$x$座標は, $y=ax^2+bx+c$で$y=0$とした2次方程式
+$$ax^2+bx+c=0$$
+
+の実数解である. したがって, 共有点の個数は, この2次方程式の実数解の個数と一致し, 判別式$D=b^2-4ac$の符号によって決まる. $a>0$のとき, グラフと$x$軸の位置関係は, 次の図のようになる.
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{ccc}
+\begin{picture}(6,5)(-3,-1.6)
+\put(-3,0){\vector(1,0){6}}
+\put(2.9,-0.2){\makebox(0,0)[t]{$x$}}
+{\thicklines\houbutsusen{0.9}{0}{-1.2}{-2.2}{2.2}}
+\put(-1.1547,0){\circle*{0.25}}
+\put(1.1547,0){\circle*{0.25}}
+\end{picture}
+&
+\begin{picture}(6,5)(-3,-1.6)
+\put(-3,0){\vector(1,0){6}}
+\put(2.9,-0.2){\makebox(0,0)[t]{$x$}}
+{\thicklines\houbutsusen{0.9}{0}{0}{-1.9}{1.9}}
+\put(0,0){\circle*{0.25}}
+\put(0,-0.3){\makebox(0,0)[t]{接点}}
+\end{picture}
+&
+\begin{picture}(6,5)(-3,-1.6)
+\put(-3,0){\vector(1,0){6}}
+\put(2.9,-0.2){\makebox(0,0)[t]{$x$}}
+{\thicklines\houbutsusen{0.9}{0}{0.9}{-1.6}{1.6}}
+\end{picture}
+\\
+$D>0$ & $D=0$ & $D<0$
+\end{tabular}
+\end{center}
+
+$D=0$のとき, グラフは$x$軸とただ1点を共有する. このとき, グラフは$x$軸に \daiji{接する} といい, その共有点を \daiji{接点} という. 接点は, グラフの頂点である.
+
+$a<0$のときも同様であるから, 次のことが成り立つ.
+\begin{itembox}[l]{\name{2次関数のグラフと$x$軸の共有点}}
+2次関数$y=ax^2+bx+c$のグラフと$x$軸の共有点の$x$座標は, 2次方程式$ax^2+bx+c=0$の実数解である. この2次方程式の判別式を$D$とすると
+\begin{enumerate}[(1)]
+\item \daiji{$D>0$}$\iff$異なる2点を共有する
+\item \daiji{$D=0$}$\iff$ただ1点を共有する ($x$軸に接する)
+\item \daiji{$D<0$}$\iff$共有点をもたない
+\end{enumerate}
+\end{itembox}
+
+\newpage
+\noindent
+\name{例17}
+
+2次関数$y=x^2-2x-3$のグラフと$x$軸の共有点の座標を求める.
+
+$x^2-2x-3=0$を解くと, $(x+1)(x-3)=0$より\hspace{1em}$x=-1,\, 3$
+
+よって, 共有点の座標は\hspace{1em}$(-1,\, 0),\ (3,\, 0)$\\
+
+\noindent
+\name{練習41}
+次の2次関数のグラフと$x$軸の共有点の座標を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2+x-6$
+\item $y=2x^2-x-3$
+\item $y=x^2-4x+1$
+\item $y=-4x^2+12x-9$
+\end{edaenumerate}
+
+\subsection*{補足}
+3.2.3で学習したように, 2次関数$y=ax^2+bx+c$のグラフの頂点の$y$座標は
+$$-\bunsuu{b^2-4ac}{4a}=-\bunsuu{D}{4a}$$
+
+である. $a>0$のとき, グラフは下に凸であるから, $D>0$であることは, 頂点が$x$軸より下にあることを表しており, このとき, グラフは$x$軸と異なる2点で交わる. このように, 判別式の符号は, \dotuline{頂点と$x$軸の位置関係}を表しているとみることもできる.
+
+\newpage
+\begin{boxnote}
+\name{例題28}
+放物線$y=x^2-4x+m$が$x$軸と異なる2点A, Bで交わり, 線分ABの長さが6であるように, 定数$m$の値を定めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+A, Bの$x$座標は, \daiji{$x^2-4x+m=0$の2つの解}である. その差が線分ABの長さになる.\\
+\name{解答}
+
+放物線が$x$軸と異なる2点で交わるための条件は, $x^2-4x+m=0$の判別式を$D$とすると, $D>0$である.
+$$\bunsuu{D}{4}=(-2)^2-1\cdot m=4-m$$
+
+であるから, $4-m>0$より\hspace{1em}$m<4\ \cdots$\ajMaru{1}
+
+このとき, $x^2-4x+m=0$の解は\hspace{1em}$x=2\pm\sqrt{4-m}$
+
+よって, 線分ABの長さは
+$$(2+\sqrt{4-m})-(2-\sqrt{4-m})=2\sqrt{4-m}$$
+
+これが6であるから, $2\sqrt{4-m}=6$より, $\sqrt{4-m}=3$, すなわち, $4-m=9$
+
+これを解くと\hspace{1em}$m=-5$\hspace{2em}これは\ajMaru{1}を満たす.\\
+
+例題28の線分ABを, 放物線が$x$軸から \daiji{切り取る線分} ということがある.\\
+
+\noindent
+\name{練習42}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $m$を定数とする. 放物線$y=x^2-6x+2m+1$と$x$軸の共有点の個数を調べよ.
+\item 放物線$y=x^2+2x+m$が$x$軸から切り取る線分の長さが4であるように, 定数$m$の値を定めよ.
+\end{enumerate}
+
+\newpage
+次に, 放物線$y=ax^2+bx+c$と直線$y=mx+n$の共有点について考えよう. 共有点は, 両方の図形に含まれる点であるから, その座標$(x,\, y)$は, 2つの方程式をともに満たす. 2.5.2で学習した代入の原理により
+$$\left\{
+\begin{array}{l}
+y=ax^2+bx+c\\
+y=mx+n
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+ax^2+bx+c=mx+n\\
+y=mx+n
+\end{array}
+\right.$$
+
+となるから, 共有点の$x$座標は, 2次方程式
+$$ax^2+bx+c=mx+n\hspace{1em}\text{すなわち}\hspace{1em}ax^2+(b-m)x+(c-n)=0$$
+
+の実数解である. したがって, 共有点の個数は, \dotuline{この2次方程式の判別式}の符号によって決まる.
+
+特に, この2次方程式が重解をもつとき, 直線は放物線に \daiji{接する} といい, その直線を放物線の \daiji{接線}, 共有点を \daiji{接点} という.
+\begin{itembox}[l]{\name{放物線と直線の共有点}}
+放物線$y=ax^2+bx+c$と直線$y=mx+n$の共有点の座標は, \daiji{連立方程式$\left\{
+\begin{array}{l}
+y=ax^2+bx+c\\
+y=mx+n
+\end{array}
+\right.$の実数解}である.\rule[-2em]{0pt}{4.6em}
+\end{itembox}
+
+なお, 直線$x=1$のような$y$軸に平行な直線は, 放物線$y=ax^2+bx+c$とただ1点を共有するが, 放物線に接するとはいわない. すなわち, \dotuline{共有点が1個であること}と\dotuline{接すること}は同じではない.
+
+\newpage
+\begin{boxnote}
+\name{例題29}
+次の放物線と直線の共有点の座標を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2-4x+5,\ y=x+1$
+\item $y=-x^2+4x-2,\ y=2x-1$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+$y$を消去して, $x$についての2次方程式を解く. \daiji{$y$の値は, 直線の方程式に代入}すると求めやすい.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $y$を消去すると\hspace{1em}$x^2-4x+5=x+1$
+
+整理すると, $x^2-5x+4=0$, すなわち, $(x-1)(x-4)=0$となるから\hspace{1em}$x=1,\, 4$
+
+$y=x+1$に代入すると, $x=1$のとき$y=2$, $x=4$のとき$y=5$
+
+よって, 共有点の座標は\hspace{1em}$(1,\, 2),\ (4,\, 5)$
+\item $y$を消去すると\hspace{1em}$-x^2+4x-2=2x-1$
+
+整理すると, $x^2-2x+1=0$, すなわち, $(x-1)^2=0$となるから\hspace{1em}$x=1$
+
+$y=2x-1$に代入すると\hspace{1em}$y=1$
+
+よって, 共有点の座標は\hspace{1em}$(1,\, 1)$
+\end{enumerate}
+\begin{center}
+\unitlength=6mm
+\begin{tabular}{c@{\hspace{3em}}c}
+\begin{zahyou}(-1.8,5.6)(-1,6.6)
+{\thicklines\houbutsusen{1}{2}{1}{-0.2}{4.2}
+\Drawline{(-1.6,-0.6)(5.2,6.2)}}
+\dashline{0.18}(1,0)(1,2)(0,2)
+\dashline{0.18}(4,0)(4,5)(0,5)
+\Put{(1,-0.1)}[s]{$1$}
+\Put{(4,-0.1)}[s]{$4$}
+\Put{(-0.1,2)}[w]{$2$}
+\Put{(-0.15,5)}[w]{$5$}
+\Kuromaru[3pt]{(1,2)}
+\Kuromaru[3pt]{(4,5)}
+\end{zahyou}
+&
+\begin{zahyou}(-1.8,4.8)(-3.2,3.4)
+{\thicklines\houbutsusen{-1}{2}{2}{-0.2}{4.2}
+\Drawline{(-0.9,-2.8)(2,3)}}
+\dashline{0.18}(1,0)(1,1)(0,1)
+\Put{(1.1,-0.1)}[s]{$1$}
+\Put{(-0.1,1)}[w]{$1$}
+\Kuromaru[3pt]{(1,1)}
+\end{zahyou}
+\\
+(1) & (2)
+\end{tabular}
+\end{center}
+
+(2)では, 重解をもつから, 直線は放物線に接しており, 点$(1,\, 1)$は接点である.
+
+\newpage
+\noindent
+\name{練習43}
+次の放物線と直線の共有点の座標を求めよ.
+\begin{edaenumerate}[(1)]
+\item $y=x^2,\ y=x+6$
+\item $y=x^2-3x+5,\ y=x+1$
+\item $y=-x^2+2x+1,\ y=-2x+4$
+\item $y=2x^2+x-1,\ y=3x-1$
+\end{edaenumerate}
+
+\begin{boxnote}
+\name{例題30}
+$m$を定数とする. 放物線$y=x^2$と直線$y=2x+m$の共有点の個数を調べよ. また, 接するときの接点の座標を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$y$を消去した2次方程式の \daiji{判別式の符号}を調べる.\\
+\name{解答}
+
+$y$を消去すると\hspace{1em}$x^2=2x+m$\hspace{1em}すなわち\hspace{1em}$x^2-2x-m=0\ \cdots$\ajMaru{1}
+
+\ajMaru{1}の判別式を$D$とすると
+$$\bunsuu{D}{4}=(-1)^2-1\cdot(-m)=m+1$$
+
+共有点の個数は, \ajMaru{1}の実数解の個数と一致するから
+
+$m>-1$のとき2個, $m=-1$のとき1個, $m<-1$のとき0個
+
+また, 接するのは$D=0$, すなわち, $m=-1$のときである. このとき, \ajMaru{1}は$x^2-2x+1=0$, すなわち, $(x-1)^2=0$となるから\hspace{1em}$x=1$
+
+$y=2x-1$に代入すると$y=1$であるから, 接点の座標は\hspace{1em}$(1,\, 1)$\\
+
+\noindent
+\name{練習44}
+$m$を定数とする. 放物線$y=x^2-3x$と直線$y=x+m$の共有点の個数を調べよ. また, 接するときの接点の座標を求めよ.
+
+\newpage
+\begin{boxnote}
+\name{例題31}
+点$(1,\, -3)$を通り, 放物線$y=x^2$に接する直線の方程式を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$y$軸に平行な直線は接線ではないから, 傾きを$m$とおくことができる. \daiji{接する$\iff D=0$}を利用する.\\
+\name{解答}
+
+$y$軸に平行な直線は, 放物線$y=x^2$に接しないから, 求める直線の傾きを$m$とおくと, 点$(1,\, -3)$を通ることから, その方程式は
+$$y=m(x-1)-3$$
+
+とおける. $y=x^2$と連立して$y$を消去すると
+$$x^2=m(x-1)-3\hspace{1em}\text{すなわち}\hspace{1em}x^2-mx+m+3=0$$
+
+この2次方程式の判別式を$D$とすると
+$$D=(-m)^2-4\cdot 1\cdot(m+3)=m^2-4m-12=(m+2)(m-6)$$
+
+直線が放物線に接するための条件は$D=0$であるから\hspace{1em}$m=-2,\, 6$
+
+$m=-2$のとき\hspace{1em}$y=-2(x-1)-3$\hspace{1em}すなわち\hspace{1em}$y=-2x-1$
+
+$m=6$のとき\hspace{1em}$y=6(x-1)-3$\hspace{1em}すなわち\hspace{1em}$y=6x-9$
+
+よって, 求める直線の方程式は\hspace{1em}$y=-2x-1,\ y=6x-9$\\
+
+\noindent
+\name{練習45}
+点$(0,\, -3)$を通り, 放物線$y=x^2+1$に接する直線の方程式を求めよ.
