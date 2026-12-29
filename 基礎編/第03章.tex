@@ -1647,3 +1647,286 @@ $\mathrm{PQ}\geqq 0$であるから, このときPQも最小となる.
 \noindent
 \name{練習28}
 1辺の長さが6の正方形ABCDの辺AB, BC, CD, DA上に, それぞれ点E, F, G, Hを, $\mathrm{AE}=\mathrm{BF}=\mathrm{CG}=\mathrm{DH}$となるようにとる. 線分EFの長さの最小値を求めよ.
+
+\newpage
+\section{2次関数の決定}
+ここでは, グラフや最大値・最小値についての条件から, 2次関数を求める方法を学習しよう. その準備として, まず, 文字が3つある連立方程式の解き方を学習する.\\
+\dotfill
+\subsection{連立3元1次方程式 (数学I)}
+中学校で, 連立方程式$\left\{
+\begin{array}{l}
+x+y=5\\
+2x-y=1
+\end{array}
+\right.$\rule[-2em]{0pt}{4.6em}など, 文字が2つある1次方程式を組み合わせた連立方程式について学習した. これを \daiji{連立2元1次方程式} という. 同じように, 文字が3つある1次方程式を組み合わせた連立方程式を \daiji{連立3元1次方程式} という.
+
+連立2元1次方程式は, 1つの文字を消去して, 文字が1つの方程式に直して解いた. 連立3元1次方程式も同じように, \dotuline{文字を1つずつ減らしていく}ことによって解くことができる.
+\begin{itembox}[l]{\name{連立3元1次方程式の解き方}}
+\begin{enumerate}[(1)]
+\item 3つの方程式から, \daiji{同じ1つの文字}を消去して, 残りの2つの文字についての方程式を2つ作る.
+\item (1)で作った連立2元1次方程式を解く.
+\item (2)で求めた値をもとの方程式に代入して, (1)で消去した文字の値を求める.
+\end{enumerate}
+\end{itembox}
+
+(1)では, 2つの方程式の組を2組選んで, 同じ文字を消去する. 組によって異なる文字を消去すると, 文字が減らないので注意しよう.
+
+\newpage
+\begin{boxnote}
+\name{例題20}
+連立方程式$\left\{
+\begin{array}{l}
+x+y+z=2\\
+2x-y+z=7\\
+x+2y-2z=-9
+\end{array}
+\right.$を解け.
+\end{boxnote}
+\noindent
+\name{Point}
+係数が簡単な文字を選んで消去する. ここでは, \daiji{$z$を消去する}.\\
+\name{解答}
+$$\left\{
+\begin{array}{ll}
+x+y+z=2 & \cdots\text{\ajMaru{1}}\\
+2x-y+z=7 & \cdots\text{\ajMaru{2}}\\
+x+2y-2z=-9 & \cdots\text{\ajMaru{3}}
+\end{array}
+\right.$$
+
+とおく.
+
+$\text{\ajMaru{2}}-\text{\ajMaru{1}}$より\hspace{1em}$x-2y=5\ \cdots$\ajMaru{4}
+
+$\text{\ajMaru{1}}\times 2+\text{\ajMaru{3}}$より\hspace{1em}$3x+4y=-5\ \cdots$\ajMaru{5}
+
+$\text{\ajMaru{4}}\times 2+\text{\ajMaru{5}}$より\hspace{1em}$5x=5$\hspace{1em}すなわち\hspace{1em}$x=1$
+
+$x=1$を\ajMaru{4}に代入すると, $1-2y=5$より\hspace{1em}$y=-2$
+
+$x=1,\ y=-2$を\ajMaru{1}に代入すると, $1-2+z=2$より\hspace{1em}$z=3$
+
+よって\hspace{1em}$(x,\, y,\, z)=(1,\, -2,\, 3)$\\
+
+求めた値を\ajMaru{2}, \ajMaru{3}の左辺にも代入すると, それぞれ$2+2+3=7$, $1-4-6=-9$となり, 計算が正しいことを確かめることができる.\\
+
+\noindent
+\name{練習29}
+次の連立方程式を解け.
+\begin{edaenumerate}<3>[(1)]
+\item $\left\{
+\begin{array}{l}
+x+y+z=4\\
+2x+y-z=0\\
+x-y+2z=9
+\end{array}
+\right.$
+\item $\left\{
+\begin{array}{l}
+3x+2y-z=1\\
+x-2y+3z=-1\\
+2x+y+2z=5
+\end{array}
+\right.$
+\item $\left\{
+\begin{array}{l}
+x+y=3\\
+y+z=-1\\
+z+x=4
+\end{array}
+\right.$
+\end{edaenumerate}
+
+\newpage
+\subsection*{補足}
+例題20では, \ajMaru{1}, \ajMaru{2}, \ajMaru{3}から\ajMaru{4}, \ajMaru{5}を導いた. 逆に, $\text{\ajMaru{4}}+\text{\ajMaru{1}}$から\ajMaru{2}が, $\text{\ajMaru{5}}-\text{\ajMaru{1}}\times 2$から\ajMaru{3}が得られるので
+$$\left\{
+\begin{array}{l}
+\text{\ajMaru{1}}\\
+\text{\ajMaru{2}}\\
+\text{\ajMaru{3}}
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+\text{\ajMaru{1}}\\
+\text{\ajMaru{4}}\\
+\text{\ajMaru{5}}
+\end{array}
+\right.$$
+
+が成り立つ. すなわち, この変形は同値変形である. 2.5.2で学習した代入の原理と同じように, 右側にも\ajMaru{1}が残っていることに注意しよう. \ajMaru{4}, \ajMaru{5}だけでは$z$の値が定まらないので, 最後に\ajMaru{1}を用いて$z$の値を求めている.
+
+\newpage
+\subsection{2次関数の決定 (数学I)}
+グラフについての条件から, 2次関数を求めることを考えよう. このとき, 与えられた条件に合わせて, 2次関数の式の形を選ぶと, 計算が簡単になる.
+\begin{itembox}[l]{\name{2次関数の式のおき方}}
+\begin{enumerate}[(1)]
+\item 頂点や軸, 最大値や最小値についての条件があるとき\hspace{1em}\daiji{$y=a(x-p)^2+q$}
+\item グラフが通る3点が与えられたとき\hspace{1em}\daiji{$y=ax^2+bx+c$}
+\end{enumerate}
+\end{itembox}
+
+\begin{boxnote}
+\name{例題21}
+グラフが次の条件を満たす2次関数を求めよ.
+\begin{enumerate}[(1)]
+\item 頂点が点$(2,\, -3)$で, 点$(4,\, 5)$を通る.
+\item 軸が直線$x=-1$で, 2点$(0,\, 3),\ (1,\, -3)$を通る.
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{$y=a(x-p)^2+q$}とおいて, わかっている値を代入する.\\
+\name{解答}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item 頂点が点$(2,\, -3)$であるから, 求める2次関数は$y=a(x-2)^2-3$とおける.
+
+グラフが点$(4,\, 5)$を通るから\hspace{1em}$5=a(4-2)^2-3$
+
+これを解くと\hspace{1em}$a=2$
+
+よって\hspace{1em}$y=2(x-2)^2-3$
+\item 軸が直線$x=-1$であるから, 求める2次関数は$y=a(x+1)^2+q$とおける.
+
+グラフが2点$(0,\, 3),\ (1,\, -3)$を通るから
+$$\left\{
+\begin{array}{l}
+3=a(0+1)^2+q\\
+-3=a(1+1)^2+q
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+a+q=3\\
+4a+q=-3
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+a=-2\\
+q=5
+\end{array}
+\right.$$
+
+よって\hspace{1em}$y=-2(x+1)^2+5$
+\end{enumerate}
+
+答えは, 展開して, それぞれ$y=2x^2-8x+5$, $y=-2x^2-4x+3$と書いてもよい.
+
+\newpage
+\noindent
+\name{練習30}
+次の条件を満たす2次関数を求めよ.
+\begin{enumerate}[(1)]
+\item グラフの頂点が点$(-1,\, 4)$で, グラフが点$(1,\, -4)$を通る.
+\item グラフの軸が直線$x=3$で, グラフが2点$(1,\, 3),\ (4,\, -3)$を通る.
+\item $x=2$で最小値$-1$をとり, $x=0$のとき$y=1$である.
+\end{enumerate}
+
+\begin{boxnote}
+\name{例題22}
+グラフが3点$(-1,\, 6),\ (1,\, 0),\ (2,\, 3)$を通る2次関数を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$y=ax^2+bx+c$とおいて, \daiji{$a,\, b,\, c$についての連立3元1次方程式}を作る.\\
+\name{解答}
+
+求める2次関数を$y=ax^2+bx+c$とおく. グラフが3点$(-1,\, 6),\ (1,\, 0),\ (2,\, 3)$を通るから
+$$\left\{
+\begin{array}{ll}
+a-b+c=6 & \cdots\text{\ajMaru{1}}\\
+a+b+c=0 & \cdots\text{\ajMaru{2}}\\
+4a+2b+c=3 & \cdots\text{\ajMaru{3}}
+\end{array}
+\right.$$
+
+$\text{\ajMaru{2}}-\text{\ajMaru{1}}$より, $2b=-6$であるから\hspace{1em}$b=-3$
+
+$\text{\ajMaru{3}}-\text{\ajMaru{2}}$より\hspace{1em}$3a+b=3$
+
+これに$b=-3$を代入して解くと\hspace{1em}$a=2$
+
+$a=2,\ b=-3$を\ajMaru{2}に代入して解くと\hspace{1em}$c=1$
+
+よって\hspace{1em}$y=2x^2-3x+1$\\
+
+\noindent
+\name{練習31}
+グラフが次の3点を通る2次関数を求めよ.
+\begin{edaenumerate}[(1)]
+\item $(-1,\, 1),\ (1,\, 5),\ (2,\, 4)$
+\item $(0,\, 1),\ (1,\, -2),\ (-1,\, 6)$
+\end{edaenumerate}
+
+\newpage
+グラフが通る点のうち2つが$x$軸上の点であるときは, 次のような式のおき方もある.
+
+2次関数$y=ax^2+bx+c$のグラフが, $x$軸上の異なる2点$(\alpha,\, 0),\ (\beta,\, 0)$を通るとすると
+$$\left\{
+\begin{array}{ll}
+a\alpha^2+b\alpha+c=0 & \cdots\text{\ajMaru{1}}\\
+a\beta^2+b\beta+c=0 & \cdots\text{\ajMaru{2}}
+\end{array}
+\right.$$
+
+$\text{\ajMaru{1}}-\text{\ajMaru{2}}$より, $a(\alpha+\beta)(\alpha-\beta)+b(\alpha-\beta)=0$であり, $\alpha\neqq\beta$であるから, 両辺を$\alpha-\beta$で割ると\hspace{1em}$b=-a(\alpha+\beta)$
+
+これを\ajMaru{1}に代入すると\hspace{1em}$c=-a\alpha^2+a(\alpha+\beta)\alpha=a\alpha\beta$
+
+したがって
+$$y=ax^2-a(\alpha+\beta)x+a\alpha\beta=a(x-\alpha)(x-\beta)$$
+
+となる. すなわち, 求める2次関数は \daiji{$y=a(x-\alpha)(x-\beta)$} とおける.\\
+
+\noindent
+\name{例13}
+
+グラフが3点$(-1,\, 0),\ (3,\, 0),\ (1,\, 8)$を通る2次関数を求める.
+
+2点$(-1,\, 0),\ (3,\, 0)$を通るから, 求める2次関数は$y=a(x+1)(x-3)$とおける.
+
+点$(1,\, 8)$を通るから, $8=a\cdot 2\cdot(-2)$より\hspace{1em}$a=-2$
+
+よって\hspace{1em}$y=-2(x+1)(x-3)$\hspace{1em}すなわち\hspace{1em}$y=-2x^2+4x+6$\\
+
+$y=a(x-\alpha)(x-\beta)$の形の式からは, 放物線の軸もすぐにわかる.
+
+$\alpha\neqq\beta$のとき, 放物線$y=a(x-\alpha)(x-\beta)$上の2点$(\alpha,\, 0),\ (\beta,\, 0)$は, $y$座標が等しいので, 放物線の軸に関して対称である. よって, 軸はこの2点を結ぶ線分の中点を通るから, 軸の方程式は
+$$\daiji{x=\bunsuu{\alpha+\beta}{2}}$$
+
+である. なお, $\alpha=\beta$のときは, $y=a(x-\alpha)^2$より, 軸は直線$x=\alpha$であるから, このことは$\alpha=\beta$のときにも成り立つ.
+
+例えば, 例13の放物線の軸は, 直線$x=\bunsuu{-1+3}{2}$, すなわち, 直線$x=1$である.\\
+
+\noindent
+\name{練習32}
+グラフが3点$(-3,\, 0),\ (1,\, 0),\ (2,\, 10)$を通る2次関数を求めよ. また, そのグラフの軸を求めよ.
+
+\newpage
+\begin{boxnote}
+\name{例題23}
+放物線$y=x^2+3x$を平行移動した放物線で, 頂点が直線$y=2x-1$上にあり, 点$(1,\, 4)$を通るものの方程式を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+平行移動しても\daiji{$x^2$の係数は変わらない}. また, 頂点の$x$座標を$p$とおくと, 頂点の$y$座標も$p$で表すことができる.\\
+\name{解答}
+
+与えられた放物線$y=x^2+3x$を平行移動しても$x^2$の係数は変わらないから, 求める放物線の$x^2$の係数は1である.
+
+頂点の$x$座標を$p$とおくと, 頂点は直線$y=2x-1$上にあるから, 頂点は点$(p,\, 2p-1)$である. したがって, 求める放物線の方程式は
+$$y=(x-p)^2+2p-1$$
+
+とおける. この放物線が点$(1,\, 4)$を通るから\hspace{1em}$4=(1-p)^2+2p-1$
+
+整理すると, $p^2=4$となるから\hspace{1em}$p=\pm 2$
+
+$p=2$のとき\hspace{1em}$y=(x-2)^2+3$
+
+$p=-2$のとき\hspace{1em}$y=(x+2)^2-5$
+
+よって\hspace{1em}$y=(x-2)^2+3,\ y=(x+2)^2-5$\\
+
+\noindent
+\name{練習33}
+放物線$y=-x^2+x$を平行移動した放物線で, 頂点が直線$y=x+1$上にあり, 点$(1,\, 2)$を通るものの方程式を求めよ.
