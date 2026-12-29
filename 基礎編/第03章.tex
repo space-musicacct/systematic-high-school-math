@@ -4,6 +4,37 @@
 %一時的に字下げしない　\noindent
 %コラム　\column \\
 
+%放物線 y=a(x-p)^2+q (l≦x≦r) を, 40等分した点を結んでかく (zahyou環境の中で使う)
+%\houbutsusen{a}{p}{q}{l}{r}: 実線 (太くするときは {\thicklines\houbutsusen...})
+%\houbutsutensen[n]{a}{p}{q}{l}{r}: 点線 (nは分割する個数で偶数. 省略すると40. 短い範囲では小さくする)
+\ExplSyntaxOn
+\tl_new:N \l_houbutsu_tl
+\int_new:N \l_houbutsu_int
+\cs_new:Npn \houbutsu_ten:nnnnnn #1#2#3#4#5#6
+  {
+    ( \fp_eval:n { round( (#4)+((#5)-(#4))*(#6)/\l_houbutsu_int , 4 ) } ,
+      \fp_eval:n { round( (#1)*((#4)+((#5)-(#4))*(#6)/\l_houbutsu_int-(#2))^2+(#3) , 4 ) } )
+  }
+\cs_new_protected:Npn \houbutsusen #1#2#3#4#5
+  {
+    \int_set:Nn \l_houbutsu_int { 40 }
+    \tl_clear:N \l_houbutsu_tl
+    \int_step_inline:nnn { 0 } { 40 }
+      { \tl_put_right:Ne \l_houbutsu_tl { \houbutsu_ten:nnnnnn {#1}{#2}{#3}{#4}{#5}{##1} } }
+    \exp_last_unbraced:NV \path \l_houbutsu_tl
+  }
+\NewDocumentCommand \houbutsutensen { O{40} m m m m m }
+  {
+    \int_set:Nn \l_houbutsu_int {#1}
+    \int_step_inline:nnnn { 0 } { 2 } { #1-2 }
+      {
+        \tl_set:Ne \l_houbutsu_tl
+          { \houbutsu_ten:nnnnnn {#2}{#3}{#4}{#5}{#6}{##1} \houbutsu_ten:nnnnnn {#2}{#3}{#4}{#5}{#6}{##1+1} }
+        \exp_last_unbraced:NV \path \l_houbutsu_tl
+      }
+  }
+\ExplSyntaxOff
+
 \chapter{2次関数}
 \vfill
 中学校では, 1次関数$y=ax+b$や, $x$の2乗に比例する関数$y=ax^2$について学習した.
@@ -373,3 +404,109 @@ t=1
 点$(a,\, b)$を$x$軸に関して対称移動すると, 点$(a,\, -b)$に移り, これをさらに$y$軸に関して対称移動すると, 点$(-a,\, -b)$に移る. これは, 点$(a,\, b)$を原点に関して対称移動した点と一致する. すなわち, 原点に関する対称移動は, $x$軸に関する対称移動と$y$軸に関する対称移動を続けて行うことと同じである.
 
 一方, 例題3の(2)で, 対称移動と平行移動の順番を入れ替えると, 点Q$(3,\, 1)$は, 平行移動によって点$(2,\, 5)$に移り, さらに$x$軸に関する対称移動によって点$(2,\, -5)$に移るので, 点$(2,\, 3)$には移らない. このように, \dotuline{移動の順番を入れ替えると, 移動後の点が変わることがある.}
+
+\newpage
+\section{2次関数のグラフ}
+ここでは, 2次関数のグラフと, グラフの平行移動・対称移動について学習しよう.\\
+\dotfill
+\subsection{$x$の2乗に比例する関数の復習 (中学)}
+3.1.1で学習したように, $x$の2次式で表される関数, すなわち, $a,\, b,\, c$を定数, $a\neqq 0$として
+$$y=ax^2+bx+c$$
+
+の形で表される関数を, \daiji{2次関数} という. まず, $b=0,\ c=0$である場合, すなわち, 中学校で学習した関数$y=ax^2$について復習しよう.
+
+\noindent
+\name{例4}
+
+関数$y=2x^2$について, 同じ$x$の値に対する$y$の値は, 関数$y=x^2$の$y$の値の2倍である. 
+
+したがって, $y=2x^2$のグラフは, $y=x^2$のグラフ上の各点について, $y$座標を2倍にした点を集めたものである.
+
+同様に, $y=\bunsuu{1}{2}x^2$のグラフは, $y=x^2$のグラフ上の各点について, $y$座標を$\bunsuu{1}{2}$倍にした点を集めたものである.
+\begin{center}
+\unitlength=8mm
+\begin{zahyou}(-4,5)(-0.8,5.6)
+\houbutsusen{2}{0}{0}{-1.5}{1.5}
+{\thicklines\houbutsusen{1}{0}{0}{-2.1213}{2.1213}}
+\houbutsusen{0.5}{0}{0}{-3}{3}
+\Put{(-1.5,4.6)}[n]{$y=2x^2$}
+\Put{(2.1213,4.6)}[n]{$y=x^2$}
+\Put{(3.05,4.2)}[e]{$y=\bunsuu{1}{2}x^2$}
+\end{zahyou}
+\end{center}
+
+関数$y=ax^2$のグラフの形の曲線を \daiji{放物線} という. 放物線は線対称な図形であり, その対称軸を, 放物線の \daiji{軸} といい, 軸と放物線の交点を, 放物線の \daiji{頂点} という.
+
+\newpage
+$y=ax^2$のグラフは, $a>0$のとき上に開いており, $a<0$のとき下に開いている. このことを, それぞれ \daiji{下に\ruby{凸}{とつ}}, \daiji{上に凸} であるという.
+\begin{center}
+\unitlength=7mm
+\begin{tabular}{c@{\hspace{3em}}c}
+\begin{zahyou}(-2.8,2.8)(-1.2,4.4)
+{\thicklines\houbutsusen{1}{0}{0}{-1.95}{1.95}}
+\put(0.5,3.2){\makebox(0,0){軸}}
+\put(1,-0.6){\makebox(0,0){頂点}}
+\Kuromaru[3pt]{(0,0)}
+\end{zahyou}
+&
+\begin{zahyou}(-2.8,2.8)(-4.2,1.4)
+{\thicklines\houbutsusen{-1}{0}{0}{-1.95}{1.95}}
+\put(0.5,-3.2){\makebox(0,0){軸}}
+\put(1,0.6){\makebox(0,0){頂点}}
+\Kuromaru[3pt]{(0,0)}
+\end{zahyou}
+\\
+$a>0$ (下に凸) & $a<0$ (上に凸)
+\end{tabular}
+\end{center}
+
+$y=ax^2$のグラフの性質をまとめると, 次のようになる.
+\begin{itembox}[l]{\name{$y=ax^2$のグラフ}}
+\begin{enumerate}[(1)]
+\item 軸が$y$軸 (直線$x=0$), 頂点が原点の放物線である.
+\item $a>0$のとき \daiji{下に凸}, $a<0$のとき \daiji{上に凸} である.
+\item $a$の絶対値が大きいほど, グラフの開き方は小さい.
+\end{enumerate}
+\end{itembox}
+
+(1)の, グラフが$y$軸に関して対称であることは, 3.1で学習した内容を用いて, 次のように確かめることができる. 任意の$(s,\, t)\in\mathbb{R}^2$に対して
+\begin{align*}
+\text{点}(s,\, t)\text{が}y=ax^2\text{のグラフ上にある}&\iff t=as^2\\
+&\iff t=a(-s)^2\\
+&\iff \text{点}(-s,\, t)\text{が}y=ax^2\text{のグラフ上にある}
+\end{align*}
+
+すなわち, グラフ上のどの点についても, $y$軸に関して対称な点が, 同じグラフ上にある.
+
+\newpage
+次に, 関数$y=ax^2$の値の変化について考えてみよう.
+
+$a>0$のとき, $x$の値が増加すると, $y$の値は, $x\leqq 0$の範囲では減少し, $x\geqq 0$の範囲では増加する. したがって, $x=0$で最小値0をとり, 最大値はない.
+
+$a<0$のとき, $x$の値が増加すると, $y$の値は, $x\leqq 0$の範囲では増加し, $x\geqq 0$の範囲では減少する. したがって, $x=0$で最大値0をとり, 最小値はない.
+
+このように, \dotuline{頂点を境にして, 増加と減少が入れ替わる.} そのため, 定義域が限られている場合は, 端の点だけでなく, 頂点にも注意する必要がある.
+
+\noindent
+\name{例5}
+関数$y=x^2\ (-1\leqq x\leqq 2)$について, $x=-1$のとき$y=1$, $x=2$のとき$y=4$であり, グラフは次の図の実線部分のようになる.
+\begin{center}
+\unitlength=8mm
+\begin{zahyou}(-3,3.4)(-1,5.4)
+\houbutsutensen{1}{0}{0}{-2.2}{-1}
+\houbutsutensen[8]{1}{0}{0}{2}{2.2}
+{\thicklines\houbutsusen{1}{0}{0}{-1}{2}}
+\dashline{0.15}(-1,0)(-1,1)(0,1)
+\dashline{0.15}(2,0)(2,4)(0,4)
+\Put{(-1,-0.1)}[s]{$-1$}
+\Put{(2,-0.1)}[s]{$2$}
+\Put{(0.1,1.1)}[e]{$1$}
+\Put{(-0.1,4)}[w]{$4$}
+\Kuromaru[3pt]{(-1,1)}
+\Kuromaru[3pt]{(2,4)}
+\end{zahyou}
+\end{center}
+
+よって, 値域は$0\leqq y\leqq 4$であり, $x=2$で最大値4, $x=0$で最小値0をとる.
+
+定義域の両端における$y$の値だけを調べて, 値域を$1\leqq y\leqq 4$としないように注意しよう.
