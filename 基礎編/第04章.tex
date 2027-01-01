@@ -734,3 +734,113 @@ $2(a+b+c)=(a+b+c)k$の両辺を$a+b+c$で割って, $k=2$だけを答えとす�
 \name{練習16}
 次の等式が成り立つとき, この式の値を求めよ.
 $$\bunsuu{a}{b+c}=\bunsuu{b}{c+a}=\bunsuu{c}{a+b}$$
+
+\newpage
+\section{不等式の証明}
+ここでは, 不等式が成り立つことを証明する方法について学習しよう.\\
+\dotfill
+\subsection{不等式の証明 (数学I\hspace{-1.2pt}I)}
+1.5.1で学習した不等式の性質より, 不等式の両辺に同じ数を足しても, 両辺から同じ数を引いても, 不等号の向きは変わらない.
+
+したがって, $A>B$の両辺から$B$を引くと, $A-B>0$が得られる. 逆に, $A-B>0$の両辺に$B$を足すと, $A>B$が得られる. すなわち, 次のことが成り立つ.
+\begin{itembox}[l]{\name{大小関係と差}}
+$A,\, B$を実数とする.
+\begin{enumerate}[(1)]
+\item \daiji{$A>B\iff A-B>0$}
+\item \daiji{$A\geqq B\iff A-B\geqq 0$}
+\end{enumerate}
+\end{itembox}
+
+4.2.1で学習したように, 証明したい命題と同値な命題が真であることを示せば, 証明したい命題も真であるといえる. そこで, 不等式$A>B$を証明するには, \dotuline{差$A-B$が正であること}を示せばよい.
+
+差が正であることを示すには, 差を因数分解するなどして, 符号がわかる形に変形する. このとき, 次のことをよく利用する.
+\begin{shadebox}
+\begin{enumerate}[(1)]
+\item $a>0,\ b>0$ならば\hspace{1em}$a+b>0,\hspace{1em}ab>0,\hspace{1em}\bunsuu{a}{b}>0$\rule[-1em]{0pt}{2.5em}
+\item $a<0,\ b<0$ならば\hspace{1em}$a+b<0,\hspace{1em}ab>0,\hspace{1em}\bunsuu{a}{b}>0$\rule[-1em]{0pt}{2.5em}
+\end{enumerate}
+\end{shadebox}
+
+(1)の$ab>0$と$\bunsuu{a}{b}>0$は, $a>0$の両辺に正の数$b$を掛けたり, 両辺を$b$で割ったりすると得られる.\rule[-1em]{0pt}{2.6em} $a+b>0$は, 次のように証明できる.
+
+\noindent
+\name{証明}
+
+$a>0$の両辺に$b$を足すと\hspace{1em}$a+b>b$
+
+これと$b>0$より, $a+b>b>0$であるから\hspace{1em}$a+b>0$\qed
+
+(2)も, 不等号の向きに注意すると, 同じように証明できる.
+
+\newpage
+\begin{boxnote}
+\name{例題14}
+次の不等式を証明せよ.
+\begin{enumerate}[(1)]
+\item $a>b,\ x>y$のとき\hspace{1em}$ax+by>ay+bx$
+\item $0<a<b,\ c>0$のとき\hspace{1em}$\bunsuu{a+c}{b+c}>\bunsuu{a}{b}$\rule[-1.3em]{0pt}{3.4em}
+\end{enumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+(左辺)$-$(右辺)を変形して, \daiji{正であること}を示す.\\
+\name{証明}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(\text{左辺})-(\text{右辺})=a(x-y)-b(x-y)=(a-b)(x-y)$
+
+$a>b,\ x>y$より, $a-b>0,\ x-y>0$であるから\hspace{1em}$(a-b)(x-y)>0$
+
+よって, $ax+by>ay+bx$が成り立つ.\qed
+\item $(\text{左辺})-(\text{右辺})=\bunsuu{b(a+c)-a(b+c)}{b(b+c)}=\bunsuu{c(b-a)}{b(b+c)}$\rule[-1.5em]{0pt}{3.6em}
+
+$0<a<b,\ c>0$より, $b-a>0,\ b+c>0$であるから\hspace{1em}$\bunsuu{c(b-a)}{b(b+c)}>0$\rule[-1.5em]{0pt}{3.6em}
+
+よって, $\bunsuu{a+c}{b+c}>\bunsuu{a}{b}$が成り立つ.\rule[-1.5em]{0pt}{3.6em}\qed
+\end{enumerate}
+
+(2)は, 食塩$a$ gを含む食塩水$b$ gに, 食塩を$c$ gだけ加えて溶かすと, 濃度が高くなることを表している\footnote[1]{$\text{質量パーセント濃度 }(\%)=\bunsuu{\text{溶質の質量 (g)}}{\text{溶液の質量 (g)}}\times 100,\, \text{溶液の質量 (g)}=\text{溶質の質量 (g)}+\text{溶媒の質量 (g)}$である. 中学校の理科で学習した. 例えば, 100gの水に10gの食塩を溶かした食塩水の濃度は, 食塩は溶質, 水は溶媒, 食塩水は溶液なので, $\bunsuu{10}{100+10}\times 100\fallingdotseq 9.09\%$となる.}.\\
+
+\noindent
+\name{練習17}
+次の不等式を証明せよ.
+\begin{enumerate}[(1)]
+\item $a>1,\ b>1$のとき\hspace{1em}$ab+1>a+b$
+\item $a>b$のとき\hspace{1em}$a>\bunsuu{a+2b}{3}>b$\rule[-1.3em]{0pt}{3.4em}
+\end{enumerate}
+
+\newpage
+差をとる代わりに, 1.5.1で学習した不等式の性質「$a<b,\ b<c$ならば$a<c$」を利用することもできる. すなわち, 次のことが成り立つ.
+\begin{shadebox}
+$$\left\{
+\begin{array}{l}
+A>C\\
+C>B
+\end{array}
+\right.\implies A>B$$
+\end{shadebox}
+
+$A>B$を証明するには, $A$と$B$の\daiji{間に入る$C$}を見つけて, $A>C$と$C>B$を示せばよい. これは, 4.2.1で学習した「$R\implies P$の向き」を用いる証明である.
+
+\begin{boxnote}
+\name{例題15}
+$a>b>0,\ c>d>0$のとき, 不等式$ac>bd$を証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$ac$と$bd$の間に入る式として, \daiji{$bc$}を考える.\\
+\name{証明}
+
+$a>b$の両辺に正の数$c$を掛けると\hspace{1em}$ac>bc$
+
+$c>d$の両辺に正の数$b$を掛けると\hspace{1em}$bc>bd$
+
+よって, $ac>bc>bd$より, $ac>bd$が成り立つ.\qed\\
+
+例題15では, $a,\, b,\, c,\, d$がすべて正であることが重要である. 例えば, $a=1$, \mbox{$b=-2$}, $c=1$, \mbox{$d=-3$}のとき, $a>b,\ c>d$であるが, $ac=1,\ bd=6$となり, $ac>bd$は\dotuline{成り立たない.}
+
+また, $C$のとり方によっては, 証明できないことがある. 決めた$C$について$A>C$と$C>B$が成り立つことは, $A>B$であるための十分条件であるが, 必要条件でないからである. うまくいかないときは, 別の$C$を考えたり, 差をとったりしてみよう.\\
+
+\noindent
+\name{練習18}
+$a>b>0,\ c>d>0$のとき, 不等式$\bunsuu{a}{d}>\bunsuu{b}{c}$を証明せよ.
