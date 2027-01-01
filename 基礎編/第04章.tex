@@ -799,7 +799,7 @@ $0<a<b,\ c>0$より, $b-a>0,\ b+c>0$であるから\hspace{1em}$\bunsuu{c(b-a)}{
 よって, $\bunsuu{a+c}{b+c}>\bunsuu{a}{b}$が成り立つ.\rule[-1.5em]{0pt}{3.6em}\qed
 \end{enumerate}
 
-(2)は, 食塩$a$ gを含む食塩水$b$ gに, 食塩を$c$ gだけ加えて溶かすと, 濃度が高くなることを表している\footnote[1]{$\text{質量パーセント濃度 }(\%)=\bunsuu{\text{溶質の質量 (g)}}{\text{溶液の質量 (g)}}\times 100,\, \text{溶液の質量 (g)}=\text{溶質の質量 (g)}+\text{溶媒の質量 (g)}$である. 中学校の理科で学習した. 例えば, 100 gの水に10 gの食塩を溶かした食塩水の濃度は, 食塩は溶質, 水は溶媒, 食塩水は溶液なので, $\bunsuu{10}{100+10}\times 100\fallingdotseq 9.09\%$となる.}.\\
+(2)は, 食塩$a$ gを含む食塩水$b$ gに, 食塩を$c$ gだけ加えて溶かすと, 濃度が高くなることを表している\footnote[1]{$\text{質量パーセント濃度 }(\%)=\bunsuu{\text{溶質の質量 (g)}}{\text{溶液の質量 (g)}}\times 100,\, \text{溶液の質量 (g)}=\text{溶質の質量 (g)}+\text{溶媒の質量 (g)}$である. 中学校の理科で学習した. 例えば, 100 gの水に食塩を10 gだけ加えて溶かした食塩水の濃度は, 食塩は溶質, 水は溶媒, 食塩水は溶液なので, $\bunsuu{10}{100+10}\times 100\fallingdotseq 9.09\%$となる.}.\\
 
 \noindent
 \name{練習17}
@@ -1090,3 +1090,144 @@ $$|a-b|+|b|\geqq|(a-b)+b|=|a|$$
 \item $|a|+|b|+|c|\geqq|a+b+c|$
 \item $|a-b|+|b-c|\geqq|a-c|$
 \end{edaenumerate}
+
+\newpage
+\subsection{相加平均と相乗平均 (数学I\hspace{-1.2pt}I)}
+
+2つの実数$a,\ b$について, $\bunsuu{a+b}{2}$\rule[-1.2em]{0pt}{3em}を$a$と$b$の \daiji{\ruby{相加平均}{そう|か|へい|きん}} という. 
+
+また, $a>0,\ b>0$のとき, $\sqrt{ab}$を$a$と$b$の \daiji{\ruby{相乗平均}{そう|じょう|へい|きん}} という.
+
+例えば, 2と8の相加平均は$\bunsuu{2+8}{2}=5$\rule[-1.2em]{0pt}{3em}, 相乗平均は$\sqrt{2\cdot 8}=4$であり, 相加平均の方が大きい. 一般に, 次のことが成り立つ\footnote[1]{このことは, $a\geqq 0,\ b\geqq 0$のときにも成り立つ. また, 相加平均の英語がArithmetic Mean, 相乗平均の英語がGeometric Meanであることにちなんで, AM-GM不等式と呼ばれることもある.}.
+\begin{itembox}[l]{\name{相加平均と相乗平均の大小関係}}
+\daiji{$a>0,\ b>0$のとき}
+$$\daiji{\bunsuu{a+b}{2}\geqq\sqrt{ab}}$$
+等号が成り立つのは, $a=b$のときに限る.
+\end{itembox}
+
+\noindent
+\name{証明}
+
+$$(\text{左辺})^2-(\text{右辺})^2=\bunsuu{a^2+2ab+b^2-4ab}{4}=\bunsuu{(a-b)^2}{4}\geqq 0$$
+
+よって\hspace{1em}$\left(\bunsuu{a+b}{2}\right)^2\geqq(\sqrt{ab})^2$\rule[-1.5em]{0pt}{3.6em}
+
+$\bunsuu{a+b}{2}>0,\ \sqrt{ab}>0$であるから\hspace{1em}$\bunsuu{a+b}{2}\geqq\sqrt{ab}$\rule[-1.5em]{0pt}{3.6em}
+
+等号が成り立つための条件は\hspace{1em}$(a-b)^2=0\iff a=b$\qed\\
+
+
+この不等式は, 両辺に2を掛けた \daiji{$a+b\geqq 2\sqrt{ab}$} の形で利用することが多い. 特に, \dotuline{2つの正の数の積が定数になる}とき, 右辺は定数になるから, 和が一定の値以上であることがわかる.
+
+\newpage
+\begin{boxnote}
+\name{例題21}
+$a>0,\ b>0$のとき, 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
+$$(a+b)\left(\bunsuu{1}{a}+\bunsuu{1}{b}\right)\geqq 4$$
+\end{boxnote}
+\noindent
+\name{Point}
+左辺を展開して, \daiji{積が定数になる2つの正の数}を見つける.\\
+\name{証明}
+
+左辺を展開すると
+$$(a+b)\left(\bunsuu{1}{a}+\bunsuu{1}{b}\right)=1+\bunsuu{a}{b}+\bunsuu{b}{a}+1=\bunsuu{a}{b}+\bunsuu{b}{a}+2$$
+
+$\bunsuu{a}{b}>0,\ \bunsuu{b}{a}>0$であるから, 相加平均と相乗平均の大小関係より\rule[-1.5em]{0pt}{3.6em}
+$$\bunsuu{a}{b}+\bunsuu{b}{a}\geqq 2\sqrt{\bunsuu{a}{b}\cdot\bunsuu{b}{a}}=2$$
+
+よって\hspace{1em}$(a+b)\left(\bunsuu{1}{a}+\bunsuu{1}{b}\right)\geqq 2+2=4$\rule[-1.5em]{0pt}{3.6em}
+
+等号が成り立つのは, $\bunsuu{a}{b}=\bunsuu{b}{a}$かつ$a>0,\ b>0$のとき, すなわち, $a=b$のときである.\rule[-1.5em]{0pt}{3.6em}\qed\\
+
+\noindent
+\name{練習23}
+$a>0,\ b>0$のとき, 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
+\begin{edaenumerate}[(1)]
+\item $a+\bunsuu{9}{a}\geqq 6$\rule[-1.5em]{0pt}{3.6em}
+\item $\left(a+\bunsuu{1}{b}\right)\left(b+\bunsuu{1}{a}\right)\geqq 4$
+\end{edaenumerate}
+
+\newpage
+相加平均と相乗平均の大小関係は, 最小値を求めるときにも利用される. ここで, 3.1.1で学習した最小値の定義を思い出そう. $f(x)$の定義域を$D$とすると
+$$m\text{が}f(x)\text{の最小値である}\iff\left\{
+\begin{array}{l}
+\forall x\in D,\ f(x)\geqq m\\
+\exists x\in D,\ f(x)=m
+\end{array}
+\right.$$
+
+である. すなわち, 不等式$f(x)\geqq m$を証明しただけでは, $m$が最小値であるとはいえず, \daiji{等号が成り立つ$x$が存在する}ことも確認しなければならない.
+
+\begin{boxnote}
+\name{例題22}
+$x>0$のとき, $x+\bunsuu{4}{x}$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
+\end{boxnote}
+\noindent
+\name{解答}
+
+$x>0,\ \bunsuu{4}{x}>0$であるから, 相加平均と相乗平均の大小関係より\rule[-1.5em]{0pt}{3.6em}
+$$x+\bunsuu{4}{x}\geqq 2\sqrt{x\cdot\bunsuu{4}{x}}=4$$
+
+等号が成り立つのは, $x=\bunsuu{4}{x}$かつ$x>0$のとき, すなわち, $x=2$のときである.\rule[-1.5em]{0pt}{3.6em}
+
+よって, $x=2$で最小値4をとる.\\
+
+\noindent
+\name{練習24}
+次の式の最小値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $2x+\bunsuu{8}{x}\ (x>0)$\rule[-1.5em]{0pt}{3.6em}
+\item $x+\bunsuu{1}{x-1}\ (x>1)$
+\end{edaenumerate}
+
+\newpage
+\begin{boxnote}
+\name{例題23}
+$x>0,\ y>0$のとき, $(x+y)\left(\bunsuu{1}{x}+\bunsuu{4}{y}\right)$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
+\end{boxnote}
+\noindent
+\name{解答}
+
+展開すると\hspace{1em}$(x+y)\left(\bunsuu{1}{x}+\bunsuu{4}{y}\right)=\bunsuu{4x}{y}+\bunsuu{y}{x}+5$\rule[-1.5em]{0pt}{3.6em}
+
+$\bunsuu{4x}{y}>0,\ \bunsuu{y}{x}>0$であるから, 相加平均と相乗平均の大小関係より\rule[-1.5em]{0pt}{3.6em}
+$$\bunsuu{4x}{y}+\bunsuu{y}{x}+5\geqq 2\sqrt{\bunsuu{4x}{y}\cdot\bunsuu{y}{x}}+5=9$$
+
+等号が成り立つのは, $\bunsuu{4x}{y}=\bunsuu{y}{x}$かつ$x>0,\ y>0$のとき, すなわち, $y=2x$のときである.\rule[-1.5em]{0pt}{3.6em}
+
+これを満たす正の数$x,\, y$は存在する (例えば, $x=1,\ y=2$).
+
+よって, $y=2x$のとき最小値9をとる.
+
+\newpage
+例題23で, 展開せずに, 2つの因数それぞれに大小関係を用いると
+$$x+y\geqq 2\sqrt{xy},\hspace{2em}\bunsuu{1}{x}+\bunsuu{4}{y}\geqq 2\sqrt{\bunsuu{1}{x}\cdot\bunsuu{4}{y}}=\bunsuu{4}{\sqrt{xy}}$$
+
+となり, 両辺をそれぞれ掛けると, 次の不等式が得られる.
+$$(x+y)\left(\bunsuu{1}{x}+\bunsuu{4}{y}\right)\geqq 8$$
+
+この不等式は正しいが, 8は\dotuline{最小値ではない.}
+
+実際, 等号が成り立つための条件は, $x>0,\ y>0$のもとで
+$$\left\{
+\begin{array}{l}
+x=y\\[0.4em]
+\bunsuu{1}{x}=\bunsuu{4}{y}
+\end{array}
+\right.\iff\left\{
+\begin{array}{l}
+x=y\\
+y=4x
+\end{array}
+\right.$$
+
+であるが, これを満たす正の数$x,\, y$は\dotuline{存在しない.} すなわち, 最小値の定義のうち, $\forall$の条件は成り立つが, $\exists$の条件が成り立たないのである.\\
+
+\noindent
+\name{練習25}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $x>0,\ y>0$のとき, $(x+4y)\left(\bunsuu{1}{x}+\bunsuu{1}{y}\right)$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
+\item $x>0,\ y>0,\ 2x+y=6$のとき, 相加平均と相乗平均の大小関係を用いて, $xy$の最大値を求めよ.
+\end{enumerate}
