@@ -799,7 +799,7 @@ $0<a<b,\ c>0$より, $b-a>0,\ b+c>0$であるから\hspace{1em}$\bunsuu{c(b-a)}{
 よって, $\bunsuu{a+c}{b+c}>\bunsuu{a}{b}$が成り立つ.\rule[-1.5em]{0pt}{3.6em}\qed
 \end{enumerate}
 
-(2)は, 食塩$a$ gを含む食塩水$b$ gに, 食塩を$c$ gだけ加えて溶かすと, 濃度が高くなることを表している\footnote[1]{$\text{質量パーセント濃度 }(\%)=\bunsuu{\text{溶質の質量 (g)}}{\text{溶液の質量 (g)}}\times 100,\, \text{溶液の質量 (g)}=\text{溶質の質量 (g)}+\text{溶媒の質量 (g)}$である. 中学校の理科で学習した. 例えば, 100gの水に10gの食塩を溶かした食塩水の濃度は, 食塩は溶質, 水は溶媒, 食塩水は溶液なので, $\bunsuu{10}{100+10}\times 100\fallingdotseq 9.09\%$となる.}.\\
+(2)は, 食塩$a$ gを含む食塩水$b$ gに, 食塩を$c$ gだけ加えて溶かすと, 濃度が高くなることを表している\footnote[1]{$\text{質量パーセント濃度 }(\%)=\bunsuu{\text{溶質の質量 (g)}}{\text{溶液の質量 (g)}}\times 100,\, \text{溶液の質量 (g)}=\text{溶質の質量 (g)}+\text{溶媒の質量 (g)}$である. 中学校の理科で学習した. 例えば, 100 gの水に10 gの食塩を溶かした食塩水の濃度は, 食塩は溶質, 水は溶媒, 食塩水は溶液なので, $\bunsuu{10}{100+10}\times 100\fallingdotseq 9.09\%$となる.}.\\
 
 \noindent
 \name{練習17}
@@ -844,3 +844,120 @@ $c>d$の両辺に正の数$b$を掛けると\hspace{1em}$bc>bd$
 \noindent
 \name{練習18}
 $a>b>0,\ c>d>0$のとき, 不等式$\bunsuu{a}{d}>\bunsuu{b}{c}$を証明せよ.
+
+\newpage
+\subsection{実数の2乗と不等式 (数学I\hspace{-1.2pt}I)}
+$a$を実数とする. $a>0$のときも, $a<0$のときも, 4.3.1で学習したことから, $a^2=a\cdot a>0$である. また, $a=0$のとき$a^2=0$である. したがって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{実数の2乗}}
+$a,\, b$を実数とする.
+\begin{enumerate}[(1)]
+\item \daiji{$a^2\geqq 0$}\hspace{2em}等号について\hspace{1em}$a^2=0\iff a=0$
+\item \daiji{$a^2+b^2\geqq 0$}\hspace{2em}等号について\hspace{1em}$a^2+b^2=0\iff\left\{
+\begin{array}{l}
+a=0\\
+b=0
+\end{array}
+\right.$\rule[-1.6em]{0pt}{3.8em}
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{(2)の証明}
+
+$a^2\geqq 0$の両辺に$b^2$を足すと\hspace{1em}$a^2+b^2\geqq b^2$
+
+これと$b^2\geqq 0$より\hspace{1em}$a^2+b^2\geqq 0$
+
+次に, 等号について考える. $a=b=0$のとき, $a^2+b^2=0$である.
+
+逆に, $a^2+b^2=0$のとき, $a^2+b^2\geqq b^2\geqq 0$より, $b^2=0$である. このとき, $a^2=0$でもあるから, $a=b=0$である.\qed\\
+
+3つ以上の実数についても, 同じことが成り立つ. 例えば, $a^2+b^2+c^2\geqq 0$であり, 等号が成り立つのは, $a=b=c=0$のときに限る.
+
+このように, $\geqq$を含む不等式では, \dotuline{等号がどのようなときに成り立つか}も調べておくことが大切である. 不等式$A\geqq B$の等号が成り立つ条件は, $A-B=0$を同値変形することによって求められる.
+
+\newpage
+\begin{boxnote}
+\name{例題16}
+次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
+\begin{edaenumerate}[(1)]
+\item $a^2+b^2\geqq ab$
+\item $a^2+b^2+c^2\geqq ab+bc+ca$
+\end{edaenumerate}
+\end{boxnote}
+\noindent
+\name{Point}
+(左辺)$-$(右辺)を, \daiji{2乗の和の形}に変形する. (1)は, $a$について平方完成する.\\
+\name{証明}
+\vspace{-1em}
+\begin{enumerate}[(1)]
+\item $(\text{左辺})-(\text{右辺})=a^2-ab+b^2=\left(a-\bunsuu{b}{2}\right)^2+\bunsuu{3}{4}b^2\geqq 0$\rule[-1.5em]{0pt}{3.6em}
+
+よって, $a^2+b^2\geqq ab$が成り立つ.
+
+等号が成り立つための条件は
+$$\left(a-\bunsuu{b}{2}\right)^2+\bunsuu{3}{4}b^2=0\iff\left\{
+\begin{array}{l}
+a-\bunsuu{b}{2}=0\\[0.6em]
+b=0
+\end{array}
+\right.\iff a=b=0$$
+
+したがって, 等号が成り立つのは, $a=b=0$のときである.\qed
+\item 練習11の(2)の等式より
+$$(\text{左辺})-(\text{右辺})=\bunsuu{1}{2}\{(a-b)^2+(b-c)^2+(c-a)^2\}\geqq 0$$
+
+よって, $a^2+b^2+c^2\geqq ab+bc+ca$が成り立つ.
+
+等号が成り立つのは, $a-b=0,\ b-c=0,\ c-a=0$がすべて成り立つとき, すなわち, $a=b=c$のときである.\qed
+\end{enumerate}
+
+\noindent
+\name{練習19}
+次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
+\begin{edaenumerate}[(1)]
+\item $x^2+5y^2\geqq 4xy$
+\item $a^2+b^2+1\geqq ab+a+b$
+\end{edaenumerate}
+
+\newpage
+4.2.1の例題8で証明した等式を利用すると, 次の重要な不等式が得られる.
+\begin{itembox}[l]{\name{コーシー・シュワルツの不等式}}
+$a,\, b,\, x,\, y$を実数とすると
+$$\daiji{(a^2+b^2)(x^2+y^2)\geqq(ax+by)^2}$$
+等号が成り立つのは, $ay=bx$のときに限る.
+\end{itembox}
+
+\noindent
+\name{証明}
+
+例題8より, $(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$であるから
+$$(\text{左辺})-(\text{右辺})=(ay-bx)^2\geqq 0$$
+
+よって, 不等式が成り立つ. また, 等号が成り立つための条件は
+$$(ay-bx)^2=0\iff ay-bx=0\iff ay=bx$$
+
+である.\qed
+
+\begin{boxnote}
+\name{例題17}
+$x+y=4$のとき, コーシー・シュワルツの不等式を用いて, $x^2+y^2$の最小値を求めよ.
+\end{boxnote}
+\noindent
+\name{Point}
+$x+y=1\cdot x+1\cdot y$とみて, \daiji{$a=b=1$}とする.\\
+\name{解答}
+
+コーシー・シュワルツの不等式より\hspace{1em}$(1^2+1^2)(x^2+y^2)\geqq(1\cdot x+1\cdot y)^2$
+
+$x+y=4$であるから\hspace{1em}$2(x^2+y^2)\geqq 16$\hspace{2em}よって\hspace{1em}$x^2+y^2\geqq 8$
+
+等号が成り立つのは, $y=x$のときである. これと$x+y=4$より\hspace{1em}$x=y=2$
+
+したがって, $x=2,\ y=2$で最小値8をとる.\\
+
+これは, 3.3.3の例題17の(1)と同じ問題である. そこでは, $y$を消去して2次関数の最小値を求めた. 2つの方法を比べてみよう.\\
+
+\noindent
+\name{練習20}
+$2x+3y=13$のとき, $x^2+y^2$の最小値を求めよ.
