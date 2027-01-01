@@ -961,3 +961,132 @@ $x+y=4$であるから\hspace{1em}$2(x^2+y^2)\geqq 16$\hspace{2em}よって\hspa
 \noindent
 \name{練習20}
 $2x+3y=13$のとき, $x^2+y^2$の最小値を求めよ.
+
+\newpage
+\subsection{平方の大小と不等式 (数学I\hspace{-1.2pt}I)}
+根号や絶対値を含む式は, そのまま差をとっても, 符号がわかりにくいことが多い. このようなときは, 両辺を2乗して比べるとよい.
+
+3.3.3では, $A\geqq 0,\ B\geqq 0$のとき, $A\leqq B\iff A^2\leqq B^2$が成り立つことを証明した. この両辺の否定をとると, $A>B\iff A^2>B^2$が得られる. したがって, 次のことが成り立つ.
+\begin{itembox}[l]{\name{平方の大小}}
+\daiji{$A\geqq 0,\ B\geqq 0$のとき}
+\begin{enumerate}[(1)]
+\item \daiji{$A>B\iff A^2>B^2$}
+\item \daiji{$A\geqq B\iff A^2\geqq B^2$}
+\end{enumerate}
+\end{itembox}
+
+これは, 関数$y=x^2\ (x\geqq 0)$のグラフが, 次の図の実線部分のように右上がりであることを表している.
+\begin{center}
+\unitlength=7mm
+\begin{zahyou}(-2.7,3)(-0.8,5)
+\houbutsutensen{1}{0}{0}{-2.15}{0}
+{\thicklines\houbutsusen{1}{0}{0}{0}{2.15}}
+\dashline{0.15}(1.2,0)(1.2,1.44)(0,1.44)
+\dashline{0.15}(1.9,0)(1.9,3.61)(0,3.61)
+\Put{(1.2,-0.1)}[s]{$B$}
+\Put{(1.9,-0.1)}[s]{$A$}
+\Put{(-0.1,1.44)}[w]{$B^2$}
+\Put{(-0.1,3.61)}[w]{$A^2$}
+\Kuromaru[3pt]{(1.2,1.44)}
+\Kuromaru[3pt]{(1.9,3.61)}
+\end{zahyou}
+\end{center}
+
+一方, $x<0$の範囲では, グラフは点線部分のように右下がりであるから, \mbox{$A\geqq 0,\ B\geqq 0$}という条件を忘れてはならない. 例えば, $A=-3,\ B=2$のとき, $A^2>B^2$であるが, $A<B$である.
+
+\newpage
+\begin{boxnote}
+\name{例題18}
+$a>0,\ b>0$のとき, 不等式$\sqrt{a}+\sqrt{b}>\sqrt{a+b}$を証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+両辺が正であることを確認して, \daiji{2乗の差}が正であることを示す.\\
+\name{証明}
+\begin{align*}
+(\text{左辺})^2-(\text{右辺})^2&=(\sqrt{a}+\sqrt{b})^2-(\sqrt{a+b})^2\\
+&=(a+2\sqrt{ab}+b)-(a+b)=2\sqrt{ab}>0
+\end{align*}
+
+よって\hspace{1em}$(\sqrt{a}+\sqrt{b})^2>(\sqrt{a+b})^2$
+
+$\sqrt{a}+\sqrt{b}>0,\ \sqrt{a+b}>0$であるから\hspace{1em}$\sqrt{a}+\sqrt{b}>\sqrt{a+b}$\qed\\
+
+\noindent
+\name{練習21}
+$a>b>0$のとき, 不等式$\sqrt{a-b}>\sqrt{a}-\sqrt{b}$を証明せよ.\\
+
+次に, 絶対値を含む不等式を考えよう. まず, 絶対値について, 次のことが成り立つ.
+\begin{itembox}[l]{\name{絶対値の性質}}
+$a,\, b$を実数とする.
+\begin{enumerate}[(1)]
+\item \daiji{$|a|^2=a^2$}
+\item \daiji{$|ab|=|a||b|$}
+\item \daiji{$|a|\geqq a$}\hspace{2em}等号が成り立つのは, $a\geqq 0$のときに限る.
+\end{enumerate}
+\end{itembox}
+
+\noindent
+\name{証明}
+
+(1)\hspace{0.5em}$a\geqq 0$のとき$|a|^2=a^2$, $a<0$のとき$|a|^2=(-a)^2=a^2$である.
+
+(2)\hspace{0.5em}(1)より
+$$(|a||b|)^2=|a|^2|b|^2=a^2b^2=(ab)^2=|ab|^2$$
+
+$|ab|\geqq 0,\ |a||b|\geqq 0$であるから\hspace{1em}$|ab|=|a||b|$
+
+(3)\hspace{0.5em}$a\geqq 0$のとき$|a|=a$, $a<0$のとき$|a|>0>a$である.\qed\\
+
+(2)の証明では, 2.5.1で学習した「$A\geqq 0,\ B\geqq 0$のとき, $A=B\iff A^2=B^2$」を用いた.
+
+\newpage
+\begin{boxnote}
+\name{例題19}
+不等式$|a|+|b|\geqq|a+b|$を証明せよ. また, 等号が成り立つときを調べよ.
+\end{boxnote}
+\noindent
+\name{Point}
+両辺は0以上であるから, \daiji{2乗の差}を考える. $|a|^2=a^2$を用いると, 絶対値記号を減らすことができる.\\
+\name{証明}
+\begin{align*}
+(\text{左辺})^2-(\text{右辺})^2&=(|a|+|b|)^2-|a+b|^2\\
+&=(|a|^2+2|a||b|+|b|^2)-(a+b)^2\\
+&=(a^2+2|ab|+b^2)-(a^2+2ab+b^2)\\
+&=2(|ab|-ab)\geqq 0
+\end{align*}
+
+よって\hspace{1em}$(|a|+|b|)^2\geqq|a+b|^2$
+
+$|a|+|b|\geqq 0,\ |a+b|\geqq 0$であるから\hspace{1em}$|a|+|b|\geqq|a+b|$
+
+等号が成り立つのは, $|ab|=ab$のとき, すなわち, $ab\geqq 0$のときである.\qed\\
+
+$ab\geqq 0$とは, $a$と$b$が同符号であるか, 少なくとも一方が0であるということである. 例えば, $a=3,\ b=-2$のとき, $|a|+|b|=5,\ |a+b|=1$となり, 等号は成り立たない.
+
+この不等式は \daiji{三角不等式} と呼ばれ, 〔図形編〕のベクトルなどでも, 同じ形の不等式が現れる.
+
+\newpage
+\begin{boxnote}
+\name{例題20}
+不等式$|a-b|\geqq|a|-|b|$を証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+右辺は負になることがあるので, すぐに2乗して比べることはできない. $a=(a-b)+b$とみて, \daiji{例題19の不等式を利用する}.\\
+\name{証明}
+
+例題19の不等式の$a$を$a-b$に置き換えると
+$$|a-b|+|b|\geqq|(a-b)+b|=|a|$$
+
+両辺から$|b|$を引いて\hspace{1em}$|a-b|\geqq|a|-|b|$\qed\\
+
+例題19の不等式は, すべての実数$a,\, b$について成り立つから, $a$を$a-b$に置き換えた不等式も成り立つ. このように, \dotuline{既に証明した不等式の文字を置き換える}ことは, 不等式を証明するときの有力な方法である.\\
+
+\noindent
+\name{練習22}
+例題19の不等式を利用して, 次の不等式を証明せよ.
+\begin{edaenumerate}[(1)]
+\item $|a|+|b|+|c|\geqq|a+b+c|$
+\item $|a-b|+|b-c|\geqq|a-c|$
+\end{edaenumerate}
