@@ -1231,3 +1231,225 @@ y=4x
 \item $x>0,\ y>0$のとき, $(x+4y)\left(\bunsuu{1}{x}+\bunsuu{1}{y}\right)$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
 \item $x>0,\ y>0,\ 2x+y=6$のとき, 相加平均と相乗平均の大小関係を用いて, $xy$の最大値を求めよ.
 \end{enumerate}
+
+\newpage
+\noindent
+\column
+
+\vspace{-1.8em}
+\section*{半円で見るAM-GM不等式 (数学I\hspace{-1.2pt}I 発展)}
+\addcontentsline{toc}{subsection}{Column　半円で見るAM-GM不等式 (数学I\hspace{-1.2pt}I 発展)}
+4.3.4で学習した相加平均と相乗平均の大小関係 (AM-GM不等式) を, 図形を用いて捉えてみよう.
+
+$a>0,\ b>0$とする. 次の図のように, 線分AB上に$\mathrm{AH}=a,\ \mathrm{HB}=b$となる点Hをとり, 線分ABを直径とする半円の中心をOとする. また, Hを通りABに垂直な直線と, 半円の弧との交点をCとする.
+\begin{center}
+\unitlength=10mm
+\begin{picture}(7.4,4.9)(-3.7,-1.4)
+{\thicklines\path(3.000,0.000)(2.996,0.157)(2.984,0.314)(2.963,0.469)(2.934,0.624)(2.898,0.776)(2.853,0.927)(2.801,1.075)(2.741,1.220)(2.673,1.362)(2.598,1.500)(2.516,1.634)(2.427,1.763)(2.331,1.888)(2.229,2.007)(2.121,2.121)(2.007,2.229)(1.888,2.331)(1.763,2.427)(1.634,2.516)(1.500,2.598)(1.362,2.673)(1.220,2.741)(1.075,2.801)(0.927,2.853)(0.776,2.898)(0.624,2.934)(0.469,2.963)(0.314,2.984)(0.157,2.996)(0.000,3.000)(-0.157,2.996)(-0.314,2.984)(-0.469,2.963)(-0.624,2.934)(-0.776,2.898)(-0.927,2.853)(-1.075,2.801)(-1.220,2.741)(-1.362,2.673)(-1.500,2.598)(-1.634,2.516)(-1.763,2.427)(-1.888,2.331)(-2.007,2.229)(-2.121,2.121)(-2.229,2.007)(-2.331,1.888)(-2.427,1.763)(-2.516,1.634)(-2.598,1.500)(-2.673,1.362)(-2.741,1.220)(-2.801,1.075)(-2.853,0.927)(-2.898,0.776)(-2.934,0.624)(-2.963,0.469)(-2.984,0.314)(-2.996,0.157)(-3.000,0.000)
+\path(-3,0)(3,0)}
+\put(-3.1,0){\makebox(0,0)[r]{A}}
+\put(3.1,0){\makebox(0,0)[l]{B}}
+\put(0,0){\circle*{0.12}}
+\put(0,-0.12){\makebox(0,0)[t]{O}}
+\put(1.8,-0.12){\makebox(0,0)[t]{H}}
+\put(1.9,2.45){\makebox(0,0)[lb]{C}}
+\path(-3,-0.6)(-3,-1)
+\path(1.8,-0.6)(1.8,-1)
+\path(3,-0.6)(3,-1)
+\put(-0.6,-0.8){\vector(1,0){2.4}}
+\put(-0.6,-0.8){\vector(-1,0){2.4}}
+\put(2.4,-0.8){\vector(1,0){0.6}}
+\put(2.4,-0.8){\vector(-1,0){0.6}}
+\put(-0.6,-0.9){\makebox(0,0)[t]{$a$}}
+\put(2.4,-0.9){\makebox(0,0)[t]{$b$}}
+\path(-3,0)(1.8,2.4)(3,0)
+\path(0,0)(1.8,2.4)
+{\thicklines\path(1.8,0)(1.8,2.4)}
+\path(1.600,0.000)(1.600,0.200)(1.800,0.200)
+\path(1.621,2.311)(1.711,2.132)(1.889,2.221)
+\end{picture}
+\end{center}
+
+半円の弧に対する円周角は$90^{\circ}$であるから, $\angle\mathrm{ACB}=90^{\circ}$である. よって
+$$\angle\mathrm{ACH}=90^{\circ}-\angle\mathrm{BCH}=\angle\mathrm{CBH}$$
+
+また\hspace{1em}$\angle\mathrm{AHC}=\angle\mathrm{CHB}=90^{\circ}$
+
+したがって, $\sankaku{ACH}$と$\sankaku{CBH}$において, 2組の角がそれぞれ等しいから
+$$\sankaku{ACH} \souzi \sankaku{CBH}$$
+
+よって, $\mathrm{AH}:\mathrm{CH}=\mathrm{CH}:\mathrm{BH}$より, $\mathrm{CH}^2=ab$となるから\hspace{1em}$\mathrm{CH}=\sqrt{ab}$
+
+一方, OCは半円の半径であるから\hspace{1em}$\mathrm{OC}=\bunsuu{a+b}{2}$
+
+すなわち, \daiji{相加平均は半円の半径, 相乗平均は線分CHの長さ}である.
+
+$a\neqq b$のとき, OCは直角三角形OCHの斜辺であるから, $\mathrm{OC}>\mathrm{CH}$である. 
+
+$a=b$のとき, HはOと一致するから, $\mathrm{OC}=\mathrm{CH}$である. 
+
+よって
+$$\bunsuu{a+b}{2}\geqq\sqrt{ab}$$
+
+が成り立ち, 等号が成り立つのは$a=b$のときに限ることがわかる.
+
+\newpage
+平均には, 相加平均と相乗平均のほかに, 次のようなものもある.
+\begin{itembox}[l]{\name{調和平均と2乗平均}}
+$a>0,\ b>0$のとき
+\begin{enumerate}[(1)]
+\item $\bunsuu{2ab}{a+b}$を, $a$と$b$の \daiji{\ruby{調和平均}{ちょう|わ|へい|きん}} という.\rule[-1.3em]{0pt}{3.2em}
+\item $\sqrt{\bunsuu{a^2+b^2}{2}}$を, $a$と$b$の \daiji{2乗平均} という.\rule[-1.5em]{0pt}{3.8em}
+\end{enumerate}
+\end{itembox}
+
+例えば, 同じ道のりを, 行きは時速$a$ km, 帰りは時速$b$ kmで往復するとき, 往復の平均の速さは, 時速$\bunsuu{2ab}{a+b}$ kmである.\rule[-1.3em]{0pt}{3.2em}
+
+これらも, 同じ半円の中に現れる. $a\neqq b$のとき, HからOCに垂線HDを引き, Oを通りABに垂直な直線と, 半円の弧との交点をMとする.
+\begin{center}
+\unitlength=10mm
+\begin{picture}(7.4,4.9)(-3.7,-1.4)
+{\thicklines\path(3.000,0.000)(2.996,0.157)(2.984,0.314)(2.963,0.469)(2.934,0.624)(2.898,0.776)(2.853,0.927)(2.801,1.075)(2.741,1.220)(2.673,1.362)(2.598,1.500)(2.516,1.634)(2.427,1.763)(2.331,1.888)(2.229,2.007)(2.121,2.121)(2.007,2.229)(1.888,2.331)(1.763,2.427)(1.634,2.516)(1.500,2.598)(1.362,2.673)(1.220,2.741)(1.075,2.801)(0.927,2.853)(0.776,2.898)(0.624,2.934)(0.469,2.963)(0.314,2.984)(0.157,2.996)(0.000,3.000)(-0.157,2.996)(-0.314,2.984)(-0.469,2.963)(-0.624,2.934)(-0.776,2.898)(-0.927,2.853)(-1.075,2.801)(-1.220,2.741)(-1.362,2.673)(-1.500,2.598)(-1.634,2.516)(-1.763,2.427)(-1.888,2.331)(-2.007,2.229)(-2.121,2.121)(-2.229,2.007)(-2.331,1.888)(-2.427,1.763)(-2.516,1.634)(-2.598,1.500)(-2.673,1.362)(-2.741,1.220)(-2.801,1.075)(-2.853,0.927)(-2.898,0.776)(-2.934,0.624)(-2.963,0.469)(-2.984,0.314)(-2.996,0.157)(-3.000,0.000)
+\path(-3,0)(3,0)}
+\put(-3.1,0){\makebox(0,0)[r]{A}}
+\put(3.1,0){\makebox(0,0)[l]{B}}
+\put(0,0){\circle*{0.12}}
+\put(0,-0.12){\makebox(0,0)[t]{O}}
+\put(1.8,-0.12){\makebox(0,0)[t]{H}}
+\put(1.9,2.45){\makebox(0,0)[lb]{C}}
+\path(-3,-0.6)(-3,-1)
+\path(1.8,-0.6)(1.8,-1)
+\path(3,-0.6)(3,-1)
+\put(-0.6,-0.8){\vector(1,0){2.4}}
+\put(-0.6,-0.8){\vector(-1,0){2.4}}
+\put(2.4,-0.8){\vector(1,0){0.6}}
+\put(2.4,-0.8){\vector(-1,0){0.6}}
+\put(-0.6,-0.9){\makebox(0,0)[t]{$a$}}
+\put(2.4,-0.9){\makebox(0,0)[t]{$b$}}
+\path(0,0)(0,3)
+\path(0,0)(1.8,2.4)
+\path(1.8,0)(1.8,2.4)
+\path(1.8,0)(0.648,0.864)
+\path(0,3)(1.8,0)
+\put(0,3.1){\makebox(0,0)[b]{M}}
+\put(0.55,0.95){\makebox(0,0)[rb]{D}}
+\path(2.000,0.000)(2.000,0.200)(1.800,0.200)
+\path(-0.200,0.000)(-0.200,0.200)(0.000,0.200)
+\path(0.750,1.000)(0.886,0.898)(0.784,0.762)
+\end{picture}
+\end{center}
+
+直角三角形CDHと直角三角形CHOにおいて, 鋭角である$\angle\mathrm{C}$が共通であり, 直角を含む2組の角がそれぞれ等しいから\hspace{1em}$\sankaku{CDH} \souzi \sankaku{CHO}$
+
+よって, $\mathrm{CD}:\mathrm{CH}=\mathrm{CH}:\mathrm{CO}$より\hspace{1em}$\mathrm{CD}=\bunsuu{\mathrm{CH}^2}{\mathrm{CO}}=ab\div\bunsuu{a+b}{2}=\bunsuu{2ab}{a+b}$
+
+また, $\mathrm{OM}=\bunsuu{a+b}{2},\ \mathrm{OH}=\bunsuu{|a-b|}{2}$であるから, 三平方の定理より\rule[-1.3em]{0pt}{3.2em}
+$$\mathrm{MH}=\sqrt{\left(\bunsuu{a+b}{2}\right)^2+\left(\bunsuu{a-b}{2}\right)^2}=\sqrt{\bunsuu{a^2+b^2}{2}}$$
+
+直角三角形では斜辺が最も長いから, $\mathrm{CD}<\mathrm{CH}<\mathrm{OC}=\mathrm{OM}<\mathrm{MH}$である. $a=b$のとき, 4つの平均はすべて$a$に等しいから, 次の不等式が成り立つ.
+$$\daiji{\bunsuu{2ab}{a+b}\leqq\sqrt{ab}\leqq\bunsuu{a+b}{2}\leqq\sqrt{\bunsuu{a^2+b^2}{2}}}$$
+
+等号が成り立つのは, いずれも$a=b$のときに限る.
+
+\newpage
+\section*{章末問題}
+\addcontentsline{toc}{section}{章末問題}
+\markright{章末問題}
+\dotfill
+\subsection*{A　標準問題}
+
+\noindent
+\name{問題1}
+次の等式が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
+\begin{enumerate}[(1)]
+\item $a(x-2)^2+b(x-2)+c=3x^2-7x+5$
+\item $\bunsuu{2x^2+x+1}{x(x+1)^2}=\bunsuu{a}{x}+\bunsuu{b}{x+1}+\bunsuu{c}{(x+1)^2}$\rule[-1.5em]{0pt}{3.6em}
+\end{enumerate}
+
+\noindent
+\name{問題2}
+等式$(k+2)x+(3k+1)y+k-3=0$が, $k$の値によらず常に成り立つような$x,\, y$の値を求めよ.\\
+
+\noindent
+\name{問題3}
+次の計算をせよ.
+$$\bunsuu{1}{x(x+3)}+\bunsuu{1}{(x+3)(x+6)}+\bunsuu{1}{(x+6)(x+9)}$$
+
+\noindent
+\name{問題4}
+$a+b+c=0$のとき, 次の等式を証明せよ. ただし, (2)では, $abc\neqq 0$とする.
+\begin{enumerate}[(1)]
+\item $a^2+b^2+c^2=-2(ab+bc+ca)$
+\item $a\left(\bunsuu{1}{b}+\bunsuu{1}{c}\right)+b\left(\bunsuu{1}{c}+\bunsuu{1}{a}\right)+c\left(\bunsuu{1}{a}+\bunsuu{1}{b}\right)=-3$\rule[-1.5em]{0pt}{3.6em}
+\end{enumerate}
+
+\noindent
+\name{問題5}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $\bunsuu{a}{b}=\bunsuu{c}{d}=\bunsuu{e}{f}$のとき, 等式$\bunsuu{a+2c+3e}{b+2d+3f}=\bunsuu{a}{b}$\rule[-1.3em]{0pt}{3.2em}を証明せよ. ただし, 分母は0でないとする.
+\item $\bunsuu{x+y}{3}=\bunsuu{y+z}{4}=\bunsuu{z+x}{5}\neqq 0$のとき, $\bunsuu{xy+yz+zx}{x^2+y^2+z^2}$の値を求めよ.\rule[-1.5em]{0pt}{3.6em}
+\end{enumerate}
+
+\newpage
+\noindent
+\name{問題6}
+次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
+\begin{edaenumerate}[(1)]
+\item $2(x^2+y^2)\geqq(x+y)^2$
+\item $x^2+2xy+3y^2-4y+2\geqq 0$\\
+\end{edaenumerate}
+
+\noindent
+\name{問題7}
+$a>0,\ b>0$のとき, 不等式$\sqrt{2(a+b)}\geqq\sqrt{a}+\sqrt{b}$を証明せよ. また, 等号が成り立つときを調べよ.\\
+
+\noindent
+\name{問題8}
+次の式の最小値を求めよ.
+\begin{edaenumerate}[(1)]
+\item $3x+\bunsuu{12}{x}\ (x>0)$\rule[-1.5em]{0pt}{3.6em}
+\item $\bunsuu{x^2}{x-2}\ (x>2)$
+\end{edaenumerate}
+
+\subsection*{B　発展問題}
+
+\noindent
+\name{問題9}
+$x+y-2z=3,\ 2x-y-z=0$を満たすすべての実数$x,\, y,\, z$について, 等式$ax^2+by^2+cz^2=1$が成り立つように, 定数$a,\, b,\, c$の値を定めよ.\\
+
+\noindent
+\name{問題10}
+$0<a<b,\ a+b=1$のとき, $a,\ b,\ 2ab,\ a^2+b^2,\ \bunsuu{1}{2}$を小さい順に並べよ.\rule[-1.5em]{0pt}{3.6em}\\
+
+\noindent
+\name{問題11}
+$|a|<1,\ |b|<1$のとき, 不等式$|a+b|<|1+ab|$を証明せよ.
+
+\newpage
+\noindent
+\name{問題12}
+正の数$p$に対して, 3乗すると$p$になる正の数を$\sqrt[3]{p}$と書く. 次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $a>0,\ b>0,\ c>0$のとき, 不等式$a^3+b^3+c^3\geqq 3abc$を証明せよ. また, 等号が成り立つときを調べよ.
+\item $x>0,\ y>0,\ z>0$のとき, 不等式$\bunsuu{x+y+z}{3}\geqq\sqrt[3]{xyz}$\rule[-1.3em]{0pt}{3.2em}を証明せよ. また, 等号が成り立つときを調べよ.
+\item $x>0$のとき, $x^2+\bunsuu{16}{x}$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
+\end{enumerate}
+
+\noindent
+\name{問題13}
+次の問いに答えよ.
+\begin{enumerate}[(1)]
+\item $a,\, b,\, c,\, x,\, y,\, z$を実数とするとき, 次の不等式を証明せよ.
+$$(a^2+b^2+c^2)(x^2+y^2+z^2)\geqq(ax+by+cz)^2$$
+\item $x+2y+3z=14$のとき, $x^2+y^2+z^2$の最小値を求めよ.
+\end{enumerate}
+
+\noindent
+\name{問題14}
+$x>0,\ y>0$とし, $P$を次の式で定める.
+$$P=\left(x+\bunsuu{1}{y}\right)\left(y+\bunsuu{4}{x}\right)$$
+\begin{enumerate}[(1)]
+\item $P$の最小値を求めよ.
+\item $x,\, y$がさらに$x+y=2$を満たすとき, $P$の最小値を求めよ.
+\end{enumerate}
