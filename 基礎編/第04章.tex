@@ -549,3 +549,87 @@ $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
 \item $(a^2-b^2)(x^2-y^2)=(ax+by)^2-(ay+bx)^2$
 \item $a^2+b^2+c^2-ab-bc-ca=\bunsuu{1}{2}\{(a-b)^2+(b-c)^2+(c-a)^2\}$\rule[-1.3em]{0pt}{3.2em}
 \end{enumerate}
+
+\subsection{条件つきの等式の証明 (数学I\hspace{-1.2pt}I)}
+「$a+b+c=0$のとき, 等式$A=B$が成り立つ」のように, 条件がついた等式を証明することを考えよう. これは, 条件を満たす\dotuline{すべての}$a,\, b,\, c$について$A=B$が成り立つことを示すということである. 主な方法は, 次の2つである.
+\begin{shadebox}
+\begin{enumerate}[{[}1{]}]
+\item 条件を用いて\daiji{文字を消去}し, 残った文字についての恒等式を証明する.
+\item $A-B$を変形して, \daiji{条件が使える形}をつくる.
+\end{enumerate}
+\end{shadebox}
+
+[1]は, 4.1.2で学習した$\forall$と文字の消去を利用する方法である.
+
+\newpage
+\begin{boxnote}
+\name{例題9}
+$a+b+c=0$のとき, 等式$a^2-bc=b^2-ca$を証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+[解1] $c=-(a+b)$を代入して, $c$を消去する.\\
+\hspace{2.8em}[解2] (左辺)$-$(右辺)を因数分解して, $a+b+c$をつくる.\\
+\name{証明}
+
+[解1]\hspace{0.5em}$a+b+c=0$より, $c=-(a+b)$であるから
+\begin{align*}
+(\text{左辺})&=a^2+b(a+b)=a^2+ab+b^2\\
+(\text{右辺})&=b^2+a(a+b)=a^2+ab+b^2
+\end{align*}
+
+よって, $a^2-bc=b^2-ca$が成り立つ.\qed\\
+
+[解2]\hspace{0.5em}(左辺)$-$(右辺)を因数分解すると
+\begin{align*}
+(\text{左辺})-(\text{右辺})&=a^2-b^2+ca-bc\\
+&=(a+b)(a-b)+c(a-b)\\
+&=(a-b)(a+b+c)
+\end{align*}
+
+$a+b+c=0$であるから\hspace{1em}(左辺)$-$(右辺)$=0$
+
+よって, $a^2-bc=b^2-ca$が成り立つ.\qed\\
+
+[解2]の変形から, $a+b+c=0$という条件を用いなくても, 次のことがわかる.
+$$a^2-bc=b^2-ca\iff(a-b)(a+b+c)=0\iff a=b\lor a+b+c=0$$
+
+すなわち, $a+b+c=0$は, この等式が成り立つための十分条件であるが, \dotuline{必要条件でない}. 実際, $a=b=c=1$のとき, $a+b+c=0$は成り立たないが, 等式は成り立つ.\\
+
+\noindent
+\name{練習12}
+次のことを証明せよ.
+\begin{enumerate}[(1)]
+\item $x+y=1$のとき\hspace{1em}$x^2+y=y^2+x$
+\item $a+b+c=0$のとき\hspace{1em}$(a+b)(b+c)(c+a)+abc=0$
+\end{enumerate}
+
+\newpage
+「少なくとも1つは～である」ということも, 等式の証明に直して示すことができる.
+\begin{boxnote}
+\name{例題10}
+次の2つの等式が成り立つとき, $x,\, y,\, z$のうち少なくとも1つは1であることを証明せよ.
+$$x+y+z=1,\hspace{2em}\bunsuu{1}{x}+\bunsuu{1}{y}+\bunsuu{1}{z}=1$$
+\end{boxnote}
+\noindent
+\name{Point}
+「少なくとも1つは1である」を式で表すと, 次のようになる.
+$$x=1\lor y=1\lor z=1\iff\daiji{(x-1)(y-1)(z-1)=0}$$
+\name{証明}
+
+$\bunsuu{1}{x}+\bunsuu{1}{y}+\bunsuu{1}{z}=1$の両辺に$xyz$を掛けると\hspace{1em}$yz+zx+xy=xyz$\rule[-1.5em]{0pt}{3.6em}
+
+これと$x+y+z=1$より
+\begin{align*}
+(x-1)(y-1)(z-1)&=xyz-(xy+yz+zx)+(x+y+z)-1\\
+&=xyz-xyz+1-1=0
+\end{align*}
+
+よって, $x=1$または$y=1$または$z=1$である. すなわち, $x,\, y,\, z$のうち少なくとも1つは1である.\qed\\
+
+例題10のように, 結論が式で表されていないときは, まず, \dotuline{結論と同値な等式}を見つけることが大切である. 4.2.1で学習したように, 結論と同値な等式が真であることを示せば, 結論も真であるといえる.\\
+
+\noindent
+\name{練習13}
+次の等式が成り立つとき, $a+b,\ b+c,\ c+a$のうち少なくとも1つは0であることを証明せよ.
+$$\bunsuu{1}{a}+\bunsuu{1}{b}+\bunsuu{1}{c}=\bunsuu{1}{a+b+c}$$
