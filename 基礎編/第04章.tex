@@ -482,3 +482,70 @@ $\bunsuu{1}{x(x+1)}=\bunsuu{1}{x}-\bunsuu{1}{x+1}$のように分解すると, \
 \name{練習10}
 次の計算をせよ.
 $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
+
+\newpage
+\section{等式の証明}
+ここでは, 等式が成り立つことを証明する方法について学習しよう.\\
+\dotfill
+\subsection{等式の証明 (数学I\hspace{-1.2pt}I)}
+等式$A=B$が恒等式であることを証明するには, 次のような方法がある.
+\begin{itembox}[l]{\name{等式$A=B$の証明}}
+\begin{enumerate}[{[}1{]}]
+\item $A$を変形して$B$を導く. または, $B$を変形して$A$を導く.
+\item $A,\, B$をそれぞれ変形して, \daiji{同じ式}を導く.
+\item $A-B$を変形して, \daiji{$A-B=0$}を導く.
+\end{enumerate}
+\end{itembox}
+
+[1]の方法では, ふつう, 複雑な方の辺を変形する.\\
+
+\noindent
+\name{例5}
+等式$x^4+4=(x^2+2x+2)(x^2-2x+2)$を証明する.
+\begin{align*}
+(\text{右辺})&=\{(x^2+2)+2x\}\{(x^2+2)-2x\}\\
+&=(x^2+2)^2-(2x)^2\\
+&=x^4+4x^2+4-4x^2=x^4+4=(\text{左辺})
+\end{align*}
+
+よって, $x^4+4=(x^2+2x+2)(x^2-2x+2)$が成り立つ.\qed\\
+
+また, 証明したい等式$A=B$から始めて, 既に正しいとわかっている等式を導く方法もある. 証明したい命題を$P$, 既に真であるとわかっている命題を$R$とすると, 次のことがいえる.
+\begin{shadebox}
+\begin{enumerate}[(1)]
+\item \daiji{$P\iff Q\iff R$}が成り立つとき, $R$が真であるから, $P$も真である.
+\item \daiji{$R\implies Q\implies P$}が成り立つとき, $R$が真であるから, $P$も真である.
+\item $P\implies Q\implies R$が成り立つだけでは, $P$が真であるとは限らない.
+\end{enumerate}
+\end{shadebox}
+
+すなわち, $P$が真であることは, \dotuline{$R\implies P$の向き}が成り立てば示される. (1)では, すべての変形が同値変形であるから, この向きも成り立っている.
+
+一方, (3)では, この向きが成り立つとは限らない. 例えば, $1=-1$の両辺を2乗すると$1=1$となるが, $1=1$は真であり, $1=-1$は偽である. 2.5.1で学習したように, 両辺を2乗する変形は, 一般に同値変形でないことに注意しよう.
+
+\newpage
+\begin{boxnote}
+\name{例題8}
+等式$(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$を証明せよ.
+\end{boxnote}
+\noindent
+\name{Point}
+\daiji{両辺をそれぞれ展開}して, 同じ式を導く.\\
+\name{証明}
+\begin{align*}
+(\text{左辺})&=a^2x^2+a^2y^2+b^2x^2+b^2y^2\\[0.4em]
+(\text{右辺})&=(a^2x^2+2abxy+b^2y^2)+(a^2y^2-2abxy+b^2x^2)\\
+&=a^2x^2+a^2y^2+b^2x^2+b^2y^2
+\end{align*}
+
+よって, $(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$が成り立つ.\qed\\
+
+例題8の等式は, 4.3で不等式を証明するときにも利用する.\\
+
+\noindent
+\name{練習11}
+次の等式を証明せよ.
+\begin{enumerate}[(1)]
+\item $(a^2-b^2)(x^2-y^2)=(ax+by)^2-(ay+bx)^2$
+\item $a^2+b^2+c^2-ab-bc-ca=\bunsuu{1}{2}\{(a-b)^2+(b-c)^2+(c-a)^2\}$\rule[-1.3em]{0pt}{3.2em}
+\end{enumerate}
