@@ -89,7 +89,7 @@ $$(a-a')x^2+(b-b')x+(c-c')=0$$
 \newpage
 \noindent
 \name{例2}
-等式$ax^2+(b-1)x+c+2=3x^2+4x$が$x$についての恒等式であるための必要十分条件は, 両辺の係数を比べて
+等式$ax^2+(b-1)x+c+2=3x^2+4x$が$x$についての恒等式であるための必要十分条件は, 両辺の係数を比較して
 $$\left\{
 \begin{array}{l}
 a=3\\
@@ -169,7 +169,7 @@ $$\bunsuu{(x-2)(x-3)}{2}-4(x-1)(x-3)+\bunsuu{9(x-1)(x-2)}{2}=x^2$$\\
 [解1]\hspace{0.5em}左辺を$x$について整理すると
 $$ax^2+(-2a+b)x+(a-b+c)=2x^2-3x+4$$
 
-これが$x$についての恒等式であるための必要十分条件は, 両辺の係数を比べて
+これが$x$についての恒等式であるための必要十分条件は, 両辺の係数を比較して
 $$\left\{
 \begin{array}{l}
 a=2\\
@@ -287,3 +287,198 @@ c=1
 \noindent
 \name{練習6}
 $x-y=1$を満たすすべての実数$x,\, y$について, 等式$ax^2+by^2+cx=3$が成り立つように, 定数$a,\, b,\, c$の値を定めよ.
+
+\newpage
+\subsection{部分分数分解 (数学I\hspace{-1.2pt}I, 数学I\hspace{-1.2pt}I\hspace{-1.2pt}I)}
+1.4.2で学習したように, 分母が異なる分数式の和や差は, 通分して1つの分数式にまとめることができる. 例えば
+$$\bunsuu{2}{x-1}-\bunsuu{1}{x+3}=\bunsuu{2(x+3)-(x-1)}{(x-1)(x+3)}=\bunsuu{x+7}{(x-1)(x+3)}$$
+
+逆に, 1つの分数式を, 分母がより簡単な分数式の和や差の形に表すことを, \daiji{部分分数分解} という.
+
+部分分数分解をするには, 次の等式が$x$についての恒等式となるように, 定数$a,\, b$の値を定めればよい.
+$$\bunsuu{x+7}{(x-1)(x+3)}=\bunsuu{a}{x-1}+\bunsuu{b}{x+3}\ \cdots\text{\ajMaru{1}}$$
+
+両辺に$(x-1)(x+3)$を掛けて, 分母をなくすと
+$$x+7=a(x+3)+b(x-1)\ \cdots\text{\ajMaru{2}}$$
+
+ここで$x=1$を代入すれば, $b$が消えて, $a$の値がすぐに求まる. ところが, もとの\ajMaru{1}では, $x=1$のとき, 分母が0になって両辺の値が存在しない.
+
+それなのに, \ajMaru{2}には\dotuline{$x=1$を代入してもよいのだろうか.} この疑問には, 次のことが答えを与えてくれる.
+\begin{itembox}[l]{\name{除かれた値と恒等式}}
+$A,\, B$を, $x$についての2次以下の多項式とする. \daiji{有限個の値を除く}すべての実数$x$について$A=B$が成り立つならば, 除いた値についても$A=B$が成り立ち, $A=B$は$x$についての恒等式である.
+\end{itembox}
+
+\noindent
+\name{証明}
+
+実数は無数にあるから, 有限個の値を除いても, 異なる3つの実数を選ぶことができる. 仮定より, $A=B$は, この3つの値に対して成り立つ. よって, 4.1.1の「3つの値と恒等式」より, $A=B$は$x$についての恒等式である.\qed
+
+\newpage
+$D=\mathbb{R}\setminus\{1,\, -3\}$とすると, $x\in D$のとき$(x-1)(x+3)\neqq 0$であるから
+\begin{align*}
+\text{\ajMaru{1}が}x\text{についての恒等式である}&\iff\forall x\in D,\ \bunsuu{x+7}{(x-1)(x+3)}=\bunsuu{a}{x-1}+\bunsuu{b}{x+3}\\
+&\iff\forall x\in D,\ x+7=a(x+3)+b(x-1)\\
+&\iff\forall x\in\mathbb{R},\ x+7=a(x+3)+b(x-1)
+\end{align*}
+
+となる. 最後の$\iff$で, $D$が$\mathbb{R}$に広がったことに注目しよう. \ajMaru{2}が恒等式であることは, もとの\ajMaru{1}が恒等式であることと\dotuline{同値}であり, \ajMaru{2}には$x=1$や\mbox{$x=-3$}を代入してもよいのである.
+
+\begin{boxnote}
+\name{例題4}
+次の等式が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
+$$\bunsuu{x+7}{(x-1)(x+3)}=\bunsuu{a}{x-1}+\bunsuu{b}{x+3}$$
+\end{boxnote}
+\noindent
+\name{Point}
+両辺に$(x-1)(x+3)$を掛けて, \daiji{分母をなくした等式}を考える.\\
+\name{解答}
+
+両辺に$(x-1)(x+3)$を掛けて得られる等式
+$$x+7=a(x+3)+b(x-1)$$
+
+が$x$についての恒等式となればよい. 右辺を$x$について整理すると
+$$x+7=(a+b)x+(3a-b)$$
+
+両辺の係数を比較して\hspace{1em}$a+b=1,\ 3a-b=7$
+
+これを解いて\hspace{1em}$(a,\, b)=(2,\, -1)$\\
+
+\noindent
+\name{別解} (分母をなくすところまでは同じ)
+
+$x=1$を代入すると\hspace{1em}$8=4a$\hspace{2em}$x=-3$を代入すると\hspace{1em}$4=-4b$
+
+よって\hspace{1em}$a=2,\ b=-1$\hspace{1em}であることが必要である.
+
+逆に, $a=2,\ b=-1$のとき, (右辺)$=2(x+3)-(x-1)=x+7$となり, 確かに恒等式である.
+
+したがって\hspace{1em}$(a,\, b)=(2,\, -1)$
+
+\newpage
+\noindent
+\name{練習7}
+次の等式が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
+\begin{edaenumerate}[(1)]
+\item $\bunsuu{5x-1}{(x+1)(x-2)}=\bunsuu{a}{x+1}+\bunsuu{b}{x-2}$\rule[-1.5em]{0pt}{3.8em}
+\item $\bunsuu{4}{x^2-4}=\bunsuu{a}{x-2}+\bunsuu{b}{x+2}$
+\end{edaenumerate}
+\vspace{1em}
+
+分母に$(x-p)^2$や, 実数の範囲で因数分解できない2次式が含まれる場合もある. 分子の次数が分母の次数より低いとき, 分母の形に応じて, 次のように分解できることが知られている.
+\begin{itembox}[l]{\name{部分分数分解の形}}
+$p,\, q$を異なる定数とし, $x^2+rx+s$は実数の範囲で因数分解できないとする.
+\begin{enumerate}[(1)]
+\item $\bunsuu{(\text{1次以下の式})}{(x-p)(x-q)}=\bunsuu{a}{x-p}+\bunsuu{b}{x-q}$\rule[-1.6em]{0pt}{3.8em}
+\item $\bunsuu{(\text{2次以下の式})}{(x-p)^2(x-q)}=\daiji{\bunsuu{a}{x-p}+\bunsuu{b}{(x-p)^2}}+\bunsuu{c}{x-q}$\rule[-1.6em]{0pt}{3.8em}
+\item $\bunsuu{(\text{2次以下の式})}{(x-p)(x^2+rx+s)}=\bunsuu{a}{x-p}+\daiji{\bunsuu{bx+c}{x^2+rx+s}}$\rule[-1.6em]{0pt}{3.8em}
+\end{enumerate}
+\end{itembox}
+
+(3)のように, 分母が2次式のとき, 分子は1次以下の式$bx+c$とする. (2)の分母$(x-p)^2$も2次式であるが, 分子を$kx+l$とすると
+$$\bunsuu{kx+l}{(x-p)^2}=\bunsuu{k(x-p)+(kp+l)}{(x-p)^2}=\bunsuu{k}{x-p}+\bunsuu{kp+l}{(x-p)^2}$$
+
+となり, 分子が定数である2つの分数式に分けられる. そのため, (2)の形になるのである.
+
+また, (1)～(3)のいずれの場合も, 分母をなくした等式の両辺は2次以下の多項式になるから, 例題4と同じように考えることができる.
+
+\newpage
+\begin{boxnote}
+\name{例題5}
+次が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
+$$\bunsuu{6x+3}{(x-1)^2(x+2)}=\bunsuu{a}{x-1}+\bunsuu{b}{(x-1)^2}+\bunsuu{c}{x+2}$$
+\end{boxnote}
+\noindent
+\name{Point}
+分母をなくした等式に, \daiji{異なる3つの$x$の値}を代入する. まず, 多くの項が0になる$x=1,\ -2$を選び, 残りの1つは計算しやすい値にする.\\
+\name{解答}
+
+両辺に$(x-1)^2(x+2)$を掛けて得られる等式
+$$6x+3=a(x-1)(x+2)+b(x+2)+c(x-1)^2$$
+
+が$x$についての恒等式となればよい. 両辺は2次以下の多項式であるから, このための必要十分条件は, $x=1,\ -2,\ 0$に対して成り立つことである. すなわち
+$$\left\{
+\begin{array}{l}
+9=3b\\
+-9=9c\\
+3=-2a+2b+c
+\end{array}
+\right.$$
+
+これを解いて\hspace{1em}$(a,\, b,\, c)=(1,\, 3,\, -1)$\\
+
+分母をなくすとき, 右辺の各項に掛けるのは, もとの分母$(x-1)^2(x+2)$である. $(x-1)^3(x+2)$を掛けて, 次数をむやみに上げないようにしよう.
+
+\newpage
+\begin{boxnote}
+\name{例題6}
+次が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
+$$\bunsuu{3}{x^3-1}=\bunsuu{a}{x-1}+\bunsuu{bx+c}{x^2+x+1}$$
+\end{boxnote}
+\noindent
+\name{Point}
+$x^3-1=(x-1)(x^2+x+1)$である.\\
+\name{解答}
+
+両辺に$x^3-1$, すなわち, $(x-1)(x^2+x+1)$を掛けて得られる等式
+$$3=a(x^2+x+1)+(bx+c)(x-1)$$
+
+が$x$についての恒等式となればよい. 右辺を$x$について整理すると
+$$3=(a+b)x^2+(a-b+c)x+(a-c)$$
+
+両辺の係数を比較して
+$$\left\{
+\begin{array}{l}
+a+b=0\\
+a-b+c=0\\
+a-c=3
+\end{array}
+\right.$$
+
+これを解いて\hspace{1em}$(a,\, b,\, c)=(1,\, -1,\, -2)$\\
+
+$x^2+x+1=0$の判別式を$D$とすると, $D=1^2-4\cdot 1\cdot 1=-3<0$であるから, $x^2+x+1$は, 実数の範囲でこれ以上因数分解できない. また, すべての実数$x$について$x^2+x+1\neqq 0$であるから, もとの等式で除かれる実数は$x=1$だけである.\\
+
+\noindent
+\name{練習8}
+次の等式が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
+\begin{enumerate}[(1)]
+\item $\bunsuu{3x^2+x-1}{x^2(x+1)}=\bunsuu{a}{x}+\bunsuu{b}{x^2}+\bunsuu{c}{x+1}$\rule[-1.5em]{0pt}{3.6em}
+\item $\bunsuu{5x-5}{(x-2)(x^2+1)}=\bunsuu{a}{x-2}+\bunsuu{bx+c}{x^2+1}$\rule[-1.5em]{0pt}{3.6em}
+\end{enumerate}
+
+\newpage
+分子の次数が分母の次数以上のときは, 先に, 1.4.1で学習した多項式の割り算をして, 分子の次数を下げておく.\\
+
+\noindent
+\name{例4}
+$2x^2+5x+1$を$x^2+2x-3$で割ると, 商は2, 余りは$x+7$であるから, 例題4の結果を用いて
+\begin{align*}
+\bunsuu{2x^2+5x+1}{x^2+2x-3}&=\bunsuu{2(x^2+2x-3)+x+7}{x^2+2x-3}\\[0.4em]
+&=2+\bunsuu{x+7}{(x-1)(x+3)}=2+\bunsuu{2}{x-1}-\bunsuu{1}{x+3}
+\end{align*}
+
+\noindent
+\name{練習9}
+$\bunsuu{x^2+x+2}{x^2-1}$を部分分数分解せよ.\rule[-1.5em]{0pt}{3.6em}\\
+
+部分分数分解を利用すると, 分数式の和を簡単に計算できることがある.
+\begin{boxnote}
+\name{例題7}
+次の計算をせよ.
+$$\bunsuu{1}{x(x+1)}+\bunsuu{1}{(x+1)(x+2)}+\bunsuu{1}{(x+2)(x+3)}$$
+\end{boxnote}
+\noindent
+\name{Point}
+$\bunsuu{1}{x(x+1)}=\bunsuu{1}{x}-\bunsuu{1}{x+1}$のように分解すると, \daiji{途中の項が消し合う}.\rule[-1.5em]{0pt}{3.6em}\\
+\name{解答}
+\begin{align*}
+(\text{与式})&=\left(\bunsuu{1}{x}-\bunsuu{1}{x+1}\right)+\left(\bunsuu{1}{x+1}-\bunsuu{1}{x+2}\right)+\left(\bunsuu{1}{x+2}-\bunsuu{1}{x+3}\right)\\[0.4em]
+&=\bunsuu{1}{x}-\bunsuu{1}{x+3}=\bunsuu{(x+3)-x}{x(x+3)}=\bunsuu{3}{x(x+3)}
+\end{align*}
+
+これは, 第1章の章末問題の問題5と同じ問題である. 通分して計算する方法と比べてみよう. この考え方は, 第10章「数列」で, 和を求めるときにも活躍する.\\
+
+\noindent
+\name{練習10}
+次の計算をせよ.
+$$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
