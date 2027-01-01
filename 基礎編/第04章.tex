@@ -633,3 +633,104 @@ $\bunsuu{1}{x}+\bunsuu{1}{y}+\bunsuu{1}{z}=1$の両辺に$xyz$を掛けると\hs
 \name{練習13}
 次の等式が成り立つとき, $a+b,\ b+c,\ c+a$のうち少なくとも1つは0であることを証明せよ.
 $$\bunsuu{1}{a}+\bunsuu{1}{b}+\bunsuu{1}{c}=\bunsuu{1}{a+b+c}$$
+
+\newpage
+\subsection{比例式 (中学, 数学I\hspace{-1.2pt}I)}
+中学校で学習したように, $a:b$に対して$\bunsuu{a}{b}$を \daiji{比の値} という. $a:b=c:d$や$\bunsuu{a}{b}=\bunsuu{c}{d}$のように, 比や比の値が等しいことを表す等式を \daiji{比例式} という.\rule[-1.5em]{0pt}{3.6em}
+
+比例式を条件とする問題では, 比の値を$k$とおくと, 次のように分母をなくすことができる.
+\begin{itembox}[l]{\name{比例式の扱い方}}
+$b\neqq 0,\ d\neqq 0$とする. $\bunsuu{a}{b}=\bunsuu{c}{d}=k$とおくと\hspace{1em}\daiji{$a=bk,\ c=dk$}\rule[-1.5em]{0pt}{3.6em}
+\end{itembox}
+
+これは, 4.2.2で学習した, 条件を用いて文字を消去する方法の1つである.
+
+\begin{boxnote}
+\name{例題11}
+$\bunsuu{a}{b}=\bunsuu{c}{d}$のとき, 次の等式を証明せよ.
+$$\bunsuu{a^2+c^2}{b^2+d^2}=\bunsuu{ac}{bd}$$
+\end{boxnote}
+\noindent
+\name{Point}
+比の値を$k$とおき, \daiji{$a,\, c$を消去}する.\\
+\name{証明}
+
+$\bunsuu{a}{b}=\bunsuu{c}{d}=k$とおくと, $a=bk,\ c=dk$であるから\rule[-1.5em]{0pt}{3.6em}
+\begin{align*}
+(\text{左辺})&=\bunsuu{(bk)^2+(dk)^2}{b^2+d^2}=\bunsuu{k^2(b^2+d^2)}{b^2+d^2}=k^2\\[0.4em]
+(\text{右辺})&=\bunsuu{bk\cdot dk}{bd}=\bunsuu{k^2bd}{bd}=k^2
+\end{align*}
+
+よって, $\bunsuu{a^2+c^2}{b^2+d^2}=\bunsuu{ac}{bd}$が成り立つ.\rule[-1.5em]{0pt}{3.6em}\qed
+
+\newpage
+約分をするときは, \dotuline{約分する式が0でない}ことを確認しなければならない. 例題11では, $b\neqq 0,\ d\neqq 0$であるから, $b^2+d^2>0,\ bd\neqq 0$であり, 確かに約分することができる.\\
+
+\noindent
+\name{練習14}
+$\bunsuu{a}{b}=\bunsuu{c}{d}$のとき, 次の等式を証明せよ. ただし, 分母は0でないとする.\rule[-1.5em]{0pt}{3.6em}
+\begin{edaenumerate}[(1)]
+\item $\bunsuu{2a+3c}{2b+3d}=\bunsuu{2a-3c}{2b-3d}$\rule[-2em]{0pt}{3.2em}
+\item $\bunsuu{ab}{a^2+b^2}=\bunsuu{cd}{c^2+d^2}$
+\end{edaenumerate}
+
+3つ以上の数の比$a:b:c$を, $a,\, b,\, c$の \daiji{\ruby{連比}{れん|ぴ}} という. $x,\, y,\, z$がいずれも0でないとき, $a:b:c=x:y:z$であることは, 比の値を用いて
+$$\bunsuu{a}{x}=\bunsuu{b}{y}=\bunsuu{c}{z}$$
+
+と表される. この場合も, 比の値を$k$とおくとよい.
+
+\begin{boxnote}
+\name{例題12}
+$x:y:z=2:3:4$のとき, $\bunsuu{xy+yz+zx}{x^2+y^2+z^2}$の値を求めよ.\rule[-1.5em]{0pt}{3.6em}
+\end{boxnote}
+\noindent
+\name{解答}
+
+$\bunsuu{x}{2}=\bunsuu{y}{3}=\bunsuu{z}{4}=k$とおくと, $k\neqq 0$であり, $x=2k,\ y=3k,\ z=4k$であるから\rule[-1.5em]{0pt}{3.6em}
+$$\bunsuu{xy+yz+zx}{x^2+y^2+z^2}=\bunsuu{6k^2+12k^2+8k^2}{4k^2+9k^2+16k^2}=\bunsuu{26k^2}{29k^2}=\bunsuu{26}{29}$$\\
+
+\noindent
+\name{練習15}
+次の等式が成り立つとき, $x:y:z$を最も簡単な整数の比で表せ.
+$$\bunsuu{x+y}{5}=\bunsuu{y+z}{6}=\bunsuu{z+x}{7}\neqq 0$$
+
+\newpage
+\begin{boxnote}
+\name{例題13}
+次の等式が成り立つとき, この式の値を求めよ.
+$$\bunsuu{b+c}{a}=\bunsuu{c+a}{b}=\bunsuu{a+b}{c}$$
+\end{boxnote}
+\noindent
+\name{Point}
+式の値を$k$とおいて分母をなくし, 3つの等式を足す. \daiji{$a+b+c=0$となる場合がある}ことに注意する.\\
+\name{解答}
+
+(与式)$=k$とおくと
+$$\left\{
+\begin{array}{l}
+b+c=ak\\
+c+a=bk\\
+a+b=ck
+\end{array}
+\right.$$
+
+3つの等式の両辺をそれぞれ足すと\hspace{1em}$2(a+b+c)=(a+b+c)k$
+
+整理して\hspace{1em}$(a+b+c)(k-2)=0$\hspace{2em}よって\hspace{1em}$a+b+c=0$または$k=2$
+
+$a+b+c=0$のとき, $b+c=-a$であるから\hspace{1em}$k=\bunsuu{b+c}{a}=\bunsuu{-a}{a}=-1$\rule[-1.5em]{0pt}{3.6em}
+
+したがって, $k=2,\ -1$であることが必要である.
+
+逆に, $a=b=c=1$のとき, 等式は成り立ち, その値は2である. また, \mbox{$a=b=1,\ c=-2$}のとき, 等式は成り立ち, その値は$-1$である.
+
+よって, 求める値は\hspace{1em}2, $-1$\\
+
+$2(a+b+c)=(a+b+c)k$の両辺を$a+b+c$で割って, $k=2$だけを答えとするのは誤りである. 文字を含む式で割るときは, \dotuline{その式が0になる場合}を分けて考えなければならない.
+
+また, $k=2,\ -1$は, 3つの等式を足して得られた必要条件であるから, 実際にその値をとることがあるかどうかも確認した. ここで示したのは, それぞれの値をとるような$a,\, b,\, c$が\dotuline{存在する}ということである.\\
+
+\noindent
+\name{練習16}
+次の等式が成り立つとき, この式の値を求めよ.
+$$\bunsuu{a}{b+c}=\bunsuu{b}{c+a}=\bunsuu{c}{a+b}$$
