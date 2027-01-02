@@ -39,35 +39,15 @@
 \AddToHook{env/edaenumerate/begin}{\let\refstepcounter\H@refstepcounter}
 \makeatother
 
-%\name{練習12}, \name{問題3}の形のとき, 本文と巻末の解答を自動で相互リンクにする
-%巻末の解答では, 各章のはじめに \kaitousyou{章の番号} を書いておく
+%自動採番 (preamble.tex) の見出しと参照をリンクにする. 本文の練習・章末問題と, 巻末の解答は, 相互リンクになる
 \makeatletter
-\let\name@plain\name
-\newif\if@kaitou
-\newcommand{\kaitousyou}[1]{\@kaitoutrue\def\name@syou{#1}}
-\def\name@syou{\arabic{chapter}}
-\def\name@rensyu{練習}
-\def\name@mondai{問題}
-\def\name@bangou#1#2#3\@nil{#3}
-\DeclareRobustCommand{\name}[1]{\name@check#1\relax\relax\@nil{#1}}
-\def\name@check#1#2#3\@nil#4{%
-  \def\name@a{#1#2}%
-  \ifx\name@a\name@rensyu \name@link{r}{#4}%
-  \else\ifx\name@a\name@mondai \name@link{m}{#4}%
-  \else \name@plain{#4}\fi\fi}
-\def\name@link#1#2{%
-  \edef\name@key{#1\name@syou.\name@bangou#2\@nil}%
-  \if@kaitou \name@pair{kaitou.\name@key}{honbun.\name@key}{#2}%
-  \else \name@pair{honbun.\name@key}{kaitou.\name@key}{#2}\fi}
-\def\name@pair#1#2#3{%
-  \raisebox{1.2\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}%
-  \hyperlink{#2}{\name@plain{#3}}}
-%自動採番 (preamble.tex) の見出しと参照にも, リンクをつける
-\def\bango@honbun#1#2#3{%
+\def\bango@tyakuti#1{\raisebox{1.2\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}}
+\def\bango@honbun#1#2#3{\bango@tyakuti{honbun.#1#2.#3}%
   \@ifundefined{bango@ari@#1}%
-    {\raisebox{1.2\baselineskip}[0pt][0pt]{\hypertarget{honbun.#1#2.#3}{}}\name@plain{\bango@hyouji{#1}{#2}{#3}}}%
-    {\name@pair{honbun.#1#2.#3}{kaitou.#1#2.#3}{\bango@hyouji{#1}{#2}{#3}}}}
-\def\bango@kaihou#1#2#3{\name@pair{kaitou.#1#2.#3}{honbun.#1#2.#3}{\bango@hyouji{#1}{#2}{#3}}}
+    {\name{\bango@hyouji{#1}{#2}{#3}}}%
+    {\hyperlink{kaitou.#1#2.#3}{\name{\bango@hyouji{#1}{#2}{#3}}}}}
+\def\bango@kaihou#1#2#3{\bango@tyakuti{kaitou.#1#2.#3}%
+  \hyperlink{honbun.#1#2.#3}{\name{\bango@hyouji{#1}{#2}{#3}}}}
 \def\bango@sansyou#1#2#3{\hyperlink{honbun.#1#2.#3}{\bango@hyouji{#1}{#2}{#3}}}
 \makeatother
 
@@ -84,7 +64,6 @@
 
 %リンクの設定を外したときのための予備の定義 (リンクの設定があるときは何もしない)
 \providecommand{\texorpdfstring}[2]{#1}
-\providecommand{\kaitousyou}[1]{}
 \providecommand{\pdfbookmark}[3][]{}
 
 \begin{document}
