@@ -62,6 +62,13 @@
 \def\name@pair#1#2#3{%
   \raisebox{1.2\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}%
   \hyperlink{#2}{\name@plain{#3}}}
+%自動採番 (preamble.tex) の見出しと参照にも, リンクをつける
+\def\bango@honbun#1#2#3{%
+  \@ifundefined{bango@ari@#1}%
+    {\raisebox{1.2\baselineskip}[0pt][0pt]{\hypertarget{honbun.#1#2.#3}{}}\name@plain{\bango@hyouji{#1}{#2}{#3}}}%
+    {\name@pair{honbun.#1#2.#3}{kaitou.#1#2.#3}{\bango@hyouji{#1}{#2}{#3}}}}
+\def\bango@kaihou#1#2#3{\name@pair{kaitou.#1#2.#3}{honbun.#1#2.#3}{\bango@hyouji{#1}{#2}{#3}}}
+\def\bango@sansyou#1#2#3{\hyperlink{honbun.#1#2.#3}{\bango@hyouji{#1}{#2}{#3}}}
 \makeatother
 
 %しおりに書名 (\titleの内容) と「目次」を加える (「はじめに」は, その見出しに直接書いてある)

@@ -28,7 +28,7 @@ $$\text{等式}A=B\text{が}x\text{についての恒等式である}\iff\daiji{
 したがって, 恒等式\dotuline{でない}ことは, 2.4.5で学習した「すべて」の否定から, \mbox{$\exists x\in\mathbb{R},\ A\neqq B$}と表される. すなわち, 等式が成り立たないような$x$の値を\dotuline{1つ}見つければ, 恒等式でないことを示すことができる.\\
 
 \noindent
-\name{例1}
+\rei{恒等式である例とない例}
 \begin{enumerate}[(1)]
 \item 等式$(x+1)^2=x^2+2x+1$は, 左辺を展開すると右辺になるから, $x$についての恒等式である.
 \item 等式$x^2+2=3x$は, $x=1,\ 2$のときは成り立つが, $x=0$のとき, 左辺は2, 右辺は0となり, 成り立たない. よって, $x$についての恒等式でない.
@@ -36,7 +36,7 @@ $$\text{等式}A=B\text{が}x\text{についての恒等式である}\iff\daiji{
 \end{enumerate}
 
 \noindent
-\name{練習1}
+\rensyu{恒等式の判別}
 次の等式のうち, 含まれている文字についての恒等式であるものをすべて選べ.
 \begin{edaenumerate}[(1)]
 \item $(x-2)^2=x^2-4x+4$
@@ -88,7 +88,7 @@ $$(a-a')x^2+(b-b')x+(c-c')=0$$
 
 \newpage
 \noindent
-\name{例2}
+\rei{}
 等式$ax^2+(b-1)x+c+2=3x^2+4x$が$x$についての恒等式であるための必要十分条件は, 両辺の係数を比較して
 $$\left\{
 \begin{array}{l}
@@ -101,7 +101,7 @@ c+2=0
 右辺の$3x^2+4x$は, 定数項が0であるとみることに注意しよう.\\
 
 \noindent
-\name{練習2}
+\rensyu{係数比較の基本}
 次の等式が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 \begin{edaenumerate}[(1)]
 \item $ax^2+bx+c=2x^2-5$
@@ -132,17 +132,17 @@ $$A=B\iff ax^2+bx+c=0\ \cdots\text{\ajMaru{1}}$$
 \ajMaru{1}が異なる3つの$x$の値に対して成り立つとき, [1], [2], [3]の場合はありえないから, [4]の場合である. よって, $A=B$は$x$についての恒等式である.\qed
 
 \newpage
-2.5.3では, 「$x=1,\ -1$のときに成り立つだけでは, 恒等式であるとは限らない」と学習した. 実際, 例1の(2)の等式$x^2+2=3x$は, 異なる2つの値$x=1,\ 2$に対して成り立つが, 恒等式でない. 2次以下の多項式の等式では, \dotuline{2つでは足りないが, 3つあれば十分}なのである.\\
+2.5.3では, 「$x=1,\ -1$のときに成り立つだけでは, 恒等式であるとは限らない」と学習した. 実際, \bangou{恒等式である例とない例}の(2)の等式$x^2+2=3x$は, 異なる2つの値$x=1,\ 2$に対して成り立つが, 恒等式でない. 2次以下の多項式の等式では, \dotuline{2つでは足りないが, 3つあれば十分}なのである.\\
 
 \noindent
-\name{例3}
+\rei{}
 次の等式の両辺は, 2次以下の多項式である.
 $$\bunsuu{(x-1)(x-2)}{2}-x(x-2)+\bunsuu{x(x-1)}{2}=1$$
 
 左辺の値は, $x=0$のとき$1-0+0=1$, $x=1$のとき$0+1+0=1$, $x=2$のとき$0-0+1=1$となり, いずれも右辺と等しい. よって, この等式は$x$についての恒等式である.\\
 
 \noindent
-\name{練習3}
+\rensyu{3つの値の代入による証明}
 次の等式が$x$についての恒等式であることを, 異なる3つの$x$の値を代入して示せ.
 $$\bunsuu{(x-2)(x-3)}{2}-4(x-1)(x-3)+\bunsuu{9(x-1)(x-2)}{2}=x^2$$\\
 
@@ -157,7 +157,7 @@ $$\bunsuu{(x-2)(x-3)}{2}-4(x-1)(x-3)+\bunsuu{9(x-1)(x-2)}{2}=x^2$$\\
 
 \newpage
 \begin{boxnote}
-\name{例題1}
+\reidai{}
 等式$a(x-1)^2+b(x-1)+c=2x^2-3x+4$が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 \end{boxnote}
 \noindent
@@ -195,7 +195,7 @@ a+b+c=6
 
 \newpage
 \noindent
-\name{練習4}
+\rensyu{恒等式の係数の決定}
 次の等式が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 \begin{enumerate}[(1)]
 \item $a(x+1)^2+b(x+1)+c=x^2+5x+3$
@@ -206,7 +206,7 @@ a+b+c=6
 
 次に, $x$以外の文字についての恒等式を考えてみよう.
 \begin{boxnote}
-\name{例題2}
+\reidai{kについて整理する恒等式}
 等式$(k+2)x-(2k+1)y+k-4=0$が, $k$の値によらず常に成り立つような$x,\, y$の値を求めよ.
 \end{boxnote}
 \noindent
@@ -227,10 +227,10 @@ x-2y+1=0\\
 
 これを解いて\hspace{1em}$(x,\, y)=(3,\, 2)$\\
 
-例題2で求めたのは, 条件「$\forall k\in\mathbb{R},\ (k+2)x-(2k+1)y+k-4=0$」を満たす$x,\, y$の値である. 「すべての～について」の「～」にあたる文字について整理することが大切である.\\
+\bangou{kについて整理する恒等式}で求めたのは, 条件「$\forall k\in\mathbb{R},\ (k+2)x-(2k+1)y+k-4=0$」を満たす$x,\, y$の値である. 「すべての～について」の「～」にあたる文字について整理することが大切である.\\
 
 \noindent
-\name{練習5}
+\rensyu{kの値によらない等式}
 等式$(2k-1)x+(k+1)y-5k-2=0$が, $k$の値によらず常に成り立つような$x,\, y$の値を求めよ.
 
 \newpage
@@ -251,7 +251,7 @@ $\exists$の場合は「$x=a$\,\dotuline{かつ}\,$p(x)$」, $\forall$の場合�
 
 \newpage
 \begin{boxnote}
-\name{例題3}
+\reidai{}
 $x+y=1$を満たすすべての実数$x,\, y$について, 次の等式が成り立つように, 定数$a,\, b,\, c$の値を定めよ.
 $$ax^2+bxy+cy^2=1$$
 \end{boxnote}
@@ -285,7 +285,7 @@ c=1
 なお, すべての変形が同値変形であるから, 最後に確認をする必要はない. 実際, 求めた等式は$x^2+2xy+y^2=1$, すなわち, $(x+y)^2=1$であり, $x+y=1$のとき確かに成り立つ.\\
 
 \noindent
-\name{練習6}
+\rensyu{条件つきの恒等式}
 $x-y=1$を満たすすべての実数$x,\, y$について, 等式$ax^2+by^2+cx=3$が成り立つように, 定数$a,\, b,\, c$の値を定めよ.
 
 \newpage
@@ -324,7 +324,7 @@ $D=\mathbb{R}\setminus\{1,\, -3\}$とすると, $x\in D$のとき$(x-1)(x+3)\neq
 となる. 最後の$\iff$で, $D$が$\mathbb{R}$に広がったことに注目しよう. \ajMaru{2}が恒等式であることは, もとの\ajMaru{1}が恒等式であることと\dotuline{同値}であり, \ajMaru{2}には$x=1$や\mbox{$x=-3$}を代入してもよいのである.
 
 \begin{boxnote}
-\name{例題4}
+\reidai{部分分数分解の基本}
 次の等式が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
 $$\bunsuu{x+7}{(x-1)(x+3)}=\bunsuu{a}{x-1}+\bunsuu{b}{x+3}$$
 \end{boxnote}
@@ -356,7 +356,7 @@ $x=1$を代入すると\hspace{1em}$8=4a$\hspace{2em}$x=-3$を代入すると\hs
 
 \newpage
 \noindent
-\name{練習7}
+\rensyu{部分分数分解の係数}
 次の等式が$x$についての恒等式となるように, 定数$a,\, b$の値を定めよ.
 \begin{edaenumerate}[(1)]
 \item $\bunsuu{5x-1}{(x+1)(x-2)}=\bunsuu{a}{x+1}+\bunsuu{b}{x-2}$\rule[-1.5em]{0pt}{3.8em}
@@ -379,11 +379,11 @@ $$\bunsuu{kx+l}{(x-p)^2}=\bunsuu{k(x-p)+(kp+l)}{(x-p)^2}=\bunsuu{k}{x-p}+\bunsuu
 
 となり, 分子が定数である2つの分数式に分けられる. そのため, (2)の形になるのである.
 
-また, (1)～(3)のいずれの場合も, 分母をなくした等式の両辺は2次以下の多項式になるから, 例題4と同じように考えることができる.
+また, (1)～(3)のいずれの場合も, 分母をなくした等式の両辺は2次以下の多項式になるから, \bangou{部分分数分解の基本}と同じように考えることができる.
 
 \newpage
 \begin{boxnote}
-\name{例題5}
+\reidai{}
 次が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 $$\bunsuu{6x+3}{(x-1)^2(x+2)}=\bunsuu{a}{x-1}+\bunsuu{b}{(x-1)^2}+\bunsuu{c}{x+2}$$
 \end{boxnote}
@@ -410,7 +410,7 @@ $$\left\{
 
 \newpage
 \begin{boxnote}
-\name{例題6}
+\reidai{}
 次が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 $$\bunsuu{3}{x^3-1}=\bunsuu{a}{x-1}+\bunsuu{bx+c}{x^2+x+1}$$
 \end{boxnote}
@@ -439,7 +439,7 @@ a-c=3
 $x^2+x+1=0$の判別式を$D$とすると, $D=1^2-4\cdot 1\cdot 1=-3<0$であるから, $x^2+x+1$は, 実数の範囲でこれ以上因数分解できない. また, すべての実数$x$について$x^2+x+1\neqq 0$であるから, もとの等式で除かれる実数は$x=1$だけである.\\
 
 \noindent
-\name{練習8}
+\rensyu{分母に2乗や2次式がある部分分数分解}
 次の等式が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 \begin{enumerate}[(1)]
 \item $\bunsuu{3x^2+x-1}{x^2(x+1)}=\bunsuu{a}{x}+\bunsuu{b}{x^2}+\bunsuu{c}{x+1}$\rule[-1.5em]{0pt}{3.6em}
@@ -450,20 +450,20 @@ $x^2+x+1=0$の判別式を$D$とすると, $D=1^2-4\cdot 1\cdot 1=-3<0$である
 分子の次数が分母の次数以上のときは, 先に, 1.4.1で学習した多項式の割り算をして, 分子の次数を下げておく.\\
 
 \noindent
-\name{例4}
-$2x^2+5x+1$を$x^2+2x-3$で割ると, 商は2, 余りは$x+7$であるから, 例題4の結果を用いて
+\rei{}
+$2x^2+5x+1$を$x^2+2x-3$で割ると, 商は2, 余りは$x+7$であるから, \bangou{部分分数分解の基本}の結果を用いて
 \begin{align*}
 \bunsuu{2x^2+5x+1}{x^2+2x-3}&=\bunsuu{2(x^2+2x-3)+x+7}{x^2+2x-3}\\[0.4em]
 &=2+\bunsuu{x+7}{(x-1)(x+3)}=2+\bunsuu{2}{x-1}-\bunsuu{1}{x+3}
 \end{align*}
 
 \noindent
-\name{練習9}
+\rensyu{割り算をしてから部分分数分解}
 $\bunsuu{x^2+x+2}{x^2-1}$を部分分数分解せよ.\rule[-1.5em]{0pt}{3.6em}\\
 
 部分分数分解を利用すると, 分数式の和を簡単に計算できることがある.
 \begin{boxnote}
-\name{例題7}
+\reidai{}
 次の計算をせよ.
 $$\bunsuu{1}{x(x+1)}+\bunsuu{1}{(x+1)(x+2)}+\bunsuu{1}{(x+2)(x+3)}$$
 \end{boxnote}
@@ -479,7 +479,7 @@ $\bunsuu{1}{x(x+1)}=\bunsuu{1}{x}-\bunsuu{1}{x+1}$のように分解すると, \
 これは, 第1章の章末問題の問題5と同じ問題である. 通分して計算する方法と比べてみよう. この考え方は, 第10章「数列」で, 和を求めるときにも活躍する.\\
 
 \noindent
-\name{練習10}
+\rensyu{部分分数分解による和}
 次の計算をせよ.
 $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
 
@@ -500,7 +500,7 @@ $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
 [1]の方法では, ふつう, 複雑な方の辺を変形する.\\
 
 \noindent
-\name{例5}
+\rei{}
 等式$x^4+4=(x^2+2x+2)(x^2-2x+2)$を証明する.
 \begin{align*}
 (\text{右辺})&=\{(x^2+2)+2x\}\{(x^2+2)-2x\}\\
@@ -525,7 +525,7 @@ $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
 
 \newpage
 \begin{boxnote}
-\name{例題8}
+\reidai{2つの平方の和の積}
 等式$(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$を証明せよ.
 \end{boxnote}
 \noindent
@@ -540,10 +540,10 @@ $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
 
 よって, $(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$が成り立つ.\qed\\
 
-例題8の等式は, 4.3で不等式を証明するときにも利用する.\\
+\bangou{2つの平方の和の積}の等式は, 4.3で不等式を証明するときにも利用する.\\
 
 \noindent
-\name{練習11}
+\rensyu{等式の証明の基本}
 次の等式を証明せよ.
 \begin{enumerate}[(1)]
 \item $(a^2-b^2)(x^2-y^2)=(ax+by)^2-(ay+bx)^2$
@@ -563,7 +563,7 @@ $$\bunsuu{2}{x(x+2)}+\bunsuu{2}{(x+2)(x+4)}+\bunsuu{2}{(x+4)(x+6)}$$
 
 \newpage
 \begin{boxnote}
-\name{例題9}
+\reidai{}
 $a+b+c=0$のとき, 等式$a^2-bc=b^2-ca$を証明せよ.
 \end{boxnote}
 \noindent
@@ -597,7 +597,7 @@ $$a^2-bc=b^2-ca\iff(a-b)(a+b+c)=0\iff a=b\lor a+b+c=0$$
 すなわち, $a+b+c=0$は, この等式が成り立つための十分条件であるが, \dotuline{必要条件でない}. 実際, $a=b=c=1$のとき, $a+b+c=0$は成り立たないが, 等式は成り立つ.\\
 
 \noindent
-\name{練習12}
+\rensyu{条件つきの等式の証明}
 次のことを証明せよ.
 \begin{enumerate}[(1)]
 \item $x+y=1$のとき\hspace{1em}$x^2+y=y^2+x$
@@ -607,7 +607,7 @@ $$a^2-bc=b^2-ca\iff(a-b)(a+b+c)=0\iff a=b\lor a+b+c=0$$
 \newpage
 「少なくとも1つは～である」ということも, 等式の証明に直して示すことができる.
 \begin{boxnote}
-\name{例題10}
+\reidai{少なくとも1つは1}
 次の2つの等式が成り立つとき, $x,\, y,\, z$のうち少なくとも1つは1であることを証明せよ.
 $$x+y+z=1,\hspace{2em}\bunsuu{1}{x}+\bunsuu{1}{y}+\bunsuu{1}{z}=1$$
 \end{boxnote}
@@ -627,10 +627,10 @@ $\bunsuu{1}{x}+\bunsuu{1}{y}+\bunsuu{1}{z}=1$の両辺に$xyz$を掛けると\hs
 
 よって, $x=1$または$y=1$または$z=1$である. すなわち, $x,\, y,\, z$のうち少なくとも1つは1である.\qed\\
 
-例題10のように, 結論が式で表されていないときは, まず, \dotuline{結論と同値な等式}を見つけることが大切である. 4.2.1で学習したように, 結論と同値な等式が真であることを示せば, 結論も真であるといえる.\\
+\bangou{少なくとも1つは1}のように, 結論が式で表されていないときは, まず, \dotuline{結論と同値な等式}を見つけることが大切である. 4.2.1で学習したように, 結論と同値な等式が真であることを示せば, 結論も真であるといえる.\\
 
 \noindent
-\name{練習13}
+\rensyu{少なくとも1つは0}
 次の等式が成り立つとき, $a+b,\ b+c,\ c+a$のうち少なくとも1つは0であることを証明せよ.
 $$\bunsuu{1}{a}+\bunsuu{1}{b}+\bunsuu{1}{c}=\bunsuu{1}{a+b+c}$$
 
@@ -646,7 +646,7 @@ $b\neqq 0,\ d\neqq 0$とする. $\bunsuu{a}{b}=\bunsuu{c}{d}=k$とおくと\hspa
 これは, 4.2.2で学習した, 条件を用いて文字を消去する方法の1つである.
 
 \begin{boxnote}
-\name{例題11}
+\reidai{比例式の証明の基本}
 $\bunsuu{a}{b}=\bunsuu{c}{d}$のとき, 次の等式を証明せよ.
 $$\bunsuu{a^2+c^2}{b^2+d^2}=\bunsuu{ac}{bd}$$
 \end{boxnote}
@@ -664,10 +664,10 @@ $\bunsuu{a}{b}=\bunsuu{c}{d}=k$とおくと, $a=bk,\ c=dk$であるから\rule[-
 よって, $\bunsuu{a^2+c^2}{b^2+d^2}=\bunsuu{ac}{bd}$が成り立つ.\rule[-1.5em]{0pt}{3.6em}\qed
 
 \newpage
-約分をするときは, \dotuline{約分する式が0でない}ことを確認しなければならない. 例題11では, $b\neqq 0,\ d\neqq 0$であるから, $b^2+d^2>0,\ bd\neqq 0$であり, 確かに約分することができる.\\
+約分をするときは, \dotuline{約分する式が0でない}ことを確認しなければならない. \bangou{比例式の証明の基本}では, $b\neqq 0,\ d\neqq 0$であるから, $b^2+d^2>0,\ bd\neqq 0$であり, 確かに約分することができる.\\
 
 \noindent
-\name{練習14}
+\rensyu{比例式の等式の証明}
 $\bunsuu{a}{b}=\bunsuu{c}{d}$のとき, 次の等式を証明せよ. ただし, 分母は0でないとする.\rule[-1.5em]{0pt}{3.6em}
 \begin{edaenumerate}[(1)]
 \item $\bunsuu{2a+3c}{2b+3d}=\bunsuu{2a-3c}{2b-3d}$\rule[-2em]{0pt}{3.2em}
@@ -680,7 +680,7 @@ $$\bunsuu{a}{x}=\bunsuu{b}{y}=\bunsuu{c}{z}$$
 と表される. この場合も, 比の値を$k$とおくとよい.
 
 \begin{boxnote}
-\name{例題12}
+\reidai{}
 $x:y:z=2:3:4$のとき, $\bunsuu{xy+yz+zx}{x^2+y^2+z^2}$の値を求めよ.\rule[-1.5em]{0pt}{3.6em}
 \end{boxnote}
 \noindent
@@ -690,13 +690,13 @@ $\bunsuu{x}{2}=\bunsuu{y}{3}=\bunsuu{z}{4}=k$とおくと, $k\neqq 0$であり, 
 $$\bunsuu{xy+yz+zx}{x^2+y^2+z^2}=\bunsuu{6k^2+12k^2+8k^2}{4k^2+9k^2+16k^2}=\bunsuu{26k^2}{29k^2}=\bunsuu{26}{29}$$\\
 
 \noindent
-\name{練習15}
+\rensyu{連比を求める比例式}
 次の等式が成り立つとき, $x:y:z$を最も簡単な整数の比で表せ.
 $$\bunsuu{x+y}{5}=\bunsuu{y+z}{6}=\bunsuu{z+x}{7}\neqq 0$$
 
 \newpage
 \begin{boxnote}
-\name{例題13}
+\reidai{}
 次の等式が成り立つとき, この式の値を求めよ.
 $$\bunsuu{b+c}{a}=\bunsuu{c+a}{b}=\bunsuu{a+b}{c}$$
 \end{boxnote}
@@ -731,7 +731,7 @@ $2(a+b+c)=(a+b+c)k$の両辺を$a+b+c$で割って, $k=2$だけを答えとす�
 また, $k=2,\ -1$は, 3つの等式を足して得られた必要条件であるから, 実際にその値をとることがあるかどうかも確認した. ここで示したのは, それぞれの値をとるような$a,\, b,\, c$が\dotuline{存在する}ということである.\\
 
 \noindent
-\name{練習16}
+\rensyu{比例式の値と場合分け}
 次の等式が成り立つとき, この式の値を求めよ.
 $$\bunsuu{a}{b+c}=\bunsuu{b}{c+a}=\bunsuu{c}{a+b}$$
 
@@ -774,7 +774,7 @@ $a>0$の両辺に$b$を足すと\hspace{1em}$a+b>b$
 
 \newpage
 \begin{boxnote}
-\name{例題14}
+\reidai{}
 次の不等式を証明せよ.
 \begin{enumerate}[(1)]
 \item $a>b,\ x>y$のとき\hspace{1em}$ax+by>ay+bx$
@@ -802,7 +802,7 @@ $0<a<b,\ c>0$より, $b-a>0,\ b+c>0$であるから\hspace{1em}$\bunsuu{c(b-a)}{
 (2)は, 食塩$a$ gを含む食塩水$b$ gに, 食塩を$c$ gだけ加えて溶かすと, 濃度が高くなることを表している\footnote[1]{$\text{質量パーセント濃度 }(\%)=\bunsuu{\text{溶質の質量 (g)}}{\text{溶液の質量 (g)}}\times 100,\, \text{溶液の質量 (g)}=\text{溶質の質量 (g)}+\text{溶媒の質量 (g)}$である. 中学校の理科で学習した. 例えば, 100 gの水に食塩を10 gだけ加えて溶かした食塩水の濃度は, 食塩は溶質, 水は溶媒, 食塩水は溶液なので, $\bunsuu{10}{100+10}\times 100\fallingdotseq 9.09\%$となる.}.\\
 
 \noindent
-\name{練習17}
+\rensyu{差をとる不等式の証明}
 次の不等式を証明せよ.
 \begin{enumerate}[(1)]
 \item $a>1,\ b>1$のとき\hspace{1em}$ab+1>a+b$
@@ -823,7 +823,7 @@ C>B
 $A>B$を証明するには, $A$と$B$の\daiji{間に入る$C$}を見つけて, $A>C$と$C>B$を示せばよい. これは, 4.2.1で学習した「$R\implies P$の向き」を用いる証明である.
 
 \begin{boxnote}
-\name{例題15}
+\reidai{間に入る式を用いる証明}
 $a>b>0,\ c>d>0$のとき, 不等式$ac>bd$を証明せよ.
 \end{boxnote}
 \noindent
@@ -837,12 +837,12 @@ $c>d$の両辺に正の数$b$を掛けると\hspace{1em}$bc>bd$
 
 よって, $ac>bc>bd$より, $ac>bd$が成り立つ.\qed\\
 
-例題15では, $a,\, b,\, c,\, d$がすべて正であることが重要である. 例えば, $a=1$, \mbox{$b=-2$}, $c=1$, \mbox{$d=-3$}のとき, $a>b,\ c>d$であるが, $ac=1,\ bd=6$となり, $ac>bd$は\dotuline{成り立たない.}
+\bangou{間に入る式を用いる証明}では, $a,\, b,\, c,\, d$がすべて正であることが重要である. 例えば, $a=1$, \mbox{$b=-2$}, $c=1$, \mbox{$d=-3$}のとき, $a>b,\ c>d$であるが, $ac=1,\ bd=6$となり, $ac>bd$は\dotuline{成り立たない.}
 
 また, $C$のとり方によっては, 証明できないことがある. 決めた$C$について$A>C$と$C>B$が成り立つことは, $A>B$であるための十分条件であるが, 必要条件でないからである. うまくいかないときは, 別の$C$を考えたり, 差をとったりしてみよう.\\
 
 \noindent
-\name{練習18}
+\rensyu{商の大小の証明}
 $a>b>0,\ c>d>0$のとき, 不等式$\bunsuu{a}{d}>\bunsuu{b}{c}$を証明せよ.
 
 \newpage
@@ -878,7 +878,7 @@ $a^2\geqq 0$の両辺に$b^2$を足すと\hspace{1em}$a^2+b^2\geqq b^2$
 
 \newpage
 \begin{boxnote}
-\name{例題16}
+\reidai{平方の和と積の不等式}
 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
 \begin{edaenumerate}[(1)]
 \item $a^2+b^2\geqq ab$
@@ -904,7 +904,7 @@ b=0
 \right.\iff a=b=0$$
 
 したがって, 等号が成り立つのは, $a=b=0$のときである.\qed
-\item 練習11の(2)の等式より
+\item \bangou{等式の証明の基本}の(2)の等式より
 $$(\text{左辺})-(\text{右辺})=\bunsuu{1}{2}\{(a-b)^2+(b-c)^2+(c-a)^2\}\geqq 0$$
 
 よって, $a^2+b^2+c^2\geqq ab+bc+ca$が成り立つ.
@@ -913,7 +913,7 @@ $$(\text{左辺})-(\text{右辺})=\bunsuu{1}{2}\{(a-b)^2+(b-c)^2+(c-a)^2\}\geqq 
 \end{enumerate}
 
 \noindent
-\name{練習19}
+\rensyu{平方の和に直す不等式}
 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
 \begin{edaenumerate}[(1)]
 \item $x^2+5y^2\geqq 4xy$
@@ -921,7 +921,7 @@ $$(\text{左辺})-(\text{右辺})=\bunsuu{1}{2}\{(a-b)^2+(b-c)^2+(c-a)^2\}\geqq 
 \end{edaenumerate}
 
 \newpage
-4.2.1の例題8で証明した等式を利用すると, 次の重要な不等式が得られる.
+4.2.1の\bangou{2つの平方の和の積}で証明した等式を利用すると, 次の重要な不等式が得られる.
 \begin{itembox}[l]{\name{コーシー・シュワルツの不等式}}
 $a,\, b,\, x,\, y$を実数とすると
 $$\daiji{(a^2+b^2)(x^2+y^2)\geqq(ax+by)^2}$$
@@ -931,7 +931,7 @@ $$\daiji{(a^2+b^2)(x^2+y^2)\geqq(ax+by)^2}$$
 \noindent
 \name{証明}
 
-例題8より, $(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$であるから
+\bangou{2つの平方の和の積}より, $(a^2+b^2)(x^2+y^2)=(ax+by)^2+(ay-bx)^2$であるから
 $$(\text{左辺})-(\text{右辺})=(ay-bx)^2\geqq 0$$
 
 よって, 不等式が成り立つ. また, 等号が成り立つための条件は
@@ -940,7 +940,7 @@ $$(ay-bx)^2=0\iff ay-bx=0\iff ay=bx$$
 である.\qed
 
 \begin{boxnote}
-\name{例題17}
+\reidai{}
 $x+y=4$のとき, コーシー・シュワルツの不等式を用いて, $x^2+y^2$の最小値を求めよ.
 \end{boxnote}
 \noindent
@@ -959,7 +959,7 @@ $x+y=4$であるから\hspace{1em}$2(x^2+y^2)\geqq 16$\hspace{2em}よって\hspa
 これは, 3.3.3の例題17の(1)と同じ問題である. そこでは, $y$を消去して2次関数の最小値を求めた. 2つの方法を比べてみよう.\\
 
 \noindent
-\name{練習20}
+\rensyu{コーシー・シュワルツで最小値}
 $2x+3y=13$のとき, $x^2+y^2$の最小値を求めよ.
 
 \newpage
@@ -996,7 +996,7 @@ $2x+3y=13$のとき, $x^2+y^2$の最小値を求めよ.
 
 \newpage
 \begin{boxnote}
-\name{例題18}
+\reidai{}
 $a>0,\ b>0$のとき, 不等式$\sqrt{a}+\sqrt{b}>\sqrt{a+b}$を証明せよ.
 \end{boxnote}
 \noindent
@@ -1013,7 +1013,7 @@ $a>0,\ b>0$のとき, 不等式$\sqrt{a}+\sqrt{b}>\sqrt{a+b}$を証明せよ.
 $\sqrt{a}+\sqrt{b}>0,\ \sqrt{a+b}>0$であるから\hspace{1em}$\sqrt{a}+\sqrt{b}>\sqrt{a+b}$\qed\\
 
 \noindent
-\name{練習21}
+\rensyu{根号の差の不等式}
 $a>b>0$のとき, 不等式$\sqrt{a-b}>\sqrt{a}-\sqrt{b}$を証明せよ.\\
 
 次に, 絶対値を含む不等式を考えよう. まず, 絶対値について, 次のことが成り立つ.
@@ -1042,7 +1042,7 @@ $|ab|\geqq 0,\ |a||b|\geqq 0$であるから\hspace{1em}$|ab|=|a||b|$
 
 \newpage
 \begin{boxnote}
-\name{例題19}
+\reidai{三角不等式}
 不等式$|a|+|b|\geqq|a+b|$を証明せよ. また, 等号が成り立つときを調べよ.
 \end{boxnote}
 \noindent
@@ -1068,24 +1068,24 @@ $ab\geqq 0$とは, $a$と$b$が同符号であるか, 少なくとも一方が0�
 
 \newpage
 \begin{boxnote}
-\name{例題20}
+\reidai{}
 不等式$|a-b|\geqq|a|-|b|$を証明せよ.
 \end{boxnote}
 \noindent
 \name{Point}
-右辺は負になることがあるので, すぐに2乗して比べることはできない. $a=(a-b)+b$とみて, \daiji{例題19の不等式を利用する}.\\
+右辺は負になることがあるので, すぐに2乗して比べることはできない. $a=(a-b)+b$とみて, \daiji{\bangou{三角不等式}の不等式を利用する}.\\
 \name{証明}
 
-例題19の不等式の$a$を$a-b$に置き換えると
+\bangou{三角不等式}の不等式の$a$を$a-b$に置き換えると
 $$|a-b|+|b|\geqq|(a-b)+b|=|a|$$
 
 両辺から$|b|$を引いて\hspace{1em}$|a-b|\geqq|a|-|b|$\qed\\
 
-例題19の不等式は, すべての実数$a,\, b$について成り立つから, $a$を$a-b$に置き換えた不等式も成り立つ. このように, \dotuline{既に証明した不等式の文字を置き換える}ことは, 不等式を証明するときの有力な方法である.\\
+\bangou{三角不等式}の不等式は, すべての実数$a,\, b$について成り立つから, $a$を$a-b$に置き換えた不等式も成り立つ. このように, \dotuline{既に証明した不等式の文字を置き換える}ことは, 不等式を証明するときの有力な方法である.\\
 
 \noindent
-\name{練習22}
-例題19の不等式を利用して, 次の不等式を証明せよ.
+\rensyu{三角不等式の利用}
+\bangou{三角不等式}の不等式を利用して, 次の不等式を証明せよ.
 \begin{edaenumerate}[(1)]
 \item $|a|+|b|+|c|\geqq|a+b+c|$
 \item $|a-b|+|b-c|\geqq|a-c|$
@@ -1121,7 +1121,7 @@ $\bunsuu{a+b}{2}>0,\ \sqrt{ab}>0$であるから\hspace{1em}$\bunsuu{a+b}{2}\geq
 
 \newpage
 \begin{boxnote}
-\name{例題21}
+\reidai{}
 $a>0,\ b>0$のとき, 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
 $$(a+b)\left(\bunsuu{1}{a}+\bunsuu{1}{b}\right)\geqq 4$$
 \end{boxnote}
@@ -1141,7 +1141,7 @@ $$\bunsuu{a}{b}+\bunsuu{b}{a}\geqq 2\sqrt{\bunsuu{a}{b}\cdot\bunsuu{b}{a}}=2$$
 等号が成り立つのは, $\bunsuu{a}{b}=\bunsuu{b}{a}$かつ$a>0,\ b>0$のとき, すなわち, $a=b$のときである.\rule[-1.5em]{0pt}{3.6em}\qed\\
 
 \noindent
-\name{練習23}
+\rensyu{相加相乗による不等式の証明}
 $a>0,\ b>0$のとき, 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
 \begin{edaenumerate}[(1)]
 \item $a+\bunsuu{9}{a}\geqq 6$\rule[-1.5em]{0pt}{3.6em}
@@ -1160,7 +1160,7 @@ $$m\text{が}f(x)\text{の最小値である}\iff\left\{
 である. すなわち, 不等式$f(x)\geqq m$を証明しただけでは, $m$が最小値であるとはいえず, \daiji{等号が成り立つ$x$が存在する}ことも確認しなければならない.
 
 \begin{boxnote}
-\name{例題22}
+\reidai{}
 $x>0$のとき, $x+\bunsuu{4}{x}$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
 \end{boxnote}
 \noindent
@@ -1174,7 +1174,7 @@ $$x+\bunsuu{4}{x}\geqq 2\sqrt{x\cdot\bunsuu{4}{x}}=4$$
 よって, $x=2$で最小値4をとる.\\
 
 \noindent
-\name{練習24}
+\rensyu{相加相乗で最小値}
 次の式の最小値を求めよ.
 \begin{edaenumerate}[(1)]
 \item $2x+\bunsuu{8}{x}\ (x>0)$\rule[-1.5em]{0pt}{3.6em}
@@ -1183,7 +1183,7 @@ $$x+\bunsuu{4}{x}\geqq 2\sqrt{x\cdot\bunsuu{4}{x}}=4$$
 
 \newpage
 \begin{boxnote}
-\name{例題23}
+\reidai{展開してから相加相乗}
 $x>0,\ y>0$のとき, $(x+y)\left(\bunsuu{1}{x}+\bunsuu{4}{y}\right)$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
 \end{boxnote}
 \noindent
@@ -1201,7 +1201,7 @@ $$\bunsuu{4x}{y}+\bunsuu{y}{x}+5\geqq 2\sqrt{\bunsuu{4x}{y}\cdot\bunsuu{y}{x}}+5
 よって, $y=2x$のとき最小値9をとる.
 
 \newpage
-例題23で, 展開せずに, 2つの因数それぞれに大小関係を用いると
+\bangou{展開してから相加相乗}で, 展開せずに, 2つの因数それぞれに大小関係を用いると
 $$x+y\geqq 2\sqrt{xy},\hspace{2em}\bunsuu{1}{x}+\bunsuu{4}{y}\geqq 2\sqrt{\bunsuu{1}{x}\cdot\bunsuu{4}{y}}=\bunsuu{4}{\sqrt{xy}}$$
 
 となり, 両辺をそれぞれ掛けると, 次の不等式が得られる.
@@ -1225,7 +1225,7 @@ y=4x
 であるが, これを満たす正の数$x,\, y$は\dotuline{存在しない.} すなわち, 最小値の定義のうち, $\forall$の条件は成り立つが, $\exists$の条件が成り立たないのである.\\
 
 \noindent
-\name{練習25}
+\rensyu{相加相乗で最小値と最大値}
 次の問いに答えよ.
 \begin{enumerate}[(1)]
 \item $x>0,\ y>0$のとき, $(x+4y)\left(\bunsuu{1}{x}+\bunsuu{1}{y}\right)$の最小値を求めよ.\rule[-1.5em]{0pt}{3.6em}
@@ -1359,7 +1359,7 @@ $$\daiji{\bunsuu{2ab}{a+b}\leqq\sqrt{ab}\leqq\bunsuu{a+b}{2}\leqq\sqrt{\bunsuu{a
 \subsection*{A　標準問題}
 
 \noindent
-\name{問題1}
+\mondai{章末・恒等式の係数}
 次の等式が$x$についての恒等式となるように, 定数$a,\, b,\, c$の値を定めよ.
 \begin{enumerate}[(1)]
 \item $a(x-2)^2+b(x-2)+c=3x^2-7x+5$
@@ -1367,16 +1367,16 @@ $$\daiji{\bunsuu{2ab}{a+b}\leqq\sqrt{ab}\leqq\bunsuu{a+b}{2}\leqq\sqrt{\bunsuu{a
 \end{enumerate}
 
 \noindent
-\name{問題2}
+\mondai{章末・kの値によらない等式}
 等式$(k+2)x+(3k+1)y+k-3=0$が, $k$の値によらず常に成り立つような$x,\, y$の値を求めよ.\\
 
 \noindent
-\name{問題3}
+\mondai{章末・部分分数分解による和}
 次の計算をせよ.
 $$\bunsuu{1}{x(x+3)}+\bunsuu{1}{(x+3)(x+6)}+\bunsuu{1}{(x+6)(x+9)}$$
 
 \noindent
-\name{問題4}
+\mondai{章末・3文字の和が0のときの等式}
 $a+b+c=0$のとき, 次の等式を証明せよ. ただし, (2)では, $abc\neqq 0$とする.
 \begin{enumerate}[(1)]
 \item $a^2+b^2+c^2=-2(ab+bc+ca)$
@@ -1384,7 +1384,7 @@ $a+b+c=0$のとき, 次の等式を証明せよ. ただし, (2)では, $abc\neqq
 \end{enumerate}
 
 \noindent
-\name{問題5}
+\mondai{章末・比例式}
 次の問いに答えよ.
 \begin{enumerate}[(1)]
 \item $\bunsuu{a}{b}=\bunsuu{c}{d}=\bunsuu{e}{f}$のとき, 等式$\bunsuu{a+2c+3e}{b+2d+3f}=\bunsuu{a}{b}$\rule[-1.3em]{0pt}{3.2em}を証明せよ. ただし, 分母は0でないとする.
@@ -1393,7 +1393,7 @@ $a+b+c=0$のとき, 次の等式を証明せよ. ただし, (2)では, $abc\neqq
 
 \newpage
 \noindent
-\name{問題6}
+\mondai{章末・平方の和と不等式}
 次の不等式を証明せよ. また, 等号が成り立つときを調べよ.
 \begin{edaenumerate}[(1)]
 \item $2(x^2+y^2)\geqq(x+y)^2$
@@ -1401,11 +1401,11 @@ $a+b+c=0$のとき, 次の等式を証明せよ. ただし, (2)では, $abc\neqq
 \end{edaenumerate}
 
 \noindent
-\name{問題7}
+\mondai{章末・根号の和の不等式}
 $a>0,\ b>0$のとき, 不等式$\sqrt{2(a+b)}\geqq\sqrt{a}+\sqrt{b}$を証明せよ. また, 等号が成り立つときを調べよ.\\
 
 \noindent
-\name{問題8}
+\mondai{章末・相加相乗で最小値}
 次の式の最小値を求めよ.
 \begin{edaenumerate}[(1)]
 \item $3x+\bunsuu{12}{x}\ (x>0)$\rule[-1.5em]{0pt}{3.6em}
@@ -1415,20 +1415,20 @@ $a>0,\ b>0$のとき, 不等式$\sqrt{2(a+b)}\geqq\sqrt{a}+\sqrt{b}$を証明せ
 \subsection*{B　発展問題}
 
 \noindent
-\name{問題9}
+\mondai{章末・2つの条件がついた恒等式}
 $x+y-2z=3,\ 2x-y-z=0$を満たすすべての実数$x,\, y,\, z$について, 等式$ax^2+by^2+cz^2=1$が成り立つように, 定数$a,\, b,\, c$の値を定めよ.\\
 
 \noindent
-\name{問題10}
+\mondai{章末・5つの式の大小}
 $0<a<b,\ a+b=1$のとき, $a,\ b,\ 2ab,\ a^2+b^2,\ \bunsuu{1}{2}$を小さい順に並べよ.\rule[-1.5em]{0pt}{3.6em}\\
 
 \noindent
-\name{問題11}
+\mondai{章末・絶対値が1より小さい2数}
 $|a|<1,\ |b|<1$のとき, 不等式$|a+b|<|1+ab|$を証明せよ.
 
 \newpage
 \noindent
-\name{問題12}
+\mondai{章末・3文字の相加相乗}
 正の数$p$に対して, 3乗すると$p$になる正の数を$\sqrt[3]{p}$と書く. 次の問いに答えよ.
 \begin{enumerate}[(1)]
 \item $a>0,\ b>0,\ c>0$のとき, 不等式$a^3+b^3+c^3\geqq 3abc$を証明せよ. また, 等号が成り立つときを調べよ.
@@ -1437,7 +1437,7 @@ $|a|<1,\ |b|<1$のとき, 不等式$|a+b|<|1+ab|$を証明せよ.
 \end{enumerate}
 
 \noindent
-\name{問題13}
+\mondai{章末・3文字のコーシー・シュワルツ}
 次の問いに答えよ.
 \begin{enumerate}[(1)]
 \item $a,\, b,\, c,\, x,\, y,\, z$を実数とするとき, 次の不等式を証明せよ.
@@ -1446,7 +1446,7 @@ $$(a^2+b^2+c^2)(x^2+y^2+z^2)\geqq(ax+by+cz)^2$$
 \end{enumerate}
 
 \noindent
-\name{問題14}
+\mondai{章末・相加相乗と等号の条件}
 $x>0,\ y>0$とし, $P$を次の式で定める.
 $$P=\left(x+\bunsuu{1}{y}\right)\left(y+\bunsuu{4}{x}\right)$$
 \begin{enumerate}[(1)]
