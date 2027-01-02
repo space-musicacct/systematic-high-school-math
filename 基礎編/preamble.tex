@@ -11,13 +11,16 @@
 %例, 練習, 題など
 \newcommand{\name}[1]{\textbf{\underline{#1}}}
 
-%番号の自動採番 (例・例題・練習・章末問題)
+%番号の自動採番 (例・例題・練習・章末問題と, 章・節の番号の参照)
+%詳しい使い方は docs/番号の自動採番.md を参照
 %番号は書かずに, 名前 (キー) で呼ぶ. 番号は章ごとに1から自動で振られる
 %  本文の見出し:   \rei{名前}, \reidai{名前}, \rensyu{名前}, \mondai{名前}
 %                  例と例題は, 文中で参照しないなら \rei{}, \reidai{} のように空でよい
 %  文中での参照:   \bangou{名前}   (「例題8」のように, 種類と番号が出る)
 %  巻末の解答:     \kaitou{名前}   (「練習7」のように, 本文と同じ見出しが出る)
 %名前は1冊の中で重複しないようにする. 章末問題の名前は「章末・」で始める
+%章・節:          見出しのすぐ後に \setumei{名前} を書き, 文中では \setu{名前} で参照する (「第2章」「4.2」「4.2.1」のように出る)
+%                  章・節の名前は, 例題や練習などの名前と同じでもよい. まだ書いていない章は, 番号を直接書いておく
 %重複, 名前の間違い (??と表示), 解答の書き忘れ, 解答の順番違いは, ビルド時に警告が出る
 \makeatletter
 \newcounter{bango@e}[chapter]
@@ -28,6 +31,8 @@
 \def\bango@name@x{例題}
 \def\bango@name@r{練習}
 \def\bango@name@m{問題}
+\def\bango@name@s{}
+\def\bango@name@c{第}
 \def\bango@ari@r{} %巻末に解答がある種類
 \def\bango@ari@m{}
 \newcommand{\rei}[1]{\bango@midasi{e}{#1}}
@@ -35,16 +40,23 @@
 \newcommand{\rensyu}[1]{\bango@midasi{r}{#1}}
 \newcommand{\mondai}[1]{\bango@midasi{m}{#1}}
 \DeclareRobustCommand{\bangou}[1]{\bango@yobu\bango@sansyou{#1}}
+\DeclareRobustCommand{\setu}[1]{\bango@yobu\bango@setusansyou{節・#1}}
+\newcommand{\setumei}[1]{%
+  \ifnum\value{subsection}>\z@ \edef\bango@no{{s}{subsection}{\thesubsection}}%
+  \else\ifnum\value{section}>\z@ \edef\bango@no{{s}{section}{\thesection}}%
+  \else \edef\bango@no{{c}{chapter}{\arabic{chapter}}}\fi\fi
+  \bango@touroku{s}{節・#1}}
 \newcommand{\kaitou}[1]{%
   \@ifundefined{bango@kai@#1}{\global\@namedef{bango@kai@#1}{}}{\bango@keikoku{「#1」の解答が重複しています}}%
   \bango@yobu\bango@kaitou{#1}}
-%表示 (3つの引数は, 種類, 章, 番号)
-\def\bango@hyouji#1#2#3{\@nameuse{bango@name@#1}#3}
+%表示 (3つの引数は, 種類, 章, 番号. 章・節では, 種類, chapterなどの見出しの段階, 番号)
+\def\bango@hyouji#1#2#3{\@nameuse{bango@name@#1}#3\if c#1章\fi}
 \def\bango@honbun#1#2#3{\name{\bango@hyouji{#1}{#2}{#3}}}
 \def\bango@kaihou#1#2#3{\name{\bango@hyouji{#1}{#2}{#3}}}
 \def\bango@sansyou#1#2#3{\bango@hyouji{#1}{#2}{#3}}
+\def\bango@setusansyou#1#2#3{\bango@hyouji{#1}{#2}{#3}}
 %ここから内部処理. 名前と番号の対応は, auxファイルを通して次の回のビルドに渡す
-\def\bango@basyo#1#2#3{第#2章の\bango@hyouji{#1}{#2}{#3}}
+\def\bango@basyo#1#2#3{\if s#1\else\if c#1\else 第#2章の\fi\fi\bango@hyouji{#1}{#2}{#3}}
 \newif\ifbango@kawatta
 \def\bango@list{}
 \def\bango@keikoku#1{\@latex@warning{番号: #1}}
@@ -55,14 +67,14 @@
   \def\bango@key{#2}%
   \ifx\bango@key\@empty
     \@ifundefined{bango@ari@#1}{}{\bango@keikoku{\expandafter\bango@basyo\bango@no に名前がありません}}%
-  \else
-    \@ifundefined{bango@hon@#2}%
-      {\global\@namedef{bango@hon@#2}{}\bango@touroku{#1}{#2}}%
-      {\bango@keikoku{\expandafter\bango@basyo\bango@no の名前「#2」は, すでに使われています}}%
-  \fi
+  \else\bango@touroku{#1}{#2}\fi
   \expandafter\bango@honbun\bango@no
   \space\ignorespaces} %名前が漢字で終わると, 直後の改行が空白にならない (pTeXの仕様) ので, 空きはここで入れる
 \def\bango@touroku#1#2{%
+  \@ifundefined{bango@hon@#2}%
+    {\global\@namedef{bango@hon@#2}{}\bango@kaku{#1}{#2}}%
+    {\bango@keikoku{\expandafter\bango@basyo\bango@no の名前「#2」は, すでに使われています}}}
+\def\bango@kaku#1#2{%
   \@ifundefined{bango@ari@#1}{}{\g@addto@macro\bango@list{\bango@kensa{#2}}}%
   \expandafter\ifx\csname bango@rec@#2\endcsname\bango@no\else\global\bango@kawattatrue\fi
   \if@filesw\immediate\write\@auxout{\string\bango@rec{#2}\bango@no}\fi}
